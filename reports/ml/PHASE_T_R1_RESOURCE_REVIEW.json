@@ -1,0 +1,106 @@
+{
+  "hardware_environment": {
+    "device_name": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "nominal_vram_mb": 6144,
+    "measured_idle_vram_used_mb": 143,
+    "available_cold_vram_mb": 6001,
+    "practical_usable_vram_mb": 5161,
+    "physical_ram_mb": 16384,
+    "os": "Windows 11 Home 64-bit"
+  },
+  "recalculated_vram_breakdown_mb": {
+    "base_model_weights_nf4_4bit": {
+      "allocated_mb": 2400,
+      "status": "ESTIMATED",
+      "basis": "4.0B backbone parameters * 0.5 bytes (NF4) + quantized embedding table (248,320 * 2560)"
+    },
+    "lora_parameters_remediated_v2": {
+      "allocated_mb": 56,
+      "status": "ESTIMATED",
+      "basis": "28.2M parameters (rank=16 covering all 12 linear projection types across 32 layers) * 2 bytes (FP16)"
+    },
+    "optimizer_states_paged_adamw_8bit": {
+      "allocated_mb": 56,
+      "status": "ESTIMATED",
+      "basis": "28.2M parameters * 2 states * 1 byte (8-bit with CPU paging buffer fallback)"
+    },
+    "gradients": {
+      "allocated_mb": 56,
+      "status": "ESTIMATED",
+      "basis": "28.2M parameters * 2 bytes (FP16 gradient tensors)"
+    },
+    "activations_with_gradient_checkpointing": {
+      "allocated_mb": 600,
+      "status": "ESTIMATED",
+      "basis": "batch_size=1, max_seq_len=1024, gradient checkpointing non-reentrant"
+    },
+    "temporary_cross_entropy_logits_buffer": {
+      "standard_unchunked_loss_fp32_mb": 1017,
+      "standard_unchunked_loss_fp16_mb": 508,
+      "chunked_cross_entropy_chunks_256_mb": 127,
+      "status": "ESTIMATED",
+      "critical_finding": "With vocab_size=248,320 and seq_len=1024, unchunked FP32 cross-entropy logits require 1024 * 248320 * 4 bytes = 1,017 MB temporary buffer during backward pass. Using chunked cross-entropy (chunk_size=256) compresses this to 127 MB."
+    },
+    "cuda_context_and_allocator_overhead": {
+      "allocated_mb": 550,
+      "status": "ESTIMATED",
+      "basis": "PyTorch CUDA driver context and allocator workspace reservation on Windows"
+    }
+  },
+  "peak_vram_scenarios_mb": {
+    "scenario_1_chunked_loss_full_training": {
+      "description": "Full training (seq_len=1024, batch=1, grad_accum=16) with chunked cross-entropy",
+      "peak_vram_mb": 3819,
+      "headroom_against_nominal_6144mb": 2325,
+      "headroom_against_cold_6001mb": 2182,
+      "headroom_against_practical_5161mb": 1342,
+      "feasibility": "HIGHLY_FEASIBLE"
+    },
+    "scenario_2_unchunked_fp16_loss_full_training": {
+      "description": "Full training (seq_len=1024, batch=1, grad_accum=16) with unchunked FP16 loss",
+      "peak_vram_mb": 4200,
+      "headroom_against_nominal_6144mb": 1944,
+      "headroom_against_cold_6001mb": 1801,
+      "headroom_against_practical_5161mb": 961,
+      "feasibility": "FEASIBLE"
+    },
+    "scenario_3_unchunked_fp32_loss_full_training": {
+      "description": "Full training (seq_len=1024, batch=1, grad_accum=16) with unchunked FP32 loss",
+      "peak_vram_mb": 4709,
+      "headroom_against_nominal_6144mb": 1435,
+      "headroom_against_cold_6001mb": 1292,
+      "headroom_against_practical_5161mb": 452,
+      "feasibility": "BORDERLINE_TIGHT (Risk of OOM if background displays spike)"
+    },
+    "scenario_4_smoke_test": {
+      "description": "Tiny smoke test (seq_len=512, batch=1, grad_accum=1)",
+      "peak_vram_mb": 3480,
+      "headroom_against_nominal_6144mb": 2664,
+      "headroom_against_cold_6001mb": 2521,
+      "headroom_against_practical_5161mb": 1681,
+      "feasibility": "SAFE_LOW_RISK"
+    }
+  },
+  "host_ram_breakdown_mb": {
+    "baseline_os_and_idle_apps": {
+      "measured_idle_mb": 7500,
+      "status": "MEASURED"
+    },
+    "python_process_and_model_loading_buffers": {
+      "allocated_mb": 3500,
+      "status": "ESTIMATED"
+    },
+    "dataset_in_memory": {
+      "allocated_mb": 50,
+      "status": "ESTIMATED"
+    },
+    "paged_optimizer_ram_headroom": {
+      "allocated_mb": 1000,
+      "status": "ESTIMATED"
+    },
+    "total_estimated_host_ram_peak_mb": 12050,
+    "remaining_free_host_ram_mb": 4334,
+    "status": "ESTIMATED"
+  },
+  "verdict": "FEASIBLE under chunked loss or seq_len=512 smoke test. Full training must enforce chunked cross-entropy to prevent the 248k vocabulary logits from triggering memory spikes."
+}

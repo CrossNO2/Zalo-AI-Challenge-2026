@@ -1,0 +1,46 @@
+{
+  "phase": "PHASE_N",
+  "timestamp": "2026-11-02T12:56:24.862738",
+  "test_suite": "Phase N Automated Quality Gate",
+  "total_tests": 7,
+  "passed_tests": 7,
+  "failed_tests": 0,
+  "status": "ALL_TESTS_PASS",
+  "details": [
+    {
+      "test": "JSONL Integrity",
+      "passed": true,
+      "details": "451 records parsed without syntax errors"
+    },
+    {
+      "test": "Tier 1 Schema Draft 2020-12",
+      "passed": true,
+      "details": "451/451 valid"
+    },
+    {
+      "test": "Tier 2 Context & Capability",
+      "passed": true,
+      "details": "451/451 valid"
+    },
+    {
+      "test": "Train/Val ID Disjointness",
+      "passed": true,
+      "details": "Train (360) and Val (91) overlap = 0"
+    },
+    {
+      "test": "Public Test Contamination",
+      "passed": true,
+      "details": "Public test question overlap = 0"
+    },
+    {
+      "test": "Provenance Coverage",
+      "passed": true,
+      "details": "516/516 samples mapped in sample_provenance.csv"
+    },
+    {
+      "test": "Repair Traceability",
+      "passed": true,
+      "details": "8/8 repaired samples logged with old/new diff in repair_log.csv"
+    }
+  ]
+}

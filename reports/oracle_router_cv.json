@@ -1,0 +1,125 @@
+{
+  "n": 2960,
+  "groups": [
+    {
+      "intent": "REVENUE",
+      "tau": 0.7,
+      "n": 398,
+      "correct": 225,
+      "wrong": 173,
+      "precision": 0.5653266331658291,
+      "wilson": 0.5162295565172382,
+      "worst_fold": 0.08108108108108109,
+      "stores": 29,
+      "pass": false
+    },
+    {
+      "intent": "PERCENT",
+      "tau": 0.3,
+      "n": 125,
+      "correct": 121,
+      "wrong": 4,
+      "precision": 0.968,
+      "wilson": 0.9206047331342567,
+      "worst_fold": 0.8333333333333334,
+      "stores": 20,
+      "pass": true
+    },
+    {
+      "intent": "ORDER_COUNT",
+      "tau": 0.55,
+      "n": 144,
+      "correct": 119,
+      "wrong": 25,
+      "precision": 0.8263888888888888,
+      "wilson": 0.756264144441322,
+      "worst_fold": 0.5263157894736842,
+      "stores": 24,
+      "pass": false
+    },
+    {
+      "intent": "PEAK_DAY",
+      "tau": 0.3,
+      "n": 106,
+      "correct": 88,
+      "wrong": 18,
+      "precision": 0.8301886792452831,
+      "wilson": 0.7474800572950343,
+      "worst_fold": 0.6956521739130435,
+      "stores": 27,
+      "pass": true
+    },
+    {
+      "intent": "CANCEL_COUNT",
+      "tau": 0.3,
+      "n": 101,
+      "correct": 82,
+      "wrong": 19,
+      "precision": 0.8118811881188119,
+      "wilson": 0.7247767973823279,
+      "worst_fold": 0.5,
+      "stores": 19,
+      "pass": false
+    },
+    {
+      "intent": "ITEM_QTY",
+      "tau": 0.3,
+      "n": 120,
+      "correct": 75,
+      "wrong": 45,
+      "precision": 0.625,
+      "wilson": 0.5357678452838708,
+      "worst_fold": 0.125,
+      "stores": 24,
+      "pass": false
+    },
+    {
+      "intent": "AOV",
+      "tau": 0.3,
+      "n": 110,
+      "correct": 71,
+      "wrong": 39,
+      "precision": 0.6454545454545455,
+      "wilson": 0.5525323623689828,
+      "worst_fold": 0.13636363636363635,
+      "stores": 20,
+      "pass": false
+    },
+    {
+      "intent": "ITEM_REVENUE",
+      "tau": 0.3,
+      "n": 38,
+      "correct": 23,
+      "wrong": 15,
+      "precision": 0.6052631578947368,
+      "wilson": 0.44717586998695963,
+      "worst_fold": 0.0,
+      "stores": 16,
+      "pass": false
+    },
+    {
+      "intent": "ORDERS_ABOVE",
+      "tau": 0.55,
+      "n": 21,
+      "correct": 7,
+      "wrong": 14,
+      "precision": 0.3333333333333333,
+      "wilson": 0.17194536432683688,
+      "worst_fold": 0.0,
+      "stores": 10,
+      "pass": false
+    },
+    {
+      "intent": "DAYS_ABOVE",
+      "tau": 0.3,
+      "n": 15,
+      "correct": 4,
+      "wrong": 11,
+      "precision": 0.26666666666666666,
+      "wilson": 0.10897276103182811,
+      "worst_fold": 0.0,
+      "stores": 7,
+      "pass": false
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "metadata": {
+    "timestamp": "2026-11-02T12:50:29.678769",
+    "auditor": "Principal ML Engineer & Independent Dataset Remediation Auditor",
+    "dataset_file": "data/ml/golden_dataset_approved.jsonl",
+    "total_initial_samples": 516
+  },
+  "original_golden_distribution": {
+    "total": 516,
+    "intents": {
+      "METRIC_AGGREGATE": 368,
+      "UNANSWERABLE": 70,
+      "GROUP_BY_RANKING": 33,
+      "PERIOD_COMPARISON": 23,
+      "CUMULATIVE_STATUS": 22
+    },
+    "target_types": {
+      "number": 310,
+      "percent": 103,
+      "unanswerable": 70,
+      "list": 23,
+      "string": 10
+    },
+    "unique_business_ids": 30
+  },
+  "phase_l_remediation_register_breakdown": {
+    "total_defective_samples": 67,
+    "remediation_status_counts": {
+      "NEEDS_SCHEMA_MAPPING": 29,
+      "NEEDS_BUSINESS_RULE_CLARIFICATION": 23,
+      "REPAIRABLE_FROM_EXISTING_EVIDENCE": 8,
+      "QUARANTINE_CANDIDATE": 7
+    },
+    "error_categories": {
+      "MISSING_CUSTOMER_GROUP_FILTER": 13,
+      "WRONG_METRIC_CUSTOMER_COUNT_AS_BALANCE": 10,
+      "MISSING_PRODUCT_FILTER": 10,
+      "MISSING_THRESHOLD_FILTER": 8,
+      "WRONG_METRIC_DAY_COUNT_AS_REVENUE": 7,
+      "WRONG_METRIC_ORDER_COUNT_AS_REVENUE": 7,
+      "MISSING_SHIFT_FILTER": 4,
+      "MISSING_DEBT_AGING_FILTER": 4,
+      "WRONG_RANKING_DIMENSION": 4
+    }
+  },
+  "phase_m_deep_audit_latent_risks": {
+    "samples_flagged_in_clean_449": 6,
+    "latent_defective_sample_ids": [
+      "s_q_5258a06d7513",
+      "s_q_7acbbee1cad3",
+      "s_q_c8a0338cf101",
+      "s_q_e6a9f4af23f7",
+      "s_q_fc39150ef084",
+      "s_q_e69a268b201f"
+    ],
+    "latent_defect_description": "5 shift revenue samples with unmapped shift filter; 1 order count threshold question with spelling 'bao nhiu don' missed by Phase L regex.",
+    "true_verified_clean_samples": 443
+  },
+  "remediation_scenarios": {
+    "scenario_1_strict_quarantine_phase_l": {
+      "description": "Quarantine the 67 defective samples identified in Phase L. Keep 449 samples for initial baseline.",
+      "total_samples": 449,
+      "intents": {
+        "METRIC_AGGREGATE": 320,
+        "UNANSWERABLE": 70,
+        "GROUP_BY_RANKING": 29,
+        "PERIOD_COMPARISON": 23,
+        "CUMULATIVE_STATUS": 8
+      },
+      "intent_percentages": {
+        "METRIC_AGGREGATE": "71.27%",
+        "UNANSWERABLE": "15.59%",
+        "GROUP_BY_RANKING": "6.46%",
+        "PERIOD_COMPARISON": "5.12%",
+        "CUMULATIVE_STATUS": "1.78%"
+      },
+      "imbalance_warning": "CRITICAL: CUMULATIVE_STATUS drops to only 8 samples (1.78%), creating severe data starvation for debt queries."
+    },
+    "scenario_1b_strict_quarantine_full": {
+      "description": "Quarantine all 73 defective samples (67 Phase L + 6 Phase M latent). Keep 443 100% clean samples.",
+      "total_samples": 443,
+      "intents": {
+        "METRIC_AGGREGATE": 314,
+        "UNANSWERABLE": 70,
+        "GROUP_BY_RANKING": 29,
+        "PERIOD_COMPARISON": 23,
+        "CUMULATIVE_STATUS": 8
+      },
+      "intent_percentages": {
+        "METRIC_AGGREGATE": "70.88%",
+        "UNANSWERABLE": "15.80%",
+        "GROUP_BY_RANKING": "6.55%",
+        "PERIOD_COMPARISON": "5.19%",
+        "CUMULATIVE_STATUS": "1.81%"
+      },
+      "imbalance_warning": "High quality purity, but CUMULATIVE_STATUS remains heavily underrepresented (8 samples)."
+    },
+    "scenario_2_repairable_added": {
+      "description": "Quarantine 59 unrepairable samples, repair 8 samples with existing evidence (4 Top Customers + 4 Prescription goods), total 451 samples.",
+      "total_samples": 451,
+      "intents": {
+        "METRIC_AGGREGATE": 318,
+        "UNANSWERABLE": 70,
+        "GROUP_BY_RANKING": 33,
+        "PERIOD_COMPARISON": 23,
+        "CUMULATIVE_STATUS": 8
+      },
+      "intent_percentages": {
+        "METRIC_AGGREGATE": "70.51%",
+        "UNANSWERABLE": "15.52%",
+        "GROUP_BY_RANKING": "7.32%",
+        "PERIOD_COMPARISON": "5.10%",
+        "CUMULATIVE_STATUS": "1.77%"
+      },
+      "improvement": "Restores GROUP_BY_RANKING to 100% capacity (33 samples)."
+    },
+    "scenario_3_full_remediation_after_clarification": {
+      "description": "Repair 8 evidence-backed + 23 business-rule clarified samples after Project Owner approval. Quarantine 36 schema-limited samples.",
+      "total_samples": 474,
+      "intents": {
+        "METRIC_AGGREGATE": 331,
+        "UNANSWERABLE": 70,
+        "GROUP_BY_RANKING": 33,
+        "PERIOD_COMPARISON": 23,
+        "CUMULATIVE_STATUS": 18
+      },
+      "intent_percentages": {
+        "METRIC_AGGREGATE": "69.83%",
+        "UNANSWERABLE": "14.77%",
+        "GROUP_BY_RANKING": "6.96%",
+        "PERIOD_COMPARISON": "4.85%",
+        "CUMULATIVE_STATUS": "3.80%"
+      },
+      "improvement": "CUMULATIVE_STATUS recovered to 18 samples (3.80%), restoring statistical viability."
+    }
+  },
+  "critical_imbalance_alerts": [
+    {
+      "intent": "CUMULATIVE_STATUS",
+      "initial_samples": 22,
+      "flawed_samples": 14,
+      "remaining_clean": 8,
+      "risk_assessment": "HIGH RISK of model underfitting on debt questions if trained without remediation or augmentation."
+    },
+    {
+      "schema_gap": "SCHEMA_CONTROLLED_FIELDS_LIMITATION",
+      "affected_samples": 36,
+      "risk_assessment": "The 20 controlled fields constraint (Open Decision ISS-PH6-006) prevents representing shift, active ingredient, order total amount, and debt aging filters in StructuredQueryPlan v1.0."
+    }
+  ]
+}

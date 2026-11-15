@@ -1,0 +1,27 @@
+{
+  "business_id": "dev_007",
+  "profiled_timestamp": "2026-11-03T21:23:51.705954",
+  "tables": {},
+  "primary_order_table": "chi_tiet_hoa_don.csv",
+  "primary_item_detail_table": "chi_tiet_hoa_don.csv",
+  "canonical_columns": {
+    "order_id": "Mã bill",
+    "date": "Ngày giao dịch",
+    "revenue": "Thành tiền",
+    "status": "Tiến độ",
+    "item_name": "Mặt hàng",
+    "item_quantity": "Số lượng lẻ",
+    "item_amount": null
+  },
+  "status_filters": {
+    "active_statuses": [
+      "Xong"
+    ],
+    "cancel_statuses": [
+      "Đã hủy đơn",
+      "Đã trả hàng"
+    ]
+  },
+  "summary_row_rules": [],
+  "deduplication_policy": "DROP_EXACT_DUPLICATES_IF_TECHNICAL_EXPORT_OVERLAP"
+}

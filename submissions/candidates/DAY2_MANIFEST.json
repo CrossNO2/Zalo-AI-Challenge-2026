@@ -1,0 +1,36 @@
+﻿{
+    "source":  "BASELINE_PORTAL_081_CANDIDATE.jsonl",
+    "candidate":  "submissions/candidates/DAY2_CANDIDATE.jsonl",
+    "sha256":  "d204938f543c25cc8a4d00b36e8a59714a2275e3edc939877de7b3de524c9e6c",
+    "n_rows":  1000,
+    "n_new_percent":  16,
+    "new_ids":  [
+                    "q_0ac818a0f5f2",
+                    "q_2e131da8a651",
+                    "q_2edd77d63f85",
+                    "q_34e7f4ed662a",
+                    "q_4cdc20a8b400",
+                    "q_4fe561cc6493",
+                    "q_5896bf2cce00",
+                    "q_5c5d114695ca",
+                    "q_a119f396d2af",
+                    "q_ad5492b5897c",
+                    "q_b70a59e2e970",
+                    "q_bb4017bc0666",
+                    "q_c0f375f0d480",
+                    "q_c2ba3823e50f",
+                    "q_f15ae79ed4ba",
+                    "q_f274c9241995"
+                ],
+    "n_changed_vs_071":  21,
+    "status":  "REVIEW_ONLY_NOT_SUBMITTED",
+    "verification":  "cancellation-rate percent: 112/116 = 96.55% on train; public additions use explicit period only",
+    "expected_pa":  0.096,
+    "verification_levels":  {
+                                "forensic":  5,
+                                "forensic_data":  90,
+                                "logic_only":  16,
+                                "unverified":  0
+                            },
+    "verification_note":  "forensic=5 raw-data corrections; forensic_data=90 baseline answers reproduced from raw; logic_only=16 cancellation-rate percent verified on train only"
+}

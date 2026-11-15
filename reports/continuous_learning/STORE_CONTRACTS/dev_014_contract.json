@@ -1,0 +1,22 @@
+{
+  "business_id": "dev_014",
+  "profiled_timestamp": "2026-11-03T21:24:16.613642",
+  "tables": {},
+  "primary_order_table": "SoNo.xlsx::Trả góp",
+  "primary_item_detail_table": "SoBanHang.xlsx::T7-2025",
+  "canonical_columns": {
+    "order_id": "STT",
+    "date": null,
+    "revenue": null,
+    "status": null,
+    "item_name": "Unnamed: 0",
+    "item_quantity": null,
+    "item_amount": null
+  },
+  "status_filters": {
+    "active_statuses": [],
+    "cancel_statuses": []
+  },
+  "summary_row_rules": [],
+  "deduplication_policy": "DROP_EXACT_DUPLICATES_IF_TECHNICAL_EXPORT_OVERLAP"
+}

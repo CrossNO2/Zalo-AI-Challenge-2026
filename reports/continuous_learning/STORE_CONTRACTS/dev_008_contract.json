@@ -1,0 +1,22 @@
+{
+  "business_id": "dev_008",
+  "profiled_timestamp": "2026-11-03T21:23:52.098578",
+  "tables": {},
+  "primary_order_table": "ChiTietHoaDon_1.xlsx::Sheet1",
+  "primary_item_detail_table": null,
+  "canonical_columns": {
+    "order_id": "Ma hang",
+    "date": null,
+    "revenue": "Note",
+    "status": null,
+    "item_name": null,
+    "item_quantity": null,
+    "item_amount": null
+  },
+  "status_filters": {
+    "active_statuses": [],
+    "cancel_statuses": []
+  },
+  "summary_row_rules": [],
+  "deduplication_policy": "DROP_EXACT_DUPLICATES_IF_TECHNICAL_EXPORT_OVERLAP"
+}

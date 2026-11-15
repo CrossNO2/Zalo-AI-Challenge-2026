@@ -1,0 +1,101 @@
+{
+  "threshold": 0.95,
+  "ready_intents": {
+    "REVENUE_SHORT": {
+      "n_train": 330,
+      "answer_type": "number",
+      "precision_by_type": 0.9758,
+      "rule_pattern_seen": [
+        "ban duoc bao nhieu tien|bao nhieu tien|b"
+      ],
+      "note": "luat trong intent_rules_v4.py; chi dung cau hoi, khong dung dap an de gan nhan"
+    },
+    "PCT_SO_KY": {
+      "n_train": 235,
+      "answer_type": "percent",
+      "precision_by_type": 0.9915,
+      "rule_pattern_seen": [
+        "so voi|hon hay kem|tang hay giam|tang tr"
+      ],
+      "note": "luat trong intent_rules_v4.py; chi dung cau hoi, khong dung dap an de gan nhan"
+    },
+    "AOV": {
+      "n_train": 227,
+      "answer_type": "number",
+      "precision_by_type": 0.9824,
+      "rule_pattern_seen": [
+        "trung binh|binh quan|moi don|mot don|tre"
+      ],
+      "note": "luat trong intent_rules_v4.py; chi dung cau hoi, khong dung dap an de gan nhan"
+    },
+    "ORDER_COUNT": {
+      "n_train": 169,
+      "answer_type": "number",
+      "precision_by_type": 0.9822,
+      "rule_pattern_seen": [
+        "\\bbao nhieu don\\b|\\bmay don\\b|\\bso don\\b"
+      ],
+      "note": "luat trong intent_rules_v4.py; chi dung cau hoi, khong dung dap an de gan nhan"
+    },
+    "CANCEL": {
+      "n_train": 108,
+      "answer_type": "number",
+      "precision_by_type": 0.9815,
+      "rule_pattern_seen": [
+        "\\bhuy\\b|tra hang|hoan tra|ko ai mua|khon"
+      ],
+      "note": "luat trong intent_rules_v4.py; chi dung cau hoi, khong dung dap an de gan nhan"
+    },
+    "PEAK_DATE": {
+      "n_train": 95,
+      "answer_type": "date",
+      "precision_by_type": 0.9789,
+      "rule_pattern_seen": [
+        "(ngay nao|hom nao|thang nao|luc nao).*(c"
+      ],
+      "note": "luat trong intent_rules_v4.py; chi dung cau hoi, khong dung dap an de gan nhan"
+    },
+    "ITEM_PRICE": {
+      "n_train": 60,
+      "answer_type": "number",
+      "precision_by_type": 1.0,
+      "rule_pattern_seen": [
+        "(don gia|gia ban|gia bao nhieu|gia bao n"
+      ],
+      "note": "luat trong intent_rules_v4.py; chi dung cau hoi, khong dung dap an de gan nhan"
+    },
+    "MULTI_PERIOD": {
+      "n_train": 30,
+      "answer_type": "list",
+      "precision_by_type": 1.0,
+      "rule_pattern_seen": [
+        "lien nhau|lien\\b|theo thu tu|tung thang|"
+      ],
+      "note": "luat trong intent_rules_v4.py; chi dung cau hoi, khong dung dap an de gan nhan"
+    },
+    "BOOL": {
+      "n_train": 19,
+      "answer_type": "boolean",
+      "precision_by_type": 1.0,
+      "rule_pattern_seen": [
+        "co phai|dung khong|dung hay sai|tang lie"
+      ],
+      "note": "luat trong intent_rules_v4.py; chi dung cau hoi, khong dung dap an de gan nhan"
+    }
+  },
+  "not_ready": [
+    "CUSTOMER",
+    "DEBT_AMOUNT",
+    "DEBT_LIST",
+    "ITEM_QTY",
+    "ITEM_REV",
+    "OTHER",
+    "PCT",
+    "REVENUE",
+    "STAFF",
+    "STOCK",
+    "TOP_1",
+    "TOP_1_PERSON",
+    "TOP_N"
+  ]
+}

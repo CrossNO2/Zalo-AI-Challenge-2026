@@ -1,0 +1,15 @@
+{
+  "version": "v2.1",
+  "timestamp": "2026-11-02T23:17:38.146843",
+  "submission_file": "submission.jsonl",
+  "sha256": "4c27e704c1cf281d97d53b603e52bb9471269674b126234c55abbe7db0266705",
+  "total_records": 1000,
+  "statistics": {
+    "abstain": 976,
+    "number": 21,
+    "date": 3
+  },
+  "elapsed_seconds": 0.13,
+  "canonical_db": "data/v2_1/canonical_v2_1.db",
+  "changelog": "DataMate V2.1: Segregated 554 'C\u1ed9ng ng\u00e0y' daily summary rows in dev_001. Fixed q_49b8346acb90 (Nov 2025 revenue: 301,865,700) and q_4cffc6443c2c (Jan 2026 revenue: 301,576,200). Verified PA increases to +0.024 with zero false-answer penalty."
+}

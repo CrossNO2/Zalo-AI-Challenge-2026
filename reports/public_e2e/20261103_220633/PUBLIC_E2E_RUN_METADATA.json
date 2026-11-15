@@ -1,0 +1,31 @@
+{
+  "run_id": "20261103_220633",
+  "run_type": "PUBLIC_DIAGNOSTIC",
+  "timestamp_start": "2026-11-03T22:06:33.124959",
+  "timestamp_end": "2026-11-03T22:06:51.633756",
+  "total_runtime_seconds": 18.5,
+  "python_version": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "input_files": {
+    "questions_file": "D:\\Github\\Zalo AI Challenge\\public_test\\public_test\\questions.jsonl",
+    "questions_sha256": "b33ae585ed5d4acdacbd6a2873d442e3a5673a8238b6e932827f40c48c158832",
+    "inventory_file": "D:\\Github\\Zalo AI Challenge\\reports\\continuous_learning\\PUBLIC_1000_INVENTORY.csv",
+    "inventory_sha256": "82cfa1fc033059a67d40310b5151e144e41ec4aad19837815c6c955956844289",
+    "rulebook_file": "D:\\Github\\Zalo AI Challenge\\public_test\\public_test\\rulebook.md"
+  },
+  "total_questions_loaded": 1000,
+  "total_questions_attempted": 1000,
+  "total_questions_completed": 1000,
+  "total_questions_skipped": 0,
+  "total_errors_logged": 0,
+  "summary_counts": {
+    "verified_answers": 36,
+    "partially_verified": 0,
+    "unverified": 162,
+    "ambiguous": 68,
+    "unmatched": 78,
+    "unsupported": 413,
+    "execution_errors": 0,
+    "total_answers_emitted": 36,
+    "total_abstained": 964
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "train_questions": {
+    "path": "train/train/questions.jsonl",
+    "sha256": "b258ebd978a6d51b3b0b431b26926f958e56522beeb7da2984fea8333e21cec1",
+    "bytes": 504081
+  },
+  "train_answers": {
+    "path": "train/train/answers.jsonl",
+    "sha256": "0b5fe9d13edf5fae306bda9cafaf699c06b639846c8e1d9e41c39a86d1160b3d",
+    "bytes": 244269
+  },
+  "public_questions": {
+    "path": "public_test/public_test/questions.jsonl",
+    "sha256": "b33ae585ed5d4acdacbd6a2873d442e3a5673a8238b6e932827f40c48c158832",
+    "bytes": 163342
+  },
+  "historical_submissions": {
+    "experimental_v2_6_1": {
+      "path": "submissions/experimental_v2_6_1/submission.jsonl",
+      "sha256": "4bd5b831511cb2d0acca59dad950b93038b6f3ab65c11ca83efd3dfcaf7ec596",
+      "bytes": 47281
+    },
+    "v0": {
+      "path": "submissions/v0/submission.jsonl",
+      "sha256": "f258da965b559919d8184b06ad25c00480c437702ac8d3f877cf01e78a9ae9bd",
+      "bytes": 45420
+    },
+    "v1": {
+      "path": "submissions/v1/submission.jsonl",
+      "sha256": "390ded5e94206fa5b5d0eac56aaf5ea5d0e510fe3950db3ff44f6b200cbd849a",
+      "bytes": 44566
+    },
+    "v1_1": {
+      "path": "submissions/v1_1/submission.jsonl",
+      "sha256": "5a850ca7ca7c93f8f8d7248d513f44a555a5844a3626cdbcf45857d4226e13cf",
+      "bytes": 44563
+    },
+    "v1_2": {
+      "path": "submissions/v1_2/submission.jsonl",
+      "sha256": "4d2091ab5a8a06f53ef13f0ab29e5f1825dd59597174e8b4bcecb9ec719faedb",
+      "bytes": 44437
+    },
+    "v2_0": {
+      "path": "submissions/v2_0/submission.jsonl",
+      "sha256": "4d2091ab5a8a06f53ef13f0ab29e5f1825dd59597174e8b4bcecb9ec719faedb",
+      "bytes": 44437
+    },
+    "v2_1": {
+      "path": "submissions/v2_1/submission.jsonl",
+      "sha256": "4c27e704c1cf281d97d53b603e52bb9471269674b126234c55abbe7db0266705",
+      "bytes": 44437
+    },
+    "v2_3": {
+      "path": "submissions/v2_3/submission.jsonl",
+      "sha256": "de58869cb9a163292b278d2b452873191988ce7668ebafba0c63b26d26e5ba00",
+      "bytes": 45646
+    },
+    "v2_4": {
+      "path": "submissions/v2_4/submission.jsonl",
+      "sha256": "56284d49c6101fdd4ad1a94cc050a1b7228b18baf3e68198a1457ef7f0088c6d",
+      "bytes": 45474
+    },
+    "v2_5": {
+      "path": "submissions/v2_5/submission.jsonl",
+      "sha256": "3e5315fa7dbffa7d1f210bf2cf8cdbb5da0579d5e141595bf79b029177d82b8e",
+      "bytes": 46789
+    },
+    "v2_6": {
+      "path": "submissions/v2_6/submission.jsonl",
+      "sha256": "94a4e3bd4735b658094de9721c0033d8af4bd2a8aa2dd787dc89f991b7bad9b6",
+      "bytes": 47302
+    },
+    "v3_0": {
+      "path": "submissions/v3_0/submission.jsonl",
+      "sha256": "c8bf674c74f644fe2aad34d0618c4657783570c1d506c256f1cd0b2d6923c64b",
+      "bytes": 46883
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "revenue_definition": {
+    "formula": "SUM(item_line_amount - item_discount)",
+    "exclude_order_discount": true,
+    "exclude_vat": true,
+    "exclude_shipping_fee": true,
+    "include_delivering": true,
+    "exclude_cancelled": true,
+    "exclude_returned_full": true,
+    "exclude_returned_partial": true,
+    "order_date_basis": "order_placement_date",
+    "shift_cash_report_is_revenue": false
+  },
+  "cancellation_rate": {
+    "numerator": "cancelled_orders_placed_in_period",
+    "denominator": "all_orders_placed_in_period_all_statuses",
+    "rounding": "2_decimal_places_round_half_up"
+  },
+  "rounding_rules": {
+    "currency_vnd": "integer_round_half_up",
+    "currency_average": "integer_round_half_up",
+    "percentage": "2_decimal_places_round_half_up",
+    "general_average": "2_decimal_places_round_half_up",
+    "implementation": "decimal.Decimal with ROUND_HALF_UP"
+  },
+  "default_year_rules": {
+    "explicit_year_in_question": "MUST_RESPECT_EXPLICIT_YEAR",
+    "unspecified_year_month_or_quarter": {
+      "rule": "if period <= as_of_date then as_of_date.year else as_of_date.year - 1"
+    },
+    "unspecified_year_in_sheet": "use_year_from_sheet_or_file_name"
+  },
+  "comparison_periods": {
+    "change_formula": "current_period - previous_period",
+    "growth_percent_formula": "(current_period - previous_period) / previous_period * 100",
+    "month_to_date_previous_month": "same_number_of_days_from_day_1_to_as_of_day",
+    "tet_holiday": {
+      "period": "lunar_12_23_to_lunar_01_10",
+      "pre_tet_period": "same_number_of_days_immediately_before_lunar_12_23",
+      "calendar_source": "calendar.csv"
+    },
+    "shifts": {
+      "morning": "06:00-13:59",
+      "afternoon": "14:00-21:59",
+      "base_for_comparison": "morning"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "business_id": "dev_001",
+  "profiled_timestamp": "2026-11-03T21:22:49.870637",
+  "tables": {},
+  "primary_order_table": "Danh s├ích h├áng h├│a.xlsx::Sheet1",
+  "primary_item_detail_table": "So_chi_tiet_ban_hang.xlsx::Sheet1",
+  "canonical_columns": {
+    "order_id": "Mã barcode",
+    "date": null,
+    "revenue": null,
+    "status": null,
+    "item_name": "Unnamed: 1",
+    "item_quantity": null,
+    "item_amount": null
+  },
+  "status_filters": {
+    "active_statuses": [],
+    "cancel_statuses": []
+  },
+  "summary_row_rules": [],
+  "deduplication_policy": "DROP_EXACT_DUPLICATES_IF_TECHNICAL_EXPORT_OVERLAP"
+}

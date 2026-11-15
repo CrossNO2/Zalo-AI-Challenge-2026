@@ -1,0 +1,11 @@
+﻿FROM datamate-gated-v4b
+
+RUN pip install --no-cache-dir scikit-learn joblib
+
+COPY qwen_pipeline/apply_router_submission.py /app/qwen_pipeline/apply_router_submission.py
+COPY qwen_pipeline/oracle_router.joblib /app/qwen_pipeline/oracle_router.joblib
+COPY qwen_pipeline/gate_config_v5.json /app/qwen_pipeline/gate_config_v5.json
+COPY qwen_pipeline/predict_v5.sh /app/qwen_pipeline/predict_v5.sh
+
+RUN chmod +x /app/qwen_pipeline/predict_v5.sh
+ENTRYPOINT ["/app/qwen_pipeline/predict_v5.sh"]

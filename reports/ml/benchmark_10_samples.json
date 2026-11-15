@@ -1,0 +1,304 @@
+[
+  {
+    "category": "gross_revenue",
+    "custom_id": "s_q_674d53d4124d",
+    "prompt": "Câu hỏi: Tổng doanh thu trong ngày hôm nay là bao nhiêu?\nMã cửa hàng: biz_115\nNgày neo (as_of_date): 2026-05-11",
+    "expected_plan": {
+      "schema_version": "v1.0",
+      "question_id": "q_674d53d4124d",
+      "business_id": "biz_115",
+      "as_of_date": "2026-05-11",
+      "target_type": "number",
+      "intent": "METRIC_AGGREGATE",
+      "metric": "gross_revenue",
+      "aggregation": "SUM",
+      "dimension": null,
+      "time_window": {
+        "type": "TODAY",
+        "start_date": "2026-05-11",
+        "end_date": "2026-05-11",
+        "year": 2026,
+        "month": 5,
+        "quarter": 2,
+        "relative_days": null,
+        "calendar_ref": null
+      },
+      "comparison": null,
+      "filters": [],
+      "ranking": null,
+      "detail_attribute": null,
+      "unanswerable_context": null,
+      "clarification_state": "NONE",
+      "plan_metadata": null
+    }
+  },
+  {
+    "category": "gross_revenue",
+    "custom_id": "s_q_ee2a9e668ccc",
+    "prompt": "Câu hỏi: cho hoi dthu thang 3/2025 bao nhieu\nMã cửa hàng: biz_121\nNgày neo (as_of_date): 2026-09-20",
+    "expected_plan": {
+      "schema_version": "v1.0",
+      "question_id": "q_ee2a9e668ccc",
+      "business_id": "biz_121",
+      "as_of_date": "2026-09-20",
+      "target_type": "number",
+      "intent": "METRIC_AGGREGATE",
+      "metric": "gross_revenue",
+      "aggregation": "SUM",
+      "dimension": null,
+      "time_window": {
+        "type": "MONTH",
+        "start_date": "2025-03-01",
+        "end_date": "2025-03-31",
+        "year": 2025,
+        "month": 3,
+        "quarter": 1,
+        "relative_days": null,
+        "calendar_ref": null
+      },
+      "comparison": null,
+      "filters": [],
+      "ranking": null,
+      "detail_attribute": null,
+      "unanswerable_context": null,
+      "clarification_state": "NONE",
+      "plan_metadata": null
+    }
+  },
+  {
+    "category": "cancellation_rate",
+    "custom_id": "s_q_90ab41628eb0",
+    "prompt": "Câu hỏi: Tháng 2/2026 tỉ lệ đơn bị huỷ là bao nhiêu phần trăm?\nMã cửa hàng: biz_128\nNgày neo (as_of_date): 2026-09-07",
+    "expected_plan": {
+      "schema_version": "v1.0",
+      "question_id": "q_90ab41628eb0",
+      "business_id": "biz_128",
+      "as_of_date": "2026-09-07",
+      "target_type": "percent",
+      "intent": "METRIC_AGGREGATE",
+      "metric": "cancellation_rate",
+      "aggregation": "AVG",
+      "dimension": null,
+      "time_window": {
+        "type": "MONTH",
+        "start_date": "2026-02-01",
+        "end_date": "2026-02-28",
+        "year": 2026,
+        "month": 2,
+        "quarter": 1,
+        "relative_days": null,
+        "calendar_ref": null
+      },
+      "comparison": null,
+      "filters": [],
+      "ranking": null,
+      "detail_attribute": null,
+      "unanswerable_context": null,
+      "clarification_state": "NONE",
+      "plan_metadata": null
+    }
+  },
+  {
+    "category": "cancellation_rate",
+    "custom_id": "s_q_4f2f6570ecfc",
+    "prompt": "Câu hỏi: thang 1/2026 ti le don bi huy la bao nhieu %\nMã cửa hàng: biz_124\nNgày neo (as_of_date): 2026-05-25",
+    "expected_plan": {
+      "schema_version": "v1.0",
+      "question_id": "q_4f2f6570ecfc",
+      "business_id": "biz_124",
+      "as_of_date": "2026-05-25",
+      "target_type": "percent",
+      "intent": "METRIC_AGGREGATE",
+      "metric": "cancellation_rate",
+      "aggregation": "AVG",
+      "dimension": null,
+      "time_window": {
+        "type": "MONTH",
+        "start_date": "2026-01-01",
+        "end_date": "2026-01-31",
+        "year": 2026,
+        "month": 1,
+        "quarter": 1,
+        "relative_days": null,
+        "calendar_ref": null
+      },
+      "comparison": null,
+      "filters": [],
+      "ranking": null,
+      "detail_attribute": null,
+      "unanswerable_context": null,
+      "clarification_state": "NONE",
+      "plan_metadata": null
+    }
+  },
+  {
+    "category": "ranking",
+    "custom_id": "s_q_bd7f91b76149",
+    "prompt": "Câu hỏi: 5 mặt hàng bán chạy nhất tháng 6/2025 là những mặt hàng nào vậy?\nMã cửa hàng: biz_116\nNgày neo (as_of_date): 2026-09-03",
+    "expected_plan": {
+      "schema_version": "v1.0",
+      "question_id": "q_bd7f91b76149",
+      "business_id": "biz_116",
+      "as_of_date": "2026-09-03",
+      "target_type": "list",
+      "intent": "GROUP_BY_RANKING",
+      "metric": "quantity_sold",
+      "aggregation": "SUM",
+      "dimension": "product",
+      "time_window": {
+        "type": "MONTH",
+        "start_date": "2025-06-01",
+        "end_date": "2025-06-30",
+        "year": 2025,
+        "month": 6,
+        "quarter": 2,
+        "relative_days": null,
+        "calendar_ref": null
+      },
+      "comparison": null,
+      "filters": [],
+      "ranking": {
+        "criteria": [
+          {
+            "field": "METRIC",
+            "direction": "DESC"
+          },
+          {
+            "field": "CODE",
+            "direction": "ASC"
+          },
+          {
+            "field": "NAME",
+            "direction": "ASC"
+          }
+        ],
+        "limit": 5
+      },
+      "detail_attribute": null,
+      "unanswerable_context": null,
+      "clarification_state": "NONE",
+      "plan_metadata": null
+    }
+  },
+  {
+    "category": "ranking",
+    "custom_id": "s_q_26f9e148ca7f",
+    "prompt": "Câu hỏi: Cho mình 3 mặt hàng bán chạy nhất trong tháng 5/2025.\nMã cửa hàng: biz_115\nNgày neo (as_of_date): 2026-05-16",
+    "expected_plan": {
+      "schema_version": "v1.0",
+      "question_id": "q_26f9e148ca7f",
+      "business_id": "biz_115",
+      "as_of_date": "2026-05-16",
+      "target_type": "list",
+      "intent": "GROUP_BY_RANKING",
+      "metric": "quantity_sold",
+      "aggregation": "SUM",
+      "dimension": "product",
+      "time_window": {
+        "type": "MONTH",
+        "start_date": "2025-05-01",
+        "end_date": "2025-05-31",
+        "year": 2025,
+        "month": 5,
+        "quarter": 2,
+        "relative_days": null,
+        "calendar_ref": null
+      },
+      "comparison": null,
+      "filters": [],
+      "ranking": {
+        "criteria": [
+          {
+            "field": "METRIC",
+            "direction": "DESC"
+          },
+          {
+            "field": "CODE",
+            "direction": "ASC"
+          },
+          {
+            "field": "NAME",
+            "direction": "ASC"
+          }
+        ],
+        "limit": 3
+      },
+      "detail_attribute": null,
+      "unanswerable_context": null,
+      "clarification_state": "NONE",
+      "plan_metadata": null
+    }
+  },
+  {
+    "category": "unanswerable",
+    "custom_id": "s_q_ec52b91bfbd0",
+    "prompt": "Câu hỏi: dthu các đơn trả bằng COD và doanh thu các đơn trả bằng tiền mặt tháng này lần lượt là bao nhiêu\nMã cửa hàng: biz_130\nNgày neo (as_of_date): 2026-08-29",
+    "expected_plan": {
+      "schema_version": "v1.0",
+      "question_id": "q_ec52b91bfbd0",
+      "business_id": "biz_130",
+      "as_of_date": "2026-08-29",
+      "target_type": "unanswerable",
+      "intent": "UNANSWERABLE",
+      "metric": null,
+      "aggregation": null,
+      "dimension": null,
+      "time_window": {
+        "type": "NONE",
+        "start_date": null,
+        "end_date": null,
+        "year": null,
+        "month": null,
+        "quarter": null,
+        "relative_days": null,
+        "calendar_ref": null
+      },
+      "comparison": null,
+      "filters": [],
+      "ranking": null,
+      "detail_attribute": null,
+      "unanswerable_context": {
+        "reason_category": "OUT_OF_BUSINESS_SCOPE",
+        "detail": "Verified unanswerable question per official ground truth."
+      },
+      "clarification_state": "NONE",
+      "plan_metadata": null
+    }
+  },
+  {
+    "category": "unanswerable",
+    "custom_id": "s_q_b376cbe01666",
+    "prompt": "Câu hỏi: tháng này, bạch hùng ngân ghi nợ thêm bn tiền và đã trả nợ được bao nhiêu\nMã cửa hàng: biz_112\nNgày neo (as_of_date): 2026-07-31",
+    "expected_plan": {
+      "schema_version": "v1.0",
+      "question_id": "q_b376cbe01666",
+      "business_id": "biz_112",
+      "as_of_date": "2026-07-31",
+      "target_type": "unanswerable",
+      "intent": "UNANSWERABLE",
+      "metric": null,
+      "aggregation": null,
+      "dimension": null,
+      "time_window": {
+        "type": "NONE",
+        "start_date": null,
+        "end_date": null,
+        "year": null,
+        "month": null,
+        "quarter": null,
+        "relative_days": null,
+        "calendar_ref": null
+      },
+      "comparison": null,
+      "filters": [],
+      "ranking": null,
+      "detail_attribute": null,
+      "unanswerable_context": {
+        "reason_category": "OUT_OF_BUSINESS_SCOPE",
+        "detail": "Verified unanswerable question per official ground truth."
+      },
+      "clarification_state": "NONE",
+      "plan_metadata": null
+    }
+  }
+]

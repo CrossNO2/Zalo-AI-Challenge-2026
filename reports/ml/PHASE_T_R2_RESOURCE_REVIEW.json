@@ -1,0 +1,139 @@
+{
+  "hardware_environment": {
+    "device_name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+    "compute_capability": "8.6 (Ampere)",
+    "nominal_vram_mb": 6144,
+    "nominal_vram_status": "VERIFIED",
+    "measured_cold_idle_vram_used_mb": 143,
+    "measured_cold_idle_vram_used_status": "MEASURED",
+    "available_cold_vram_mb": 6001,
+    "available_cold_vram_status": "MEASURED",
+    "practical_usable_vram_under_windows_mb": 5161,
+    "practical_usable_vram_status": "MEASURED",
+    "physical_ram_mb": 16384,
+    "physical_ram_status": "VERIFIED",
+    "os": "Windows 11 Home 64-bit",
+    "os_status": "VERIFIED"
+  },
+  "memory_components_breakdown": {
+    "base_model_weights_nf4": {
+      "allocated_mb": 2400.0,
+      "allocated_mib": 2288.8,
+      "classification": "ESTIMATED",
+      "assumptions": "4.02B backbone parameters in 4-bit NF4 (0.5 B/param = 2,010 MB) plus quantized embeddings (248,320 * 2,560) and double quantization scale factors (approx 390 MB)."
+    },
+    "lora_adapter_weights": {
+      "allocated_mb": 56.5,
+      "allocated_mib": 53.9,
+      "classification": "ESTIMATED",
+      "assumptions": "28,246,016 trainable parameters (rank 16 across 248 linear modules) stored in FP16 (2 bytes per parameter)."
+    },
+    "gradients": {
+      "allocated_mb": 56.5,
+      "allocated_mib": 53.9,
+      "classification": "ESTIMATED",
+      "assumptions": "Allocated only for trainable parameters (28,246,016 params * 2 bytes FP16)."
+    },
+    "optimizer_states_paged_adamw_8bit": {
+      "allocated_mb": 56.5,
+      "allocated_mib": 53.9,
+      "classification": "ESTIMATED",
+      "assumptions": "28,246,016 params * 2 states * 1 byte. Uses BitsAndBytes paged optimizer which offloads to host RAM if VRAM is exhausted."
+    },
+    "activations_with_gradient_checkpointing_s512": {
+      "allocated_mb": 320.0,
+      "allocated_mib": 305.2,
+      "classification": "ESTIMATED",
+      "assumptions": "batch_size=1, seq_len=512, gradient_checkpointing non-reentrant storing only boundary hidden states across 32 layers."
+    },
+    "activations_with_gradient_checkpointing_s1024": {
+      "allocated_mb": 640.0,
+      "allocated_mib": 610.4,
+      "classification": "ESTIMATED",
+      "assumptions": "batch_size=1, seq_len=1024, gradient_checkpointing non-reentrant storing only boundary hidden states across 32 layers."
+    },
+    "loss_and_logits_temporary_buffer_s512_fp32": {
+      "forward_logits_mb": 508.6,
+      "forward_logits_mib": 485.0,
+      "backward_gradient_buffer_mb": 508.6,
+      "backward_gradient_buffer_mib": 485.0,
+      "classification": "ESTIMATED",
+      "assumptions": "1 * 512 * 248,320 * 4 bytes in native PyTorch CrossEntropyLoss. Logits and gradient buffer coexist momentarily during backward before deallocation."
+    },
+    "loss_and_logits_temporary_buffer_s1024_fp32": {
+      "forward_logits_mb": 1017.1,
+      "forward_logits_mib": 970.0,
+      "backward_gradient_buffer_mb": 1017.1,
+      "backward_gradient_buffer_mib": 970.0,
+      "classification": "ESTIMATED",
+      "assumptions": "1 * 1024 * 248,320 * 4 bytes in native PyTorch CrossEntropyLoss. Logits and gradient buffer coexist momentarily during backward before deallocation."
+    },
+    "cuda_context_and_allocator_overhead": {
+      "allocated_mb": 550.0,
+      "allocated_mib": 524.5,
+      "classification": "ESTIMATED",
+      "assumptions": "PyTorch CUDA driver context and allocator workspace reservation on Windows 11."
+    }
+  },
+  "scenarios_recalculation": {
+    "smoke_test_s512_batch1": {
+      "scenario": "Tiny Smoke Test (seq_len=512, batch_size=1, grad_accum=1)",
+      "base_weights_mb": 2400.0,
+      "lora_plus_optimizer_plus_grads_mb": 169.5,
+      "activations_mb": 320.0,
+      "peak_loss_buffer_mb": 508.6,
+      "cuda_overhead_mb": 550.0,
+      "estimated_peak_vram_mb": 3948.1,
+      "estimated_peak_vram_mib": 3765.2,
+      "headroom_nominal_6144mb": 2195.9,
+      "headroom_practical_5161mb": 1212.9,
+      "feasibility_verdict": "SAFE_FEASIBLE",
+      "confidence": "HIGH"
+    },
+    "full_training_s512_batch1_gradaccum16": {
+      "scenario": "Recommended Full Training (seq_len=512, batch_size=1, grad_accum=16)",
+      "base_weights_mb": 2400.0,
+      "lora_plus_optimizer_plus_grads_mb": 169.5,
+      "activations_mb": 320.0,
+      "peak_loss_buffer_mb": 508.6,
+      "cuda_overhead_mb": 550.0,
+      "estimated_peak_vram_mb": 3948.1,
+      "estimated_peak_vram_mib": 3765.2,
+      "headroom_nominal_6144mb": 2195.9,
+      "headroom_practical_5161mb": 1212.9,
+      "feasibility_verdict": "SAFE_FEASIBLE (Covers 100% of DataMate dataset with 0.0% sequence truncation)",
+      "confidence": "HIGH"
+    },
+    "full_training_s1024_batch1_gradaccum16": {
+      "scenario": "Unconstrained Full Training (seq_len=1024, batch_size=1, grad_accum=16)",
+      "base_weights_mb": 2400.0,
+      "lora_plus_optimizer_plus_grads_mb": 169.5,
+      "activations_mb": 640.0,
+      "peak_loss_buffer_mb": 1017.1,
+      "cuda_overhead_mb": 550.0,
+      "estimated_peak_vram_mb": 4776.6,
+      "estimated_peak_vram_mib": 4555.3,
+      "headroom_nominal_6144mb": 1367.4,
+      "headroom_practical_5161mb": 384.4,
+      "feasibility_verdict": "RISK_OF_OOM_ON_WINDOWS (Headroom of 384 MB is too narrow for dynamic desktop spikes)",
+      "confidence": "MEDIUM"
+    }
+  },
+  "host_ram_review": {
+    "measured_idle_host_ram_used_mb": 7500.0,
+    "classification_idle": "MEASURED",
+    "python_process_loading_buffers_mb": 3500.0,
+    "classification_buffers": "ESTIMATED",
+    "dataset_in_memory_mb": 50.0,
+    "classification_dataset": "ESTIMATED",
+    "paged_optimizer_buffer_mb": 1000.0,
+    "classification_optimizer_ram": "ESTIMATED",
+    "estimated_total_peak_host_ram_mb": 12050.0,
+    "headroom_host_ram_mb": 4334.0,
+    "recommendation": "Close non-essential desktop applications (browsers, background tasks) before running any training to ensure >= 8 GB free host RAM."
+  },
+  "uncertainties_and_unknowns": {
+    "triton_windows_kernel": "UNKNOWN (Triton is unsupported on Windows without community patches; bypassed by choosing seq_len=512)",
+    "pytorch_allocator_fragmentation": "ESTIMATED at 550 MB based on typical Windows PyTorch caching behavior."
+  }
+}

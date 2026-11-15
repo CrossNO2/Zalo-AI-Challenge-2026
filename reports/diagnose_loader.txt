@@ -1,0 +1,295 @@
+﻿== 1. DUONG DAN CAC STORE ==
+  biz_101 [train] D:\Github\Zalo AI Challenge\train\train\data\biz_101
+      3 file: ['README.md', 'ban_hang.csv', 'pos.sqlite']
+  biz_102 [train] D:\Github\Zalo AI Challenge\train\train\data\biz_102
+      3 file: ['DanhSachQuyDoi.xlsx', 'DonHang_ChiTiet.xlsx', 'README.md']
+  biz_103 [train] D:\Github\Zalo AI Challenge\train\train\data\biz_103
+      3 file: ['DanhSachQuyDoi.xlsx', 'DonHang_ChiTiet.xlsx', 'README.md']
+  biz_104 [train] D:\Github\Zalo AI Challenge\train\train\data\biz_104
+      3 file: ['DanhSachQuyDoi.xlsx', 'DonHang_ChiTiet.xlsx', 'README.md']
+  biz_105 [train] D:\Github\Zalo AI Challenge\train\train\data\biz_105
+      7 file: ['BangGia.xlsx', 'DanhMuc.xlsx', 'README.md', 'SoBanHang_1.xlsx', 'SoBanHang_2026.xlsx', 'SoNhapHang.xlsx', 'TonKho.xlsx']
+  biz_106 [train] D:\Github\Zalo AI Challenge\train\train\data\biz_106
+      11 file: ['BaoCaoTonKho.xlsx', 'DanhSachChiTietNhapHang.xlsx', 'DanhSachDonViTinh.xlsx', 'DanhSachHoaDon.xlsx', 'DanhSachHoaDonChiTiet_1.xlsx', 'DanhSachHoaDonChiTiet_2.xlsx', 'DanhSachKhachHang.xlsx', 'DanhSachNhapHang.xlsx', 'DanhSachSanPham.xlsx', 'README.md', 'SoQuy.xlsx']
+  biz_107 [train] D:\Github\Zalo AI Challenge\train\train\data\biz_107
+      2 file: ['README.md', 'SoBanHang.xlsx']
+  biz_108 [train] D:\Github\Zalo AI Challenge\train\train\data\biz_108
+      8 file: ['BaoCaoTonKho.xlsx', 'DanhSachChiTietNhapHang.xlsx', 'DanhSachHoaDon.xlsx', 'DanhSachHoaDonChiTiet.xlsx', 'DanhSachKhachHang.xlsx', 'DanhSachNhapHang.xlsx', 'DanhSachSanPham.xlsx', 'README.md']
+  biz_109 [train] D:\Github\Zalo AI Challenge\train\train\data\biz_109
+      3 file: ['DanhSachHoaDonChiTiet.xlsx', 'DuLieuBanHang.xlsx', 'README.md']
+  biz_110 [train] D:\Github\Zalo AI Challenge\train\train\data\biz_110
+      2 file: ['README.md', 'danh_sach_hoa_don.csv']
+  biz_111 [train] D:\Github\Zalo AI Challenge\train\train\data\biz_111
+      6 file: ['README.md', 'chi_tiet_don.csv', 'don_hang.csv', 'khach_hang.csv', 'san_pham.csv', 'thanh_toan.csv']
+  biz_112 [train] D:\Github\Zalo AI Challenge\train\train\data\biz_112
+      4 file: ['Danh sΓö£├¡ch hΓö£├íng hΓö£Γöéa.xlsx', 'README.md', 'So_chi_tiet_ban_hang_1.xlsx', 'So_chi_tiet_ban_hang_2026.xlsx']
+  biz_113 [train] D:\Github\Zalo AI Challenge\train\train\data\biz_113
+      2 file: ['README.md', 'SoBanHang.xlsx']
+  biz_114 [train] D:\Github\Zalo AI Challenge\train\train\data\biz_114
+      2 file: ['README.md', 'ban_hang.csv']
+  biz_115 [train] D:\Github\Zalo AI Challenge\train\train\data\biz_115
+      5 file: ['B├ƒΓòæ├║ng kΓö£┬¼ phi├ƒΓòæΓöÉu giao hΓö£├íng.xlsx', 'Chi ti├ƒΓòæΓöÉt cΓö£Γöñng n├ƒΓòù├║ theo h├ƒΓòæ├¡n.xlsx', 'Danh sΓö£├¡ch hΓö£├íng hΓö£Γöéa.xlsx', 'README.md', 'So_chi_tiet_ban_hang.xlsx']
+  biz_116 [train] D:\Github\Zalo AI Challenge\train\train\data\biz_116
+      2 file: ['Bao_cao_ban_hang.xlsx', 'README.md']
+  biz_117 [train] D:\Github\Zalo AI Challenge\train\train\data\biz_117
+      8 file: ['BangGia.xlsx', 'DanhMuc.xlsx', 'README.md', 'SoBanHang.xlsx', 'SoGiaoHang.xlsx', 'SoHanNo.xlsx', 'SoNhapHang.xlsx', 'TonKho.xlsx']
+  biz_118 [train] D:\Github\Zalo AI Challenge\train\train\data\biz_118
+      5 file: ['B├ƒΓòæ├║ng kΓö£┬¼ phi├ƒΓòæΓöÉu giao hΓö£├íng.xlsx', 'Chi ti├ƒΓòæΓöÉt cΓö£Γöñng n├ƒΓòù├║ theo h├ƒΓòæ├¡n.xlsx', 'Danh sΓö£├¡ch hΓö£├íng hΓö£Γöéa.xlsx', 'README.md', 'So_chi_tiet_ban_hang.xlsx']
+  biz_119 [train] D:\Github\Zalo AI Challenge\train\train\data\biz_119
+      11 file: ['BaoCaoTonKho.xlsx', 'DanhSachChiTietNhapHang.xlsx', 'DanhSachHoaDon.xlsx', 'DanhSachHoaDonChiTiet.xlsx', 'DanhSachHoaDonChiTietLo.xlsx', 'DanhSachKhachHang.xlsx', 'DanhSachLoHang.xlsx', 'DanhSachNhapHang.xlsx', 'DanhSachSanPham.xlsx', 'DanhSachThuoc.xlsx', 'README.md']
+  biz_120 [train] D:\Github\Zalo AI Challenge\train\train\data\biz_120
+      11 file: ['BaoCaoTonKho.xlsx', 'DanhSachChiTietNhapHang.xlsx', 'DanhSachHoaDon.xlsx', 'DanhSachHoaDonChiTiet.xlsx', 'DanhSachHoaDonChiTietLo.xlsx', 'DanhSachKhachHang.xlsx', 'DanhSachLoHang.xlsx', 'DanhSachNhapHang.xlsx', 'DanhSachSanPham.xlsx', 'DanhSachThuoc.xlsx', 'README.md']
+  biz_121 [train] D:\Github\Zalo AI Challenge\train\train\data\biz_121
+      3 file: ['DonHang_ChiTiet.xlsx', 'DuLieuXuat.xlsx', 'README.md']
+  biz_122 [train] D:\Github\Zalo AI Challenge\train\train\data\biz_122
+      10 file: ['DanhSachQuyDoi.xlsx', 'DanhSachSanPham.xlsx', 'DanhSachThuoc.xlsx', 'DonHang_ChiTiet_1.xlsx', 'DonHang_ChiTiet_2026.xlsx', 'DonHang_Lo_1.xlsx', 'DonHang_Lo_2.xlsx', 'DonNhapHang.xlsx', 'DonNhapHang_ChiTiet.xlsx', 'README.md']
+  biz_123 [train] D:\Github\Zalo AI Challenge\train\train\data\biz_123
+      2 file: ['README.md', 'pos.sqlite']
+  biz_124 [train] D:\Github\Zalo AI Challenge\train\train\data\biz_124
+      14 file: ['BanHang_BanTheoLo.xlsx', 'BanHang_ChiTietHoaDon.xlsx', 'BanHang_DonViQuyDoi.xlsx', 'BanHang_HangHoa.xlsx', 'BanHang_HoaDon.xlsx', 'BanHang_KhachHang.xlsx', 'BanHang_LichSuGia.xlsx', 'BanHang_LoHang.xlsx', 'BanHang_PhieuThu.xlsx', 'BanHang_Thuoc.xlsx', 'README.md', 'SoTay_ChiPhi.xlsx'] ...
+  biz_125 [train] D:\Github\Zalo AI Challenge\train\train\data\biz_125
+      2 file: ['README.md', 'ban_hang.csv']
+  biz_126 [train] D:\Github\Zalo AI Challenge\train\train\data\biz_126
+      2 file: ['README.md', 'SoBanHang.xlsx']
+  biz_127 [train] D:\Github\Zalo AI Challenge\train\train\data\biz_127
+      6 file: ['README.md', 'chi_tiet_don.csv', 'don_hang.csv', 'khach_hang.csv', 'san_pham.csv', 'thanh_toan.csv']
+  biz_128 [train] D:\Github\Zalo AI Challenge\train\train\data\biz_128
+      9 file: ['BaoCaoTonKho.xlsx', 'DanhSachChiTietNhapHang.xlsx', 'DanhSachHoaDon.xlsx', 'DanhSachHoaDonChiTiet.xlsx', 'DanhSachHoaDonPhongBan.xlsx', 'DanhSachKhachHang.xlsx', 'DanhSachNhapHang.xlsx', 'DanhSachSanPham.xlsx', 'README.md']
+  biz_129 [train] D:\Github\Zalo AI Challenge\train\train\data\biz_129
+      6 file: ['README.md', 'chi_tiet_don.csv', 'don_hang.csv', 'khach_hang.csv', 'san_pham.csv', 'thanh_toan.csv']
+  biz_130 [train] D:\Github\Zalo AI Challenge\train\train\data\biz_130
+      4 file: ['Danh sΓö£├¡ch hΓö£├íng hΓö£Γöéa.xlsx', 'README.md', 'So_chi_tiet_ban_hang_1.xlsx', 'So_chi_tiet_ban_hang_2.xlsx']
+  dev_001 [public] D:\Github\Zalo AI Challenge\colab_submission_pack\public_test\data\dev_001
+      2 file: ['README.md', 'dev_001_profile.json']
+  dev_001 [public] D:\Github\Zalo AI Challenge\data\public_test\data\dev_001
+      3 file: ['Danh s├ích h├áng h├│a.xlsx', 'README.md', 'So_chi_tiet_ban_hang.xlsx']
+  dev_001 [public] D:\Github\Zalo AI Challenge\public_test\public_test\data\dev_001
+      3 file: ['Danh sΓö£├¡ch hΓö£├íng hΓö£Γöéa.xlsx', 'README.md', 'So_chi_tiet_ban_hang.xlsx']
+  dev_002 [public] D:\Github\Zalo AI Challenge\colab_submission_pack\public_test\data\dev_002
+      2 file: ['README.md', 'dev_002_profile.json']
+  dev_002 [public] D:\Github\Zalo AI Challenge\data\public_test\data\dev_002
+      19 file: ['BanHang_T10_2025.xlsx', 'BanHang_T11_2025.xlsx', 'BanHang_T12_2025.xlsx', 'BanHang_T1_2025.xlsx', 'BanHang_T1_2026.xlsx', 'BanHang_T2_2025.xlsx', 'BanHang_T2_2026.xlsx', 'BanHang_T3_2025.xlsx', 'BanHang_T3_2026.xlsx', 'BanHang_T4_2025.xlsx', 'BanHang_T4_2026.xlsx', 'BanHang_T5_2025.xlsx'] ...
+  dev_002 [public] D:\Github\Zalo AI Challenge\public_test\public_test\data\dev_002
+      19 file: ['BanHang_T10_2025.xlsx', 'BanHang_T11_2025.xlsx', 'BanHang_T12_2025.xlsx', 'BanHang_T1_2025.xlsx', 'BanHang_T1_2026.xlsx', 'BanHang_T2_2025.xlsx', 'BanHang_T2_2026.xlsx', 'BanHang_T3_2025.xlsx', 'BanHang_T3_2026.xlsx', 'BanHang_T4_2025.xlsx', 'BanHang_T4_2026.xlsx', 'BanHang_T5_2025.xlsx'] ...
+  dev_003 [public] D:\Github\Zalo AI Challenge\colab_submission_pack\public_test\data\dev_003
+      2 file: ['README.md', 'dev_003_profile.json']
+  dev_003 [public] D:\Github\Zalo AI Challenge\data\public_test\data\dev_003
+      8 file: ['BanHang_PhieuThu.xlsx', 'BanHang_TongHop_2025.xlsx', 'BanHang_TongHop_2026.xlsx', 'BaoCaoCa.xlsx', 'README.md', 'SoTay_ChiPhi.xlsx', 'SoTay_NhapHang.xlsx', 'ton_kho.csv']
+  dev_003 [public] D:\Github\Zalo AI Challenge\public_test\public_test\data\dev_003
+      8 file: ['BanHang_PhieuThu.xlsx', 'BanHang_TongHop_2025.xlsx', 'BanHang_TongHop_2026.xlsx', 'BaoCaoCa.xlsx', 'README.md', 'SoTay_ChiPhi.xlsx', 'SoTay_NhapHang.xlsx', 'ton_kho.csv']
+  dev_004 [public] D:\Github\Zalo AI Challenge\colab_submission_pack\public_test\data\dev_004
+      2 file: ['README.md', 'dev_004_profile.json']
+  dev_004 [public] D:\Github\Zalo AI Challenge\data\public_test\data\dev_004
+      8 file: ['BangGia.xlsx', 'DanhMuc.xlsx', 'README.md', 'SoBanHang.xlsx', 'SoGiaoHang.xlsx', 'SoHanNo.xlsx', 'SoNhapHang.xlsx', 'TonKho.xlsx']
+  dev_004 [public] D:\Github\Zalo AI Challenge\public_test\public_test\data\dev_004
+      8 file: ['BangGia.xlsx', 'DanhMuc.xlsx', 'README.md', 'SoBanHang.xlsx', 'SoGiaoHang.xlsx', 'SoHanNo.xlsx', 'SoNhapHang.xlsx', 'TonKho.xlsx']
+  dev_005 [public] D:\Github\Zalo AI Challenge\colab_submission_pack\public_test\data\dev_005
+      2 file: ['README.md', 'dev_005_profile.json']
+  dev_005 [public] D:\Github\Zalo AI Challenge\data\public_test\data\dev_005
+      24 file: ['BanHang_Thang01_2025.xlsx', 'BanHang_Thang01_2026.xlsx', 'BanHang_Thang02_2025.xlsx', 'BanHang_Thang02_2026.xlsx', 'BanHang_Thang03_2025.xlsx', 'BanHang_Thang03_2026.xlsx', 'BanHang_Thang04_2025.xlsx', 'BanHang_Thang04_2026.xlsx', 'BanHang_Thang05_2025.xlsx', 'BanHang_Thang05_2026.xlsx', 'BanHang_Thang06_2025.xlsx', 'BanHang_Thang07_2025.xlsx'] ...
+  dev_005 [public] D:\Github\Zalo AI Challenge\public_test\public_test\data\dev_005
+      24 file: ['BanHang_Thang01_2025.xlsx', 'BanHang_Thang01_2026.xlsx', 'BanHang_Thang02_2025.xlsx', 'BanHang_Thang02_2026.xlsx', 'BanHang_Thang03_2025.xlsx', 'BanHang_Thang03_2026.xlsx', 'BanHang_Thang04_2025.xlsx', 'BanHang_Thang04_2026.xlsx', 'BanHang_Thang05_2025.xlsx', 'BanHang_Thang05_2026.xlsx', 'BanHang_Thang06_2025.xlsx', 'BanHang_Thang07_2025.xlsx'] ...
+  dev_006 [public] D:\Github\Zalo AI Challenge\colab_submission_pack\public_test\data\dev_006
+      2 file: ['README.md', 'dev_006_profile.json']
+  dev_006 [public] D:\Github\Zalo AI Challenge\data\public_test\data\dev_006
+      2 file: ['README.md', 'pos.sqlite']
+  dev_006 [public] D:\Github\Zalo AI Challenge\public_test\public_test\data\dev_006
+      2 file: ['README.md', 'pos.sqlite']
+  dev_007 [public] D:\Github\Zalo AI Challenge\colab_submission_pack\public_test\data\dev_007
+      2 file: ['README.md', 'dev_007_profile.json']
+  dev_007 [public] D:\Github\Zalo AI Challenge\data\public_test\data\dev_007
+      4 file: ['README.md', 'chi_tiet_hoa_don.csv', 'chi_tiet_nhap_hang.csv', 'danh_muc_hang.csv']
+  dev_007 [public] D:\Github\Zalo AI Challenge\public_test\public_test\data\dev_007
+      4 file: ['README.md', 'chi_tiet_hoa_don.csv', 'chi_tiet_nhap_hang.csv', 'danh_muc_hang.csv']
+  dev_008 [public] D:\Github\Zalo AI Challenge\colab_submission_pack\public_test\data\dev_008
+      2 file: ['README.md', 'dev_008_profile.json']
+  dev_008 [public] D:\Github\Zalo AI Challenge\data\public_test\data\dev_008
+      5 file: ['ChiTietHoaDon_1.xlsx', 'ChiTietHoaDon_2.xlsx', 'ChiTietNhapHang.xlsx', 'DanhMucHang.xlsx', 'README.md']
+  dev_008 [public] D:\Github\Zalo AI Challenge\public_test\public_test\data\dev_008
+      5 file: ['ChiTietHoaDon_1.xlsx', 'ChiTietHoaDon_2.xlsx', 'ChiTietNhapHang.xlsx', 'DanhMucHang.xlsx', 'README.md']
+  dev_009 [public] D:\Github\Zalo AI Challenge\colab_submission_pack\public_test\data\dev_009
+      2 file: ['README.md', 'dev_009_profile.json']
+  dev_009 [public] D:\Github\Zalo AI Challenge\data\public_test\data\dev_009
+      2 file: ['README.md', 'danh_sach_hoa_don.csv']
+  dev_009 [public] D:\Github\Zalo AI Challenge\public_test\public_test\data\dev_009
+      2 file: ['README.md', 'danh_sach_hoa_don.csv']
+  dev_010 [public] D:\Github\Zalo AI Challenge\colab_submission_pack\public_test\data\dev_010
+      2 file: ['README.md', 'dev_010_profile.json']
+  dev_010 [public] D:\Github\Zalo AI Challenge\data\public_test\data\dev_010
+      6 file: ['README.md', 'chi_tiet_don.csv', 'don_hang.csv', 'khach_hang.csv', 'san_pham.csv', 'thanh_toan.csv']
+  dev_010 [public] D:\Github\Zalo AI Challenge\public_test\public_test\data\dev_010
+      6 file: ['README.md', 'chi_tiet_don.csv', 'don_hang.csv', 'khach_hang.csv', 'san_pham.csv', 'thanh_toan.csv']
+  dev_011 [public] D:\Github\Zalo AI Challenge\colab_submission_pack\public_test\data\dev_011
+      2 file: ['README.md', 'dev_011_profile.json']
+  dev_011 [public] D:\Github\Zalo AI Challenge\data\public_test\data\dev_011
+      2 file: ['README.md', 'SoBanHang.xlsx']
+  dev_011 [public] D:\Github\Zalo AI Challenge\public_test\public_test\data\dev_011
+      2 file: ['README.md', 'SoBanHang.xlsx']
+  dev_012 [public] D:\Github\Zalo AI Challenge\colab_submission_pack\public_test\data\dev_012
+      2 file: ['README.md', 'dev_012_profile.json']
+  dev_012 [public] D:\Github\Zalo AI Challenge\data\public_test\data\dev_012
+      3 file: ['DanhSachTho.xlsx', 'README.md', 'SoSuaXe.xlsx']
+  dev_012 [public] D:\Github\Zalo AI Challenge\public_test\public_test\data\dev_012
+      3 file: ['DanhSachTho.xlsx', 'README.md', 'SoSuaXe.xlsx']
+  dev_013 [public] D:\Github\Zalo AI Challenge\colab_submission_pack\public_test\data\dev_013
+      2 file: ['README.md', 'dev_013_profile.json']
+  dev_013 [public] D:\Github\Zalo AI Challenge\data\public_test\data\dev_013
+      4 file: ['BanHang_2025.xlsx', 'BanHang_2026.xlsx', 'QuanLy.xlsx', 'README.md']
+  dev_013 [public] D:\Github\Zalo AI Challenge\public_test\public_test\data\dev_013
+      4 file: ['BanHang_2025.xlsx', 'BanHang_2026.xlsx', 'QuanLy.xlsx', 'README.md']
+  dev_014 [public] D:\Github\Zalo AI Challenge\colab_submission_pack\public_test\data\dev_014
+      2 file: ['README.md', 'dev_014_profile.json']
+  dev_014 [public] D:\Github\Zalo AI Challenge\data\public_test\data\dev_014
+      4 file: ['README.md', 'SoBanHang.xlsx', 'SoNo.xlsx', 'ThuMayCu.xlsx']
+  dev_014 [public] D:\Github\Zalo AI Challenge\public_test\public_test\data\dev_014
+      4 file: ['README.md', 'SoBanHang.xlsx', 'SoNo.xlsx', 'ThuMayCu.xlsx']
+
+== 2. CHAN DOAN BO DOC cho: ['biz_101', 'biz_102', 'dev_001', 'dev_006'] ==
+
+-- biz_101 tai D:\Github\Zalo AI Challenge\train\train\data\biz_101
+   [ban_hang.csv enc=utf-8-sig rows=40]
+     Gi├í b├ín | Kß║┐t quß║ú | Nß╗Öi dung | Ng├áy th├íng | ─É╞ín vß╗ï (t├¡nh) | so_luong | Thanh tien | Quy ra ─ÉV lß║╗ | M├ú h├│a ─æ╞ín | ─Éß╗æi t├íc
+     560,000 | Xong | Bß╗Öt ngß╗ìt Ajinomo | 1 thg 6 2025 | th├╣ng | 1 | 560,000 | 20 | ORD000001 | Kh├ích lß║╗
+     4,000 | Xong | M├¼ 3 Miß╗ün t├┤m h├╣ | 1 thg 6 2025 | g├│i | 1 | 4,000 | 1 | ORD000002 | Kh├ích lß║╗
+     4,000 | Xong | Trß╗⌐ng g├á so | 1 thg 6 2025 | quß║ú | 1 | 4,000 | 1 | ORD000002 | Kh├ích lß║╗
+     12,000 | Xong | X├á b├┤ng Lifebuoy | 1 thg 6 2025 | cß╗Ñc | 4 | 48,000 | 4 | ORD000002 | Kh├ích lß║╗
+     26,000 | Xong | ─É╞░ß╗¥ng Bi├¬n H├▓a 1 | 1 thg 6 2025 | g├│i | 3 | 78,000 | 3 | ORD000002 | Kh├ích lß║╗
+
+-- biz_102 tai D:\Github\Zalo AI Challenge\train\train\data\biz_102
+   [DanhSachQuyDoi.xlsx | sheet 'Sheet1' rows=40]
+     T├¬n sß║ún phß║⌐m | ─É╞ín vß╗ï quy ─æß╗òi | Tß╗ë lß╗ç quy ─æß╗òi | ─É╞ín vß╗ï c╞í bß║ún
+     Coca Cola 330ml | lß╗æc | 6 | lon
+     Coca Cola 330ml | th├╣ng | 24 | lon
+     Pepsi 330ml | lß╗æc | 6 | lon
+     Pepsi 330ml | th├╣ng | 24 | lon
+     Sting d├óu 330ml | lß╗æc | 6 | chai
+   [DonHang_ChiTiet.xlsx | sheet 'T01_2025' rows=40]
+     M├ú ─æ╞ín h├áng | Ng├áy ─æß║╖t h├áng | Trß║íng th├íi ─æ╞ín h | T├¬n kh├ích h├áng | T├¬n sß║ún phß║⌐m | Sß╗æ l╞░ß╗úng sß║ún phß║⌐ | Gi├í sß║ún phß║⌐m | Tß╗òng tiß╗ün | ─É╞ín vß╗ï t├¡nh
+     ORD000001 | 01/01/2025 | ─É├ú ho├án th├ánh | Tß║í S╞ín Hß║úi | N╞░ß╗¢c mß║»m Nam Ng╞░ | 1 | 38,000 | 38,000 | chai
+     ORD000002 | 01/01/2025 | ─É├ú ho├án th├ánh | lß║╗ | Gß║ío th╞ím Jasmine | 1 | 20000 | 20000 | kg
+     ORD000002 | 01/01/2025 | ─É├ú ho├án th├ánh | lß║╗ | Sß╗»a TH true MILK | 1 | 8,500 | 8,500 | hß╗Öp
+     ORD000002 | 01/01/2025 | ─É├ú ho├án th├ánh | lß║╗ | Dß║ºu ─ân Simply 2L | 1 | 115000 | 115000 | chai
+     ORD000003 | 01/01/2025 | ─É├ú ho├án th├ánh | Hß╗ô H├á C╞░ß╗¥ng | Gß║ío ST25 | 1 bao 25kg | 800,000 | 800,000 | bao 25kg
+   [DonHang_ChiTiet.xlsx | sheet 'T02_2025' rows=40]
+     M├ú ─æ╞ín h├áng | Ng├áy ─æß║╖t h├áng | Trß║íng th├íi ─æ╞ín h | T├¬n kh├ích h├áng | T├¬n sß║ún phß║⌐m | Sß╗æ l╞░ß╗úng sß║ún phß║⌐ | Gi├í sß║ún phß║⌐m | Tß╗òng tiß╗ün | ─É╞ín vß╗ï t├¡nh
+     ORD002712 | 01/02/2025 | ─É├ú ho├án th├ánh | Hß╗⌐a Minh Linh | Bia Heineken 330 | 3 | 21,000 | 63000 | lon
+     ORD002712 | 01/02/2025 | ─É├ú ho├án th├ánh | Hß╗⌐a Minh Linh | Sting d├óu 330ml | 1 chai | 10000 | 10,000 | chai
+     ORD002712 | 01/02/2025 | ─É├ú ho├án th├ánh | Hß╗⌐a Minh Linh | Sß╗»a t╞░╞íi Vinamil | 2 | 8,400 | 16800 | hß╗Öp
+     ORD002712 | 01/02/2025 | ─É├ú ho├án th├ánh | Hß╗⌐a Minh Linh | ─É╞░ß╗¥ng Bi├¬n H├▓a 1 | 1 | 26,000 | 26,000 | g├│i
+     ORD002712 | 01/02/2025 | ─É├ú ho├án th├ánh | Hß╗⌐a Minh Linh | Yakult 65ml | 5 chai | 6500 | 32,500 | chai
+   [DonHang_ChiTiet.xlsx | sheet 'T03_2025' rows=40]
+     M├ú ─æ╞ín h├áng | Ng├áy ─æß║╖t h├áng | Trß║íng th├íi ─æ╞ín h | T├¬n kh├ích h├áng | T├¬n sß║ún phß║⌐m | Sß╗æ l╞░ß╗úng sß║ún phß║⌐ | Gi├í sß║ún phß║⌐m | Tß╗òng tiß╗ün | ─É╞ín vß╗ï t├¡nh
+     ORD005079 | 01/03/2025 | ─É├ú ho├án th├ánh | Ng├┤ Thß║úo Qu├ón | Dß║ºu ─ân T╞░ß╗¥ng An  | 2 | 52000 | 104,000 | chai
+     ORD005079 | 01/03/2025 | ─É├ú ho├án th├ánh | Ng├┤ Thß║úo Qu├ón | Trß╗⌐ng g├á so | 1 | 4,000 | 4000 | quß║ú
+     ORD005080 | 01/03/2025 | ─É├ú ho├án th├ánh | ─Éinh Kh├ính B├¼nh | B├ính quy Cosy 20 | 1 | 440000 | 440000 | th├╣ng
+     ORD005080 | 01/03/2025 | ─É├ú ho├án th├ánh | ─Éinh Kh├ính B├¼nh | C├í hß╗Öp 3 C├┤ G├íi  | 10 hß╗Öp | 22,000 | 220,000 | hß╗Öp
+     ORD005081 | 01/03/2025 | ─É├ú ho├án th├ánh | kh├ích lß║╗ | N╞░ß╗¢c suß╗æi Lavie  | 1 chai | 10,000 | 10,000 | chai
+   [DonHang_ChiTiet.xlsx | sheet 'T04_2025' rows=40]
+     M├ú ─æ╞ín h├áng | Ng├áy ─æß║╖t h├áng | Trß║íng th├íi ─æ╞ín h | T├¬n kh├ích h├áng | T├¬n sß║ún phß║⌐m | Sß╗æ l╞░ß╗úng sß║ún phß║⌐ | Gi├í sß║ún phß║⌐m | Tß╗òng tiß╗ün | ─É╞ín vß╗ï t├¡nh
+     ORD006966 | 01/04/2025 | ─É├ú ho├án th├ánh | Kh├ích lß║╗ | Yakult 65ml | 4 chai | 6500 | 26000 | chai
+     ORD006967 | 01/04/2025 | ─É├ú ho├án th├ánh | Kiß╗üu Thanh Giang | N╞░ß╗¢c suß╗æi Aquafi | 1 chai | 5000 | 5,000 | chai
+     ORD006968 | 01/04/2025 | ─É├ú ho├án th├ánh | kl | Sting d├óu 330ml | 1 chai | 10,000 | 10,000 | chai
+     ORD006969 | 01/04/2025 | ─É├ú ho├án th├ánh | T├┤ Anh Linh | Bia S├ái G├▓n Spec | 1 | 15000 | 15000 | lon
+     ORD006969 | 01/04/2025 | ─É├ú ho├án th├ánh | T├┤ Anh Linh | Sß╗»a ─æß║╖c ├öng Thß╗ì  | 1 hß╗Öp | 25,000 | 25000 | hß╗Öp
+   [DonHang_ChiTiet.xlsx | sheet 'T05_2025' rows=40]
+     M├ú ─æ╞ín h├áng | Ng├áy ─æß║╖t h├áng | Trß║íng th├íi ─æ╞ín h | T├¬n kh├ích h├áng | T├¬n sß║ún phß║⌐m | Sß╗æ l╞░ß╗úng sß║ún phß║⌐ | Gi├í sß║ún phß║⌐m | Tß╗òng tiß╗ün | ─É╞ín vß╗ï t├¡nh
+     ORD008735 | 01/05/2025 | ─É├ú ho├án th├ánh | Nguyß╗àn Bß║úo ─Éß╗⌐c | Sß╗»a ─æß║╖c ├öng Thß╗ì  | 1 hß╗Öp | 25,000 | 25,000 | hß╗Öp
+     ORD008736 | 01/05/2025 | ─É├ú ho├án th├ánh | Hß╗⌐a Trang An | N╞░ß╗¢c mß║»m Nam Ng╞░ | 1 | 38,000 | 38,000 | chai
+     ORD008737 | 01/05/2025 | ─É├ú ho├án th├ánh | lß║╗ | Bia S├ái G├▓n Spec | 2 lon | 15,000 | 30000 | lon
+     ORD008738 | 01/05/2025 | ─É├ú ho├án th├ánh | V┼⌐ Hß║ính H├╣ng | Gß║ío ST25 | 1 | 160000 | 152000 | bao
+     ORD008738 | 01/05/2025 | ─É├ú ho├án th├ánh | V┼⌐ Hß║ính H├╣ng | Trß╗⌐ng g├á so | 1 vß╗ë | 40,000 | 38,000 | vß╗ë
+   [DonHang_ChiTiet.xlsx | sheet 'T06_2025' rows=40]
+     M├ú ─æ╞ín h├áng | Ng├áy ─æß║╖t h├áng | Trß║íng th├íi ─æ╞ín h | T├¬n kh├ích h├áng | T├¬n sß║ún phß║⌐m | Sß╗æ l╞░ß╗úng sß║ún phß║⌐ | Gi├í sß║ún phß║⌐m | Tß╗òng tiß╗ün | ─É╞ín vß╗ï t├¡nh
+     ORD010611 | 01/06/2025 | ─É├ú hß╗ºy | lß║╗ | N╞░ß╗¢c t╞░╞íng Maggi | 3 | 30,000 | 90000 | chai
+     ORD010611 | 01/06/2025 | ─É├ú hß╗ºy | lß║╗ | Red Bull 250ml | 2 | 12500 | 25,000 | lon
+     ORD010612 | 01/06/2025 | ─É├ú hß╗ºy | Tr╞░╞íng Hiß║┐u Ch├óu | Snack Lay's vß╗ï t | 2 | 12000 | 24000 | g├│i
+     ORD010612 | 01/06/2025 | ─É├ú hß╗ºy | Tr╞░╞íng Hiß║┐u Ch├óu | Thuß╗æc l├í Jet | 4 | 30000 | 120,000 | g├│i
+     ORD010613 | 01/06/2025 | ─É├ú ho├án th├ánh | Phß║ím Thanh C╞░ß╗¥ng | M├¼ Hß║úo Hß║úo t├┤m c | 1 g├│i | 4,500 | 4,500 | g├│i
+   [DonHang_ChiTiet.xlsx | sheet 'T07_2025' rows=40]
+     M├ú ─æ╞ín h├áng | Ng├áy ─æß║╖t h├áng | Trß║íng th├íi ─æ╞ín h | T├¬n kh├ích h├áng | T├¬n sß║ún phß║⌐m | Sß╗æ l╞░ß╗úng sß║ún phß║⌐ | Gi├í sß║ún phß║⌐m | Tß╗òng tiß╗ün | ─É╞ín vß╗ï t├¡nh
+     ORD012340 | 01/07/2025 | ─É├ú ho├án th├ánh | Trß╗ïnh Khoa An | M├¼ Hß║úo Hß║úo t├┤m c | 2 | 135,000 | 270,000 | th├╣ng
+     ORD012341 | 01/07/2025 | ─É├ú ho├án th├ánh | kl | B├ính Chocopie 12 | 1 | 55,000 | 55000 | hß╗Öp
+     ORD012341 | 01/07/2025 | ─É├ú ho├án th├ánh | kl | N╞░ß╗¢c mß║»m Nam Ng╞░ | 2 | 38,000 | 76000 | chai
+     ORD012341 | 01/07/2025 | ─É├ú ho├án th├ánh | kl | Gß║ío th╞ím Jasmine | 1 | 20,000 | 20,000 | kg
+     ORD012342 | 01/07/2025 | ─É├ú ho├án th├ánh | Ng├┤ Thu Hß╗ông | M├¼ Omachi s╞░ß╗¥n h | 1 | 8,000 | 8000 | g├│i
+   [DonHang_ChiTiet.xlsx | sheet 'T08_2025' rows=40]
+     M├ú ─æ╞ín h├áng | Ng├áy ─æß║╖t h├áng | Trß║íng th├íi ─æ╞ín h | T├¬n kh├ích h├áng | T├¬n sß║ún phß║⌐m | Sß╗æ l╞░ß╗úng sß║ún phß║⌐ | Gi├í sß║ún phß║⌐m | Tß╗òng tiß╗ün | ─É╞ín vß╗ï t├¡nh
+     ORD014188 | 01/08/2025 | ─É├ú ho├án th├ánh | kl | Kem ─æ├ính r─âng P/ | 1 | 30000 | 30000 | hß╗Öp
+     ORD014188 | 01/08/2025 | ─É├ú ho├án th├ánh | kl | N╞░ß╗¢c suß╗æi Aquafi | 1 | 5000 | 5000 | chai
+     ORD014188 | 01/08/2025 | ─É├ú ho├án th├ánh | kl | Red Bull 250ml | 1 lon | 12,500 | 12,500 | lon
+     ORD014188 | 01/08/2025 | ─É├ú ho├án th├ánh | kl | Sß╗»a chua Vinamil | 1 | 6,000 | 6000 | hß╗Öp
+     ORD014189 | 01/08/2025 | ─É├ú ho├án th├ánh | lß║╗ | Bia S├ái G├▓n Spec | 3 lon | 15000 | 45,000 | lon
+   [DonHang_ChiTiet.xlsx | sheet 'T09_2025' rows=40]
+     M├ú ─æ╞ín h├áng | Ng├áy ─æß║╖t h├áng | Trß║íng th├íi ─æ╞ín h | T├¬n kh├ích h├áng | T├¬n sß║ún phß║⌐m | Sß╗æ l╞░ß╗úng sß║ún phß║⌐ | Gi├í sß║ún phß║⌐m | Tß╗òng tiß╗ün | ─É╞ín vß╗ï t├¡nh
+     ORD016021 | 01/09/2025 | ─É├ú ho├án th├ánh | kl | Bß╗Öt giß║╖t OMO 3kg | 1 | 135,000 | 135,000 | g├│i
+     ORD016021 | 01/09/2025 | ─É├ú ho├án th├ánh | kl | Kh─ân giß║Ñy Tempo  | 1 lß╗æc | 40,000 | 40000 | lß╗æc
+     ORD016022 | 01/09/2025 | ─É├ú ho├án th├ánh | L╞░╞íng Qu├ón Mai | Gß║ío ST25 | 5 kg | 32,000 | 160000 | kg
+     ORD016022 | 01/09/2025 | ─É├ú ho├án th├ánh | L╞░╞íng Qu├ón Mai | N╞░ß╗¢c suß╗æi Aquafi | 1 | 5,000 | 5000 | chai
+     ORD016023 | 01/09/2025 | ─É├ú ho├án th├ánh | kl | Snack Lay's vß╗ï t | 2 | 12000 | 24000 | g├│i
+   [DonHang_ChiTiet.xlsx | sheet 'T10_2025' rows=40]
+     M├ú ─æ╞ín h├áng | Ng├áy ─æß║╖t h├áng | Trß║íng th├íi ─æ╞ín h | T├¬n kh├ích h├áng | T├¬n sß║ún phß║⌐m | Sß╗æ l╞░ß╗úng sß║ún phß║⌐ | Gi├í sß║ún phß║⌐m | Tß╗òng tiß╗ün | ─É╞ín vß╗ï t├¡nh
+     ORD017776 | 01/10/2025 | ─É├ú ho├án th├ánh | kl | Thuß╗æc l├í Vinatab | 1 | 26,000 | 26000 | g├│i
+     ORD017777 | 01/10/2025 | ─É├ú ho├án th├ánh | Hß╗ô Giang T├óm | Bia Tiger 330ml | 3 | 18,000 | 54000 | lon
+     ORD017778 | 01/10/2025 | ─É├ú hß╗ºy | Phß║ím B├¼nh B├¼nh | Hß║ít n├¬m Knorr 40 | 2 g├│i | 32,000 | 64,000 | g├│i
+     ORD017778 | 01/10/2025 | ─É├ú hß╗ºy | Phß║ím B├¼nh B├¼nh | Nhang Quß║úng Tr├¡  | 1 b├│ | 25000 | 25000 | b├│
+     ORD017779 | 01/10/2025 | ─É├ú ho├án th├ánh | ─É├ám H├á T├óm | N╞░ß╗¢c mß║»m Nam Ng╞░ | 10 | 38000 | 380000 | chai
+   [DonHang_ChiTiet.xlsx | sheet 'T11_2025' rows=40]
+     M├ú ─æ╞ín h├áng | Ng├áy ─æß║╖t h├áng | Trß║íng th├íi ─æ╞ín h | T├¬n kh├ích h├áng | T├¬n sß║ún phß║⌐m | Sß╗æ l╞░ß╗úng sß║ún phß║⌐ | Gi├í sß║ún phß║⌐m | Tß╗òng tiß╗ün | ─É╞ín vß╗ï t├¡nh
+     ORD019645 | 01/11/2025 | ─É├ú ho├án th├ánh | kh├ích lß║╗ | Red Bull 250ml | 1 lon | 12500 | 12500 | lon
+     ORD019646 | 01/11/2025 | ─É├ú ho├án th├ánh | Tß╗½ Phong An | Muß╗æi I-ß╗æt 500g | 1 | 126,000 | 126000 | th├╣ng
+     ORD019646 | 01/11/2025 | ─É├ú ho├án th├ánh | Tß╗½ Phong An | Red Bull 250ml | 1 lon | 12500 | 12500 | lon
+     ORD019646 | 01/11/2025 | ─É├ú ho├án th├ánh | Tß╗½ Phong An | ─É╞░ß╗¥ng Bi├¬n H├▓a 1 | 1 g├│i | 26000 | 26000 | g├│i
+     ORD019646 | 01/11/2025 | ─É├ú ho├án th├ánh | Tß╗½ Phong An | Trß╗⌐ng g├á so | 3 | 4,000 | 12000 | quß║ú
+   [DonHang_ChiTiet.xlsx | sheet 'T12_2025' rows=40]
+     M├ú ─æ╞ín h├áng | Ng├áy ─æß║╖t h├áng | Trß║íng th├íi ─æ╞ín h | T├¬n kh├ích h├áng | T├¬n sß║ún phß║⌐m | Sß╗æ l╞░ß╗úng sß║ún phß║⌐ | Gi├í sß║ún phß║⌐m | Tß╗òng tiß╗ün | ─É╞ín vß╗ï t├¡nh
+     ORD021413 | 01/12/2025 | ─É├ú ho├án th├ánh | Tß║í Hß╗ông Bß║úo | ─É╞░ß╗¥ng Bi├¬n H├▓a 1 | 1 | 26,000 | 26,000 | g├│i
+     ORD021413 | 01/12/2025 | ─É├ú ho├án th├ánh | Tß║í Hß╗ông Bß║úo | Yakult 65ml | 1 chai | 6500 | 6,500 | chai
+     ORD021413 | 01/12/2025 | ─É├ú ho├án th├ánh | Tß║í Hß╗ông Bß║úo | N╞░ß╗¢c suß╗æi Lavie  | 1 th├╣ng | 126,000 | 126000 | th├╣ng
+     ORD021413 | 01/12/2025 | ─É├ú ho├án th├ánh | Tß║í Hß╗ông Bß║úo | Snack Oishi t├┤m  | 1 g├│i | 6,000 | 6,000 | g├│i
+     ORD021414 | 01/12/2025 | ─É├ú ho├án th├ánh | Giang Huy Hiß║┐u | Nhang Quß║úng Tr├¡  | 2 | 25000 | 50000 | b├│
+   [DonHang_ChiTiet.xlsx | sheet 'T01_2026' rows=40]
+     M├ú ─æ╞ín h├áng | Ng├áy ─æß║╖t h├áng | Trß║íng th├íi ─æ╞ín h | T├¬n kh├ích h├áng | T├¬n sß║ún phß║⌐m | Sß╗æ l╞░ß╗úng sß║ún phß║⌐ | Gi├í sß║ún phß║⌐m | Tß╗òng tiß╗ün | ─É╞ín vß╗ï t├¡nh
+     ORD023196 | 01/01/2026 | ─É├ú ho├án th├ánh | L╞░╞íng Anh Hß╗ông | B─âng vß╗ç sinh Dia | 4 | 23000 | 92000 | g├│i
+     ORD023196 | 01/01/2026 | ─É├ú ho├án th├ánh | L╞░╞íng Anh Hß╗ông | Gß║ío ST25 | 1 kg | 32000 | 32,000 | kg
+     ORD023196 | 01/01/2026 | ─É├ú ho├án th├ánh | L╞░╞íng Anh Hß╗ông | Pin Panasonic AA | 4 vß╗ë | 20000 | 80000 | vß╗ë
+     ORD023196 | 01/01/2026 | ─É├ú ho├án th├ánh | L╞░╞íng Anh Hß╗ông | N╞░ß╗¢c suß╗æi Lavie  | 1 | 10500 | 10500 | chai
+     ORD023196 | 01/01/2026 | ─É├ú ho├án th├ánh | L╞░╞íng Anh Hß╗ông | Gß║ío th╞ím Jasmine | 1 | 20,000 | 20,000 | kg
+   [DonHang_ChiTiet.xlsx | sheet 'T02_2026' rows=40]
+     M├ú ─æ╞ín h├áng | Ng├áy ─æß║╖t h├áng | Trß║íng th├íi ─æ╞ín h | T├¬n kh├ích h├áng | T├¬n sß║ún phß║⌐m | Sß╗æ l╞░ß╗úng sß║ún phß║⌐ | Gi├í sß║ún phß║⌐m | Tß╗òng tiß╗ün | ─É╞ín vß╗ï t├¡nh
+     ORD025066 | 01/02/2026 | ─É├ú ho├án th├ánh | Giang Ho├áng Quan | N╞░ß╗¢c mß║»m Nam Ng╞░ | 2 chai | 40000 | 80,000 | chai
+     ORD025066 | 01/02/2026 | ─É├ú ho├án th├ánh | Giang Ho├áng Quan | M├¼ Hß║úo Hß║úo t├┤m c | 1 g├│i | 4,500 | 4500 | g├│i
+     ORD025067 | 01/02/2026 | ─É├ú ho├án th├ánh | Chung ─Éß╗⌐c B├¡ch | ─É╞░ß╗¥ng Bi├¬n H├▓a 1 | 1 | 26,000 | 26,000 | g├│i
+     ORD025067 | 01/02/2026 | ─É├ú ho├án th├ánh | Chung ─Éß╗⌐c B├¡ch | N╞░ß╗¢c rß╗¡a ch├⌐n Su | 2 | 29,500 | 59,000 | chai
+     ORD025068 | 01/02/2026 | ─É├ú ho├án th├ánh | lß║╗ | Hß║ít n├¬m Knorr 40 | 1 | 33500 | 33,500 | g├│i
+   [DonHang_ChiTiet.xlsx | sheet 'T03_2026' rows=40]
+     M├ú ─æ╞ín h├áng | Ng├áy ─æß║╖t h├áng | Trß║íng th├íi ─æ╞ín h | T├¬n kh├ích h├áng | T├¬n sß║ún phß║⌐m | Sß╗æ l╞░ß╗úng sß║ún phß║⌐ | Gi├í sß║ún phß║⌐m | Tß╗òng tiß╗ün | ─É╞ín vß╗ï t├¡nh
+     ORD027955 | 01/03/2026 | ─É├ú hß╗ºy | D╞░╞íng Duy Hß╗ông | N╞░ß╗¢c rß╗¡a ch├⌐n Su | 1 | 29500 | 29500 | chai
+     ORD027956 | 01/03/2026 | ─É├ú ho├án th├ánh | B├╣i Trang Minh | Sting d├óu 330ml | 1 | 10000 | 10000 | chai
+     ORD027957 | 01/03/2026 | ─É├ú ho├án th├ánh | Huß╗│nh Anh Thß║úo | Giß║Ñy vß╗ç sinh Pul | 1 lß╗æc | 68,000 | 68000 | lß╗æc
+     ORD027957 | 01/03/2026 | ─É├ú ho├án th├ánh | Huß╗│nh Anh Thß║úo | Snack Oishi t├┤m  | 1 | 6,000 | 6000 | g├│i
+     ORD027957 | 01/03/2026 | ─É├ú ho├án th├ánh | Huß╗│nh Anh Thß║úo | Trß╗⌐ng g├á so | 2 quß║ú | 4000 | 8,000 | quß║ú
+   [DonHang_ChiTiet.xlsx | sheet 'T04_2026' rows=40]
+     M├ú ─æ╞ín h├áng | Ng├áy ─æß║╖t h├áng | Trß║íng th├íi ─æ╞ín h | T├¬n kh├ích h├áng | T├¬n sß║ún phß║⌐m | Sß╗æ l╞░ß╗úng sß║ún phß║⌐ | Gi├í sß║ún phß║⌐m | Tß╗òng tiß╗ün | ─É╞ín vß╗ï t├¡nh
+     ORD029780 | 01/04/2026 | ─É├ú ho├án th├ánh | lß║╗ | Trß╗⌐ng g├á so | 4 quß║ú | 4,000 | 16,000 | quß║ú
+     ORD029780 | 01/04/2026 | ─É├ú ho├án th├ánh | lß║╗ | M├¼ Hß║úo Hß║úo t├┤m c | 2 | 4,500 | 9,000 | g├│i
+     ORD029780 | 01/04/2026 | ─É├ú ho├án th├ánh | lß║╗ | N╞░ß╗¢c mß║»m Nam Ng╞░ | 1 chai | 40,000 | 40000 | chai
+     ORD029780 | 01/04/2026 | ─É├ú ho├án th├ánh | lß║╗ | Sß╗»a ─æß║╖c ├öng Thß╗ì  | 1 | 26000 | 26,000 | hß╗Öp
+     ORD029781 | 01/04/2026 | ─É├ú ho├án th├ánh | Ph├╣ng Long Huy | Sß╗»a tß║»m Lifebuoy | 2 | 120000 | 240,000 | chai
+   [DonHang_ChiTiet.xlsx | sheet 'T05_2026' rows=40]
+     M├ú ─æ╞ín h├áng | Ng├áy ─æß║╖t h├áng | Trß║íng th├íi ─æ╞ín h | T├¬n kh├ích h├áng | T├¬n sß║ún phß║⌐m | Sß╗æ l╞░ß╗úng sß║ún phß║⌐ | Gi├í sß║ún phß║⌐m | Tß╗òng tiß╗ün | ─É╞ín vß╗ï t├¡nh
+     ORD031512 | 01/05/2026 | ─É├ú ho├án th├ánh | Tß║í Ng├ón T├óm | M├¼ Omachi s╞░ß╗¥n h | 10 | 8000 | 80,000 | g├│i
+     ORD031512 | 01/05/2026 | ─É├ú ho├án th├ánh | Tß║í Ng├ón T├óm | Trß╗⌐ng g├á so | 1 quß║ú | 4,000 | 4000 | quß║ú
+     ORD031513 | 01/05/2026 | ─É├ú ho├án th├ánh | lß║╗ | N╞░ß╗¢c suß╗æi Aquafi | 2 chai | 5,000 | 10000 | chai
+     ORD031513 | 01/05/2026 | ─É├ú ho├án th├ánh | lß║╗ | Kem ─æ├ính r─âng P/ | 3 hß╗Öp | 31500 | 94,500 | hß╗Öp
+     ORD031514 | 01/05/2026 | ─É├ú ho├án th├ánh | kh├ích lß║╗ | Sß╗»a TH true MILK | 4 | 8500 | 34,000 | hß╗Öp
+   [DonHang_ChiTiet.xlsx | sheet 'T06_2026' rows=40]
+     M├ú ─æ╞ín h├áng | Ng├áy ─æß║╖t h├áng | Trß║íng th├íi ─æ╞ín h | T├¬n kh├ích h├áng | T├¬n sß║ún phß║⌐m | Sß╗æ l╞░ß╗úng sß║ún phß║⌐ | Gi├í sß║ún phß║⌐m | Tß╗òng tiß╗ün | ─É╞ín vß╗ï t├¡nh
+     ORD033260 | 01/06/2026 | ─É├ú ho├án th├ánh | lß║╗ | Giß║Ñy vß╗ç sinh Pul | 1 | 71,500 | 71,500 | lß╗æc
+     ORD033261 | 01/06/2026 | ─É├ú ho├án th├ánh | lß║╗ | M├¼ Omachi s╞░ß╗¥n h | 3 | 8000 | 24,000 | g├│i
+     ORD033261 | 01/06/2026 | ─É├ú ho├án th├ánh | lß║╗ | N╞░ß╗¢c t╞░╞íng Maggi | 1 | 360,000 | 360000 | th├╣ng
+     ORD033261 | 01/06/2026 | ─É├ú ho├án th├ánh | lß║╗ | Gß║ío ST25 | 2 kg | 32000 | 64000 | kg
+     ORD033261 | 01/06/2026 | ─É├ú ho├án th├ánh | lß║╗ | Sß╗»a t╞░╞íi Vinamil | 10 hß╗Öp | 8,800 | 88000 | hß╗Öp
+
+-- dev_001 tai D:\Github\Zalo AI Challenge\colab_submission_pack\public_test\data\dev_001
+
+-- dev_006 tai D:\Github\Zalo AI Challenge\colab_submission_pack\public_test\data\dev_006

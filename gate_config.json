@@ -1,0 +1,257 @@
+{
+  "source": "D:\\Github\\Zalo AI Challenge\\eval\\train_scored_fmtfix.jsonl",
+  "folds": 5,
+  "min_n": 15,
+  "thresholds": {
+    "0.55": {
+      "PERCENT|percent": {
+        "n": 125,
+        "correct": 121,
+        "wrong": 4,
+        "precision": 0.968,
+        "wilson_lo95": 0.9206047331342567
+      },
+      "CANCEL_COUNT|number": {
+        "n": 100,
+        "correct": 82,
+        "wrong": 18,
+        "precision": 0.82,
+        "wilson_lo95": 0.7333246397578691
+      },
+      "AOV|number": {
+        "n": 110,
+        "correct": 71,
+        "wrong": 39,
+        "precision": 0.6454545454545455,
+        "wilson_lo95": 0.5525323623689828
+      },
+      "PEAK_DAY|date": {
+        "n": 106,
+        "correct": 88,
+        "wrong": 18,
+        "precision": 0.8301886792452831,
+        "wilson_lo95": 0.7474800572950343
+      }
+    },
+    "0.6": {
+      "PERCENT|percent": {
+        "n": 125,
+        "correct": 121,
+        "wrong": 4,
+        "precision": 0.968,
+        "wilson_lo95": 0.9206047331342567
+      },
+      "CANCEL_COUNT|number": {
+        "n": 100,
+        "correct": 82,
+        "wrong": 18,
+        "precision": 0.82,
+        "wilson_lo95": 0.7333246397578691
+      },
+      "PEAK_DAY|date": {
+        "n": 106,
+        "correct": 88,
+        "wrong": 18,
+        "precision": 0.8301886792452831,
+        "wilson_lo95": 0.7474800572950343
+      }
+    },
+    "0.65": {
+      "PERCENT|percent": {
+        "n": 125,
+        "correct": 121,
+        "wrong": 4,
+        "precision": 0.968,
+        "wilson_lo95": 0.9206047331342567
+      },
+      "CANCEL_COUNT|number": {
+        "n": 100,
+        "correct": 82,
+        "wrong": 18,
+        "precision": 0.82,
+        "wilson_lo95": 0.7333246397578691
+      },
+      "PEAK_DAY|date": {
+        "n": 106,
+        "correct": 88,
+        "wrong": 18,
+        "precision": 0.8301886792452831,
+        "wilson_lo95": 0.7474800572950343
+      }
+    },
+    "0.7": {
+      "PERCENT|percent": {
+        "n": 125,
+        "correct": 121,
+        "wrong": 4,
+        "precision": 0.968,
+        "wilson_lo95": 0.9206047331342567
+      },
+      "CANCEL_COUNT|number": {
+        "n": 100,
+        "correct": 82,
+        "wrong": 18,
+        "precision": 0.82,
+        "wilson_lo95": 0.7333246397578691
+      },
+      "PEAK_DAY|date": {
+        "n": 106,
+        "correct": 88,
+        "wrong": 18,
+        "precision": 0.8301886792452831,
+        "wilson_lo95": 0.7474800572950343
+      }
+    }
+  },
+  "cv": {
+    "0.55": {
+      "folds": [
+        {
+          "fold": 0,
+          "answered": 82,
+          "net": 56,
+          "pa1000": 0.056
+        },
+        {
+          "fold": 1,
+          "answered": 103,
+          "net": 51,
+          "pa1000": 0.051
+        },
+        {
+          "fold": 2,
+          "answered": 87,
+          "net": 47,
+          "pa1000": 0.047
+        },
+        {
+          "fold": 3,
+          "answered": 57,
+          "net": 29,
+          "pa1000": 0.029
+        },
+        {
+          "fold": 4,
+          "answered": 75,
+          "net": 63,
+          "pa1000": 0.063
+        }
+      ],
+      "mean_pa1000": 0.0492,
+      "std_pa1000": 0.01142628548566856,
+      "mean_selected_groups": 3.6
+    },
+    "0.6": {
+      "folds": [
+        {
+          "fold": 0,
+          "answered": 65,
+          "net": 57,
+          "pa1000": 0.057
+        },
+        {
+          "fold": 1,
+          "answered": 77,
+          "net": 49,
+          "pa1000": 0.049
+        },
+        {
+          "fold": 2,
+          "answered": 57,
+          "net": 53,
+          "pa1000": 0.053
+        },
+        {
+          "fold": 3,
+          "answered": 57,
+          "net": 29,
+          "pa1000": 0.029
+        },
+        {
+          "fold": 4,
+          "answered": 75,
+          "net": 63,
+          "pa1000": 0.063
+        }
+      ],
+      "mean_pa1000": 0.0502,
+      "std_pa1000": 0.011565465835840769,
+      "mean_selected_groups": 3.0
+    },
+    "0.65": {
+      "folds": [
+        {
+          "fold": 0,
+          "answered": 65,
+          "net": 57,
+          "pa1000": 0.057
+        },
+        {
+          "fold": 1,
+          "answered": 77,
+          "net": 49,
+          "pa1000": 0.049
+        },
+        {
+          "fold": 2,
+          "answered": 57,
+          "net": 53,
+          "pa1000": 0.053
+        },
+        {
+          "fold": 3,
+          "answered": 57,
+          "net": 29,
+          "pa1000": 0.029
+        },
+        {
+          "fold": 4,
+          "answered": 75,
+          "net": 63,
+          "pa1000": 0.063
+        }
+      ],
+      "mean_pa1000": 0.0502,
+      "std_pa1000": 0.011565465835840769,
+      "mean_selected_groups": 3.0
+    },
+    "0.7": {
+      "folds": [
+        {
+          "fold": 0,
+          "answered": 40,
+          "net": 34,
+          "pa1000": 0.034
+        },
+        {
+          "fold": 1,
+          "answered": 55,
+          "net": 29,
+          "pa1000": 0.029
+        },
+        {
+          "fold": 2,
+          "answered": 19,
+          "net": 17,
+          "pa1000": 0.017
+        },
+        {
+          "fold": 3,
+          "answered": 57,
+          "net": 29,
+          "pa1000": 0.029
+        },
+        {
+          "fold": 4,
+          "answered": 59,
+          "net": 47,
+          "pa1000": 0.047
+        }
+      ],
+      "mean_pa1000": 0.0312,
+      "std_pa1000": 0.009682974749528164,
+      "mean_selected_groups": 2.0
+    }
+  },
+  "active_threshold": "0.6"
+}

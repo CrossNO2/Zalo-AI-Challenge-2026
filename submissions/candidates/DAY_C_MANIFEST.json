@@ -1,0 +1,19 @@
+﻿{
+    "n_rows":  1000,
+    "n_answered":  111,
+    "q_b2bbe":  243,
+    "verification_levels":  {
+                                "forensic":  4,
+                                "forensic_data":  90,
+                                "logic_only":  17
+                            },
+    "expected_pa":  0.091,
+    "status":  "FINAL_CANDIDATE_NOT_SUBMITTED",
+    "note":  "243 is engine logic (accent variants not merged, cancels excluded); 246 manual override removed",
+    "qwen_calibration":  "50 train abstain questions, 4 agreement, 0 correct -\u003e precision 0%; no Qwen answer admitted",
+    "dayB_note":  "List variants 4/31 \u003c80% -\u003e stop; debt/inventory lack normalized fields; no new answers",
+    "candidate":  "submissions/candidates/DAY_C_CANDIDATE.jsonl",
+    "sha256":  "66534762216e5cc4e072643c44a592521d6c58d753659a28af6ea09a5f0d9bae",
+    "day":  "C",
+    "dayC_note":  "Growth parser fixed (71.4% train precision, disabled); used-phone regex encoding fixed; no new candidate answers"
+}

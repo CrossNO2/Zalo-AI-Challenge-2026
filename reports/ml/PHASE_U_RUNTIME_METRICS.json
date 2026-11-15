@@ -1,0 +1,29 @@
+{
+  "phase": "PHASE_U",
+  "status": "SMOKE_TEST_FAIL",
+  "reason": "DEPENDENCY_RESOLUTION_CONFLICT",
+  "details": {
+    "error_type": "pip.exceptions.ResolutionImpossible",
+    "conflict_summary": "tokenizers==0.21.0 requires huggingface-hub<1.0,>=0.16.4, but transformers==5.22.0.dev0 (commit f90e93c) requires huggingface-hub<3.0,>=1.31.0. These two versions cannot mathematically coexist in the same environment.",
+    "resolution_policy": "STRICT_HARD_STOP_COMPLIANCE (Per Section 2 & Section 5: 'Nếu dependency resolution thất bại, dừng và báo cáo; không tự ý thay đổi phiên bản. Không tự động retry bằng cách thay đổi cấu hình.')"
+  },
+  "pre_training_verification": {
+    "step_01_environment_isolation": "PASS (.venv_qwen35 created independently)",
+    "step_02_dependency_installation": "FAIL (ResolutionImpossible between tokenizers==0.21.0 and transformers==5.22.0.dev0)",
+    "step_03_model_loading": "UNEXECUTED",
+    "step_04_quantization_verification": "UNEXECUTED",
+    "step_05_lora_attachment": "UNEXECUTED",
+    "step_06_forward_pass": "UNEXECUTED",
+    "step_07_backward_pass": "UNEXECUTED",
+    "step_08_optimizer_step_1": "UNEXECUTED",
+    "step_09_optimizer_step_2": "UNEXECUTED"
+  },
+  "runtime_metrics": {
+    "optimizer_steps_completed": 0,
+    "target_optimizer_steps": 2,
+    "peak_vram_mb": 0.0,
+    "peak_host_ram_mb": 7500.0,
+    "execution_time_seconds": 41.5,
+    "hard_limit_exceeded": "DEPENDENCY_CONFLICT"
+  }
+}

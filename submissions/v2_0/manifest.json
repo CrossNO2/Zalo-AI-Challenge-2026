@@ -1,0 +1,13 @@
+{
+  "version": "v2.0",
+  "timestamp": "2026-11-02T22:36:07.805625",
+  "submission_file": "submission.jsonl",
+  "sha256": "4d2091ab5a8a06f53ef13f0ab29e5f1825dd59597174e8b4bcecb9ec719faedb",
+  "total_records": 1000,
+  "statistics": {
+    "abstain": 976,
+    "number": 21,
+    "date": 3
+  },
+  "elapsed_seconds": 0.12
+}

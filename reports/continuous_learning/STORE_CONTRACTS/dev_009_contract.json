@@ -1,0 +1,33 @@
+{
+  "business_id": "dev_009",
+  "profiled_timestamp": "2026-11-03T21:24:11.604898",
+  "tables": {},
+  "primary_order_table": "danh_sach_hoa_don.csv",
+  "primary_item_detail_table": null,
+  "canonical_columns": {
+    "order_id": "Mã hóa đơn",
+    "date": "Ngày tháng",
+    "revenue": "Giá trị hàng",
+    "status": "Trạng thái đơn",
+    "item_name": null,
+    "item_quantity": null,
+    "item_amount": null
+  },
+  "status_filters": {
+    "active_statuses": [],
+    "cancel_statuses": [
+      "hủy đơn",
+      "da huy",
+      "huy don",
+      "trả hàng",
+      "tra hang"
+    ]
+  },
+  "summary_row_rules": [
+    {
+      "column": "Đối tác",
+      "starts_with": "Tổng ngày"
+    }
+  ],
+  "deduplication_policy": "DROP_EXACT_DUPLICATES_IF_TECHNICAL_EXPORT_OVERLAP"
+}

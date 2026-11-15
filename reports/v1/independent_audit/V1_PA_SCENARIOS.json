@@ -1,0 +1,61 @@
+{
+  "audit_version": "v1_independent_red_team",
+  "audit_date": "2026-11-02",
+  "total_questions": 1000,
+  "breakdown": {
+    "abstain": 970,
+    "unanswerable": 6,
+    "substantive_answers": 24
+  },
+  "substantive_audit": {
+    "verified_correct": 13,
+    "incorrect": 11,
+    "unresolved": 0
+  },
+  "unanswerable_audit": {
+    "verified_unanswerable": 6,
+    "incorrect": 0,
+    "unresolved": 0
+  },
+  "scoring_summary": {
+    "verified_correct_total": 19,
+    "verified_incorrect_total": 11,
+    "unresolved_total": 0,
+    "abstain_total": 970
+  },
+  "scenarios": {
+    "conservative_pa": {
+      "correct": 19,
+      "incorrect": 11,
+      "abstain": 970,
+      "net_points": 8,
+      "pa": 0.008,
+      "description": "Treats all verified correct predictions as +1, all verified incorrect predictions as -1, and any unresolved predictions as -1."
+    },
+    "verified_pa": {
+      "correct": 19,
+      "incorrect": 11,
+      "abstain": 970,
+      "net_points": 8,
+      "pa": 0.008,
+      "description": "Calculated strictly on independently established correctness against raw competition CSV and SQLite ground truth."
+    },
+    "optimistic_pa": {
+      "correct": 30,
+      "incorrect": 0,
+      "abstain": 970,
+      "net_points": 30,
+      "pa": 0.030,
+      "description": "Assumes all 30 non-abstain predictions are correct (previous implementation team's unverified assumption)."
+    },
+    "v0_baseline_pa": {
+      "correct": 6,
+      "incorrect": 14,
+      "abstain": 980,
+      "net_points": -8,
+      "pa": -0.008,
+      "description": "Official public leaderboard score of Submission V0."
+    }
+  },
+  "recommendation": "SUBMIT WITH CAVEATS"
+}

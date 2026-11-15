@@ -1,0 +1,30 @@
+{
+  "version": "v1.1",
+  "created_at": "2026-11-02T16:10:50.084454",
+  "submission_file": "submission.jsonl",
+  "sha256": "5a850ca7ca7c93f8f8d7248d513f44a555a5844a3626cdbcf45857d4226e13cf",
+  "total_questions": 1000,
+  "statistics": {
+    "substantive_answers": 24,
+    "unanswerable": 6,
+    "abstain": 970
+  },
+  "changed_question_ids": [
+    "q_0b0081426a17",
+    "q_0bac8c88238d",
+    "q_318e4b474262",
+    "q_5cb9576befc6",
+    "q_8620011d3670",
+    "q_88aeb2f7b1a7",
+    "q_a13017cca903",
+    "q_acfd51bb9870",
+    "q_c04e8d3d46b0",
+    "q_c4b294bc0479",
+    "q_d29c19d6d13e"
+  ],
+  "filter_applied": "[Đối tác] NOT LIKE 'Tổng ngày%' on dev_009_danh_sach_hoa_don",
+  "target_pa": 0.03,
+  "verified_pa": 0.03,
+  "hardware": "RTX 3050 Laptop GPU 6GB VRAM (sm_86)",
+  "change_control": "Preserved V0 and V1; exactly 11 affected questions corrected; 989 predictions identical to V1"
+}

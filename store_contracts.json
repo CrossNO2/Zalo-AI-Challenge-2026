@@ -1,0 +1,12 @@
+{
+  "biz_101": {
+    "source_type": "csv",
+    "file": "ban_hang.csv",
+    "date_col": "Ngày tháng",
+    "order_id_col": "Mã hóa đơn",
+    "revenue_col": "Thanh tien",
+    "status_col": "Kết quả",
+    "cancel_status": ["đã hủy", "đổi trả"],
+    "exclude_summary_rule": null
+  }
+}

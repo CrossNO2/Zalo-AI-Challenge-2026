@@ -1,0 +1,12 @@
+{
+  "n": 50,
+  "planned_n": 100,
+  "aborted_reason": "precision already 0% at 50/100; GPU freed for Docker sync",
+  "samples_per_question": 2,
+  "thresholds": {
+    "agree>=1": {"accepted": 4, "coverage": 0.08, "precision": 0.0},
+    "agree>=2": {"accepted": 4, "coverage": 0.08, "precision": 0.0}
+  },
+  "decision": "no_go",
+  "decision_note": "No threshold reaches 95% precision. ALLOW_QWEN_ACCEPT defaults to 0, so Qwen is called and logged but its answers are not admitted."
+}

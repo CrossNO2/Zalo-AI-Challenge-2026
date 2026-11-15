@@ -1,0 +1,42 @@
+{
+  "submission_candidate": {
+    "path": "submissions/v4_0/submission.jsonl",
+    "sha256": "3b5f7046919dd490e79f621a243dbaa1aaa9fbee9bef4dd225af070d97fa55b4",
+    "bytes": 61025
+  },
+  "SUBMISSION_INTEGRITY.md": {
+    "path": "reports/v4_0_pre_submission_audit/SUBMISSION_INTEGRITY.md",
+    "sha256": "1ffadfcc326b044015ca27b6538d328589fbed046a5f33b8e9f9821357c53f62",
+    "bytes": 2008
+  },
+  "PUBLIC_14_ANSWER_AUDIT.csv": {
+    "path": "reports/v4_0_pre_submission_audit/PUBLIC_14_ANSWER_AUDIT.csv",
+    "sha256": "1048404529948829a6c2d4d821fc71928ebbfd47a08df0783054d0d9d6893da1",
+    "bytes": 6355
+  },
+  "DEV009_DEDUP_FORENSIC.md": {
+    "path": "reports/v4_0_pre_submission_audit/DEV009_DEDUP_FORENSIC.md",
+    "sha256": "93c033c329cede471e696b54ff9524fd3d725f15ebcb19bdd0921acd6bf05f8d",
+    "bytes": 2749
+  },
+  "DEV006_METRIC_AUDIT.md": {
+    "path": "reports/v4_0_pre_submission_audit/DEV006_METRIC_AUDIT.md",
+    "sha256": "f060910e8ff89a3e3e5514f83d972c1e4c84d0078eece1cc802282775d2b85cf",
+    "bytes": 2801
+  },
+  "TRAIN_13_ANSWER_AUDIT.csv": {
+    "path": "reports/v4_0_pre_submission_audit/TRAIN_13_ANSWER_AUDIT.csv",
+    "sha256": "cb69d457e3650fa607289e6e69a06b9306737212c993dbc7deeeb54a888e333c",
+    "bytes": 3638
+  },
+  "SCORING_SIMULATION.md": {
+    "path": "reports/v4_0_pre_submission_audit/SCORING_SIMULATION.md",
+    "sha256": "947ef06ddece00bdc3b46d71755fc60a15af58018ef7fb2e738949b10db563c0",
+    "bytes": 2250
+  },
+  "FINAL_AUDIT_REPORT.md": {
+    "path": "reports/v4_0_pre_submission_audit/FINAL_AUDIT_REPORT.md",
+    "sha256": "99f93bc2a1cbf8a114d322e2711a525ab0285f494f61e47f33020ea5483d6e51",
+    "bytes": 3690
+  }
+}

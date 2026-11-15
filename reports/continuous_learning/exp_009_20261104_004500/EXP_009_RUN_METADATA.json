@@ -1,0 +1,28 @@
+{
+  "experiment_id": "EXP_009",
+  "timestamp": "20261104_004500",
+  "run_type": "PUBLIC_T06_OFFLINE_DIAGNOSTIC",
+  "total_questions_evaluated": 288,
+  "total_runtime_seconds": 0.043,
+  "mean_latency_ms": 0.115,
+  "summary": {
+    "verified": 3,
+    "abstained": 285,
+    "abstention_breakdown": {
+      "UNMATCHED": 253,
+      "UNSUPPORTED_STORE": 14,
+      "MISSING_DETAIL_DATA": 12,
+      "SEMANTICS_UNVERIFIED": 6
+    },
+    "technical_errors": 0,
+    "false_positive_merges": 0
+  },
+  "input_hashes": {
+    "public_e2e_results": "57bd2e662a5d853e32dd153937747b46534b1dfe8b997f2bbbb174c1f6457a9e",
+    "matcher": "9634da09ecf17f9092ac95e295e3fa314de8ac70542f2563dffc7ad40b350715",
+    "adapters": "196605f1913279c5b8f24164ea493cadc2db9fea5da6775d53cab2c11ba96c75",
+    "store_contracts": "523b9ce8897560f74fa24ac7e9953a582914dfa5b9649cac689473b8d34433ed",
+    "public_questions": "b33ae585ed5d4acdacbd6a2873d442e3a5673a8238b6e932827f40c48c158832"
+  },
+  "python_environment": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]"
+}

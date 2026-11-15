@@ -1,0 +1,1424 @@
+{
+  "biz_101": {
+    "scope": "train",
+    "store_dir": "train\\train\\data\\biz_101",
+    "files": {
+      "ban_hang.csv": {
+        "columns": [
+          "Giá bán",
+          "Kết quả",
+          "Nội dung",
+          "Ngày tháng",
+          "Đơn vị (tính)",
+          "so_luong",
+          "Thanh tien",
+          "Quy ra ĐV lẻ",
+          "Mã hóa đơn",
+          "Đối tác"
+        ],
+        "candidate_status_columns": {},
+        "candidate_partner_columns": {
+          "Đối tác": [
+            "Khách lẻ",
+            "Nghiêm Hằng Quân",
+            "Vương Trung Lan",
+            "Dương Hằng Nam",
+            "Trịnh Trang Trang"
+          ]
+        }
+      }
+    },
+    "target_file": null,
+    "date_col": null,
+    "order_id_col": null,
+    "revenue_col": null,
+    "status_col": null,
+    "cancel_status": [],
+    "exclude_summary_rule": {
+      "column": null,
+      "prefix": null
+    }
+  },
+  "biz_102": {
+    "scope": "train",
+    "store_dir": "train\\train\\data\\biz_102",
+    "files": {},
+    "target_file": null,
+    "date_col": null,
+    "order_id_col": null,
+    "revenue_col": null,
+    "status_col": null,
+    "cancel_status": [],
+    "exclude_summary_rule": {
+      "column": null,
+      "prefix": null
+    }
+  },
+  "biz_103": {
+    "scope": "train",
+    "store_dir": "train\\train\\data\\biz_103",
+    "files": {},
+    "target_file": null,
+    "date_col": null,
+    "order_id_col": null,
+    "revenue_col": null,
+    "status_col": null,
+    "cancel_status": [],
+    "exclude_summary_rule": {
+      "column": null,
+      "prefix": null
+    }
+  },
+  "biz_104": {
+    "scope": "train",
+    "store_dir": "train\\train\\data\\biz_104",
+    "files": {},
+    "target_file": null,
+    "date_col": null,
+    "order_id_col": null,
+    "revenue_col": null,
+    "status_col": null,
+    "cancel_status": [],
+    "exclude_summary_rule": {
+      "column": null,
+      "prefix": null
+    }
+  },
+  "biz_105": {
+    "scope": "train",
+    "store_dir": "train\\train\\data\\biz_105",
+    "files": {},
+    "target_file": null,
+    "date_col": null,
+    "order_id_col": null,
+    "revenue_col": null,
+    "status_col": null,
+    "cancel_status": [],
+    "exclude_summary_rule": {
+      "column": null,
+      "prefix": null
+    }
+  },
+  "biz_106": {
+    "scope": "train",
+    "store_dir": "train\\train\\data\\biz_106",
+    "files": {},
+    "target_file": null,
+    "date_col": null,
+    "order_id_col": null,
+    "revenue_col": null,
+    "status_col": null,
+    "cancel_status": [],
+    "exclude_summary_rule": {
+      "column": null,
+      "prefix": null
+    }
+  },
+  "biz_107": {
+    "scope": "train",
+    "store_dir": "train\\train\\data\\biz_107",
+    "files": {},
+    "target_file": null,
+    "date_col": null,
+    "order_id_col": null,
+    "revenue_col": null,
+    "status_col": null,
+    "cancel_status": [],
+    "exclude_summary_rule": {
+      "column": null,
+      "prefix": null
+    }
+  },
+  "biz_108": {
+    "scope": "train",
+    "store_dir": "train\\train\\data\\biz_108",
+    "files": {},
+    "target_file": null,
+    "date_col": null,
+    "order_id_col": null,
+    "revenue_col": null,
+    "status_col": null,
+    "cancel_status": [],
+    "exclude_summary_rule": {
+      "column": null,
+      "prefix": null
+    }
+  },
+  "biz_109": {
+    "scope": "train",
+    "store_dir": "train\\train\\data\\biz_109",
+    "files": {},
+    "target_file": null,
+    "date_col": null,
+    "order_id_col": null,
+    "revenue_col": null,
+    "status_col": null,
+    "cancel_status": [],
+    "exclude_summary_rule": {
+      "column": null,
+      "prefix": null
+    }
+  },
+  "biz_110": {
+    "scope": "train",
+    "store_dir": "train\\train\\data\\biz_110",
+    "files": {
+      "danh_sach_hoa_don.csv": {
+        "columns": [
+          "Tien hang",
+          "TongTien",
+          "Mã bill",
+          "Bên mua",
+          "Ngày giao dịch",
+          "Status",
+          "Da tra",
+          "Chưa trả"
+        ],
+        "candidate_status_columns": {
+          "Status": [
+            "Hoàn thành",
+            "Hoàn trả",
+            "khách hủy"
+          ]
+        },
+        "candidate_partner_columns": {}
+      }
+    },
+    "target_file": null,
+    "date_col": null,
+    "order_id_col": null,
+    "revenue_col": null,
+    "status_col": null,
+    "cancel_status": [],
+    "exclude_summary_rule": {
+      "column": null,
+      "prefix": null
+    }
+  },
+  "biz_111": {
+    "scope": "train",
+    "store_dir": "train\\train\\data\\biz_111",
+    "files": {
+      "chi_tiet_don.csv": {
+        "columns": [
+          "SL quy đổi",
+          "Thứ tự",
+          "Giá đơn vị",
+          "SL",
+          "T.Tiền",
+          "ID SP",
+          "Ma don",
+          "Đơn vị (tính)"
+        ],
+        "candidate_status_columns": {},
+        "candidate_partner_columns": {}
+      },
+      "don_hang.csv": {
+        "columns": [
+          "Số KH",
+          "Xử lý",
+          "NgayBan",
+          "Bán qua",
+          "Còn lại",
+          "Khách trả",
+          "Tổng bill",
+          "Phương thức TT",
+          "Mã chứng từ"
+        ],
+        "candidate_status_columns": {
+          "Xử lý": [
+            "completed",
+            "cancelled",
+            "returned"
+          ]
+        },
+        "candidate_partner_columns": {
+          "Khách trả": [
+            "22000",
+            "32000",
+            "67000",
+            "102000",
+            "100000"
+          ]
+        }
+      },
+      "khach_hang.csv": {
+        "columns": [
+          "ma_kh",
+          "Điểm tích lũy",
+          "Nhóm",
+          "Trạng thái",
+          "Email",
+          "Ghi chú KH",
+          "Mã số thuế",
+          "Loại hình khách",
+          "Ngày sinh",
+          "CCCD",
+          "Phone",
+          "Người tạo",
+          "Addr",
+          "Khách lẻ/sỉ",
+          "Tổng điểm"
+        ],
+        "candidate_status_columns": {
+          "Trạng thái": [
+            "Đang hoạt động"
+          ]
+        },
+        "candidate_partner_columns": {
+          "Ghi chú KH": [],
+          "Loại hình khách": [
+            "Cá nhân"
+          ],
+          "Khách lẻ/sỉ": [
+            "Dương Hùng Trung - 0328 548 455",
+            "Chung Hương Nam - 0799 064 476",
+            "Đặng Hải Nhung (0913885954)",
+            "Phùng Thu Phong",
+            "Diệp Sơn Linh"
+          ]
+        }
+      },
+      "san_pham.csv": {
+        "columns": [
+          "Thuộc tính",
+          "Được bán trực tiếp",
+          "Mã barcode",
+          "SKU",
+          "Hình ảnh",
+          "Giá",
+          "Đơn vị",
+          "Loại hàng hóa",
+          "Thương hiệu",
+          "Nhom hang",
+          "Trọng lượng",
+          "Vị trí",
+          "Mẫu ghi chú",
+          "Mô tả sản phẩm",
+          "Bảo hành",
+          "Tồn nhỏ nhất",
+          "Mã HH Liên quan",
+          "Sản phẩm"
+        ],
+        "candidate_status_columns": {},
+        "candidate_partner_columns": {
+          "Mẫu ghi chú": []
+        }
+      },
+      "thanh_toan.csv": {
+        "columns": [
+          "Thời gian thu",
+          "Phương thức",
+          "Tiền",
+          "Mã phiếu thu",
+          "Số HĐ"
+        ],
+        "candidate_status_columns": {},
+        "candidate_partner_columns": {}
+      }
+    },
+    "target_file": null,
+    "date_col": null,
+    "order_id_col": null,
+    "revenue_col": null,
+    "status_col": null,
+    "cancel_status": [],
+    "exclude_summary_rule": {
+      "column": null,
+      "prefix": null
+    }
+  },
+  "biz_112": {
+    "scope": "train",
+    "store_dir": "train\\train\\data\\biz_112",
+    "files": {},
+    "target_file": null,
+    "date_col": null,
+    "order_id_col": null,
+    "revenue_col": null,
+    "status_col": null,
+    "cancel_status": [],
+    "exclude_summary_rule": {
+      "column": null,
+      "prefix": null
+    }
+  },
+  "biz_113": {
+    "scope": "train",
+    "store_dir": "train\\train\\data\\biz_113",
+    "files": {},
+    "target_file": null,
+    "date_col": null,
+    "order_id_col": null,
+    "revenue_col": null,
+    "status_col": null,
+    "cancel_status": [],
+    "exclude_summary_rule": {
+      "column": null,
+      "prefix": null
+    }
+  },
+  "biz_114": {
+    "scope": "train",
+    "store_dir": "train\\train\\data\\biz_114",
+    "files": {
+      "ban_hang.csv": {
+        "columns": [
+          "Giá bán lẻ",
+          "Đơn vị tính",
+          "Mã GD",
+          "Quy ra ĐV lẻ",
+          "Sluong",
+          "Sản phẩm",
+          "Tổng",
+          "Tên khách",
+          "Ngày",
+          "trang_thai"
+        ],
+        "candidate_status_columns": {
+          "trang_thai": [
+            "đã lấy",
+            "Đã hủy đơn"
+          ]
+        },
+        "candidate_partner_columns": {
+          "Tên khách": [
+            "Tăng Chi Trang",
+            "Khách lẻ",
+            "Lương Hà Bảo",
+            "Bạch Phong Sơn",
+            "khách lẻ"
+          ]
+        }
+      }
+    },
+    "target_file": null,
+    "date_col": null,
+    "order_id_col": null,
+    "revenue_col": null,
+    "status_col": null,
+    "cancel_status": [],
+    "exclude_summary_rule": {
+      "column": null,
+      "prefix": null
+    }
+  },
+  "biz_115": {
+    "scope": "train",
+    "store_dir": "train\\train\\data\\biz_115",
+    "files": {},
+    "target_file": null,
+    "date_col": null,
+    "order_id_col": null,
+    "revenue_col": null,
+    "status_col": null,
+    "cancel_status": [],
+    "exclude_summary_rule": {
+      "column": null,
+      "prefix": null
+    }
+  },
+  "biz_116": {
+    "scope": "train",
+    "store_dir": "train\\train\\data\\biz_116",
+    "files": {},
+    "target_file": null,
+    "date_col": null,
+    "order_id_col": null,
+    "revenue_col": null,
+    "status_col": null,
+    "cancel_status": [],
+    "exclude_summary_rule": {
+      "column": null,
+      "prefix": null
+    }
+  },
+  "biz_117": {
+    "scope": "train",
+    "store_dir": "train\\train\\data\\biz_117",
+    "files": {},
+    "target_file": null,
+    "date_col": null,
+    "order_id_col": null,
+    "revenue_col": null,
+    "status_col": null,
+    "cancel_status": [],
+    "exclude_summary_rule": {
+      "column": null,
+      "prefix": null
+    }
+  },
+  "biz_118": {
+    "scope": "train",
+    "store_dir": "train\\train\\data\\biz_118",
+    "files": {},
+    "target_file": null,
+    "date_col": null,
+    "order_id_col": null,
+    "revenue_col": null,
+    "status_col": null,
+    "cancel_status": [],
+    "exclude_summary_rule": {
+      "column": null,
+      "prefix": null
+    }
+  },
+  "biz_119": {
+    "scope": "train",
+    "store_dir": "train\\train\\data\\biz_119",
+    "files": {},
+    "target_file": null,
+    "date_col": null,
+    "order_id_col": null,
+    "revenue_col": null,
+    "status_col": null,
+    "cancel_status": [],
+    "exclude_summary_rule": {
+      "column": null,
+      "prefix": null
+    }
+  },
+  "biz_120": {
+    "scope": "train",
+    "store_dir": "train\\train\\data\\biz_120",
+    "files": {},
+    "target_file": null,
+    "date_col": null,
+    "order_id_col": null,
+    "revenue_col": null,
+    "status_col": null,
+    "cancel_status": [],
+    "exclude_summary_rule": {
+      "column": null,
+      "prefix": null
+    }
+  },
+  "biz_121": {
+    "scope": "train",
+    "store_dir": "train\\train\\data\\biz_121",
+    "files": {},
+    "target_file": null,
+    "date_col": null,
+    "order_id_col": null,
+    "revenue_col": null,
+    "status_col": null,
+    "cancel_status": [],
+    "exclude_summary_rule": {
+      "column": null,
+      "prefix": null
+    }
+  },
+  "biz_122": {
+    "scope": "train",
+    "store_dir": "train\\train\\data\\biz_122",
+    "files": {},
+    "target_file": null,
+    "date_col": null,
+    "order_id_col": null,
+    "revenue_col": null,
+    "status_col": null,
+    "cancel_status": [],
+    "exclude_summary_rule": {
+      "column": null,
+      "prefix": null
+    }
+  },
+  "biz_123": {
+    "scope": "train",
+    "store_dir": "train\\train\\data\\biz_123",
+    "files": {},
+    "target_file": null,
+    "date_col": null,
+    "order_id_col": null,
+    "revenue_col": null,
+    "status_col": null,
+    "cancel_status": [],
+    "exclude_summary_rule": {
+      "column": null,
+      "prefix": null
+    }
+  },
+  "biz_124": {
+    "scope": "train",
+    "store_dir": "train\\train\\data\\biz_124",
+    "files": {
+      "ton_kho.csv": {
+        "columns": [
+          "ID SP",
+          "Đơn vị",
+          "Ton kho",
+          "Hàng hóa"
+        ],
+        "candidate_status_columns": {},
+        "candidate_partner_columns": {}
+      }
+    },
+    "target_file": null,
+    "date_col": null,
+    "order_id_col": null,
+    "revenue_col": null,
+    "status_col": null,
+    "cancel_status": [],
+    "exclude_summary_rule": {
+      "column": null,
+      "prefix": null
+    }
+  },
+  "biz_125": {
+    "scope": "train",
+    "store_dir": "train\\train\\data\\biz_125",
+    "files": {
+      "ban_hang.csv": {
+        "columns": [
+          "dvt",
+          "Hàng bán",
+          "Khách hàng (tên)",
+          "Số lượng lẻ",
+          "Amount",
+          "Trạng thái xử lý",
+          "SL bán",
+          "Ngày bán",
+          "Số phiếu",
+          "Giá 1 đv"
+        ],
+        "candidate_status_columns": {
+          "Trạng thái xử lý": [
+            "Đã hoàn thành",
+            "Huỷ đơn"
+          ]
+        },
+        "candidate_partner_columns": {
+          "Khách hàng (tên)": [
+            "Hứa Hiếu Phương",
+            "Khách lẻ",
+            "Đỗ Hồng Duy",
+            "Triệu Minh Đạt",
+            "Hứa Quân Sơn"
+          ]
+        }
+      }
+    },
+    "target_file": null,
+    "date_col": null,
+    "order_id_col": null,
+    "revenue_col": null,
+    "status_col": null,
+    "cancel_status": [],
+    "exclude_summary_rule": {
+      "column": null,
+      "prefix": null
+    }
+  },
+  "biz_126": {
+    "scope": "train",
+    "store_dir": "train\\train\\data\\biz_126",
+    "files": {},
+    "target_file": null,
+    "date_col": null,
+    "order_id_col": null,
+    "revenue_col": null,
+    "status_col": null,
+    "cancel_status": [],
+    "exclude_summary_rule": {
+      "column": null,
+      "prefix": null
+    }
+  },
+  "biz_127": {
+    "scope": "train",
+    "store_dir": "train\\train\\data\\biz_127",
+    "files": {
+      "chi_tiet_don.csv": {
+        "columns": [
+          "Mã đơn hàng",
+          "SoLuong",
+          "No.",
+          "DVT",
+          "Amount",
+          "Số lượng lẻ",
+          "Mã mặt hàng",
+          "Đơn giá (đ)"
+        ],
+        "candidate_status_columns": {},
+        "candidate_partner_columns": {}
+      },
+      "don_hang.csv": {
+        "columns": [
+          "Còn nợ",
+          "Diễn giải",
+          "Tổng đơn",
+          "Loại bán",
+          "Ngày",
+          "Mã chứng từ",
+          "Customer ID",
+          "Khách trả",
+          "Trả bằng",
+          "Tình trạng"
+        ],
+        "candidate_status_columns": {
+          "Tình trạng": [
+            "completed",
+            "cancelled",
+            "returned"
+          ]
+        },
+        "candidate_partner_columns": {
+          "Customer ID": [
+            "KH0169",
+            "KH0167",
+            "KH0157",
+            "KH0200",
+            "KH0127"
+          ],
+          "Khách trả": [
+            "457000",
+            "347000",
+            "1617000",
+            "406000",
+            "187000"
+          ]
+        }
+      },
+      "khach_hang.csv": {
+        "columns": [
+          "CCCD",
+          "Tên công ty",
+          "Di động",
+          "Email",
+          "Sinh nhật",
+          "Người tạo",
+          "Tổng điểm",
+          "Loại hình khách",
+          "Mã KH",
+          "Khách hàng (tên)",
+          "Điểm hiện tại",
+          "MST",
+          "Trạng thái",
+          "Ghi chú"
+        ],
+        "candidate_status_columns": {
+          "Trạng thái": [
+            "Đang hoạt động"
+          ]
+        },
+        "candidate_partner_columns": {
+          "Loại hình khách": [
+            "Cá nhân"
+          ],
+          "Khách hàng (tên)": [
+            "Hoàng Nhung Hương",
+            "Bùi Ngọc Huy",
+            "Kiều Trang Dũng",
+            "Trương Sơn An",
+            "Diệp Phong Giang"
+          ],
+          "Ghi chú": []
+        }
+      },
+      "san_pham.csv": {
+        "columns": [
+          "Trọng lượng",
+          "Giá niêm yết",
+          "Mô tả chi tiết",
+          "Danh mục",
+          "Ghi chú",
+          "Mã sản phẩm bán",
+          "Tên SP",
+          "Mẫu ghi chú",
+          "Mã barcode",
+          "Loại hàng hóa",
+          "Tồn lớn nhất",
+          "Thương hiệu",
+          "Thuộc tính",
+          "Hình ảnh (url1,url2...)",
+          "Đơn vị cơ bản",
+          "Được bán trực tiếp",
+          "Mã HH Liên quan"
+        ],
+        "candidate_status_columns": {},
+        "candidate_partner_columns": {
+          "Ghi chú": [],
+          "Mẫu ghi chú": []
+        }
+      },
+      "thanh_toan.csv": {
+        "columns": [
+          "Số CT",
+          "Ngày thu",
+          "Mã GD",
+          "Giá trị",
+          "HTTT"
+        ],
+        "candidate_status_columns": {},
+        "candidate_partner_columns": {}
+      }
+    },
+    "target_file": null,
+    "date_col": null,
+    "order_id_col": null,
+    "revenue_col": null,
+    "status_col": null,
+    "cancel_status": [],
+    "exclude_summary_rule": {
+      "column": null,
+      "prefix": null
+    }
+  },
+  "biz_128": {
+    "scope": "train",
+    "store_dir": "train\\train\\data\\biz_128",
+    "files": {},
+    "target_file": null,
+    "date_col": null,
+    "order_id_col": null,
+    "revenue_col": null,
+    "status_col": null,
+    "cancel_status": [],
+    "exclude_summary_rule": {
+      "column": null,
+      "prefix": null
+    }
+  },
+  "biz_129": {
+    "scope": "train",
+    "store_dir": "train\\train\\data\\biz_129",
+    "files": {
+      "chi_tiet_don.csv": {
+        "columns": [
+          "Tiền bán",
+          "TT dòng",
+          "S.L",
+          "Mã hàng bán",
+          "Quy ra ĐV lẻ",
+          "Số CT",
+          "Giảm giá",
+          "Giá 1 đv",
+          "ĐV tính"
+        ],
+        "candidate_status_columns": {},
+        "candidate_partner_columns": {}
+      },
+      "don_hang.csv": {
+        "columns": [
+          "Hình thức thanh toán",
+          "Dư nợ",
+          "Thanh toán",
+          "Tình trạng đơn",
+          "Số phiếu",
+          "Mã khách mua",
+          "Phải thu",
+          "Ngày bán"
+        ],
+        "candidate_status_columns": {
+          "Tình trạng đơn": [
+            "completed",
+            "cancelled",
+            "returned"
+          ]
+        },
+        "candidate_partner_columns": {
+          "Mã khách mua": [
+            "KH0180",
+            "KH0115",
+            "KH0126",
+            "KH0017",
+            "KH0196"
+          ]
+        }
+      },
+      "khach_hang.csv": {
+        "columns": [
+          "Ghi chú KH",
+          "Ngày sinh",
+          "Điểm hiện tại",
+          "Nhóm",
+          "Tổng điểm",
+          "KH",
+          "Email",
+          "Mã số thuế",
+          "Người tạo",
+          "Công ty",
+          "Số điện thoại",
+          "Số CMND/CCCD",
+          "Đối tượng KH",
+          "Trạng thái",
+          "Mã khách lẻ/sỉ"
+        ],
+        "candidate_status_columns": {
+          "Trạng thái": [
+            "Đang hoạt động"
+          ]
+        },
+        "candidate_partner_columns": {
+          "Ghi chú KH": [],
+          "Mã khách lẻ/sỉ": [
+            "KH0001",
+            "KH0002",
+            "KH0003",
+            "KH0004",
+            "KH0005"
+          ]
+        }
+      },
+      "san_pham.csv": {
+        "columns": [
+          "Bảo hành",
+          "Giá hiện tại",
+          "Mã vạch EAN",
+          "Mã HH Liên quan",
+          "Đơn vị tính",
+          "Tên sản phẩm",
+          "Vị trí kệ",
+          "Nhom hang",
+          "Mô tả chi tiết",
+          "Ghi chú",
+          "Mẫu ghi chú",
+          "Được bán trực tiếp",
+          "Mã HH",
+          "Loại hàng hóa",
+          "Thuộc tính",
+          "Thương hiệu",
+          "Hình ảnh",
+          "Định mức tồn tối đa"
+        ],
+        "candidate_status_columns": {},
+        "candidate_partner_columns": {
+          "Ghi chú": [],
+          "Mẫu ghi chú": []
+        }
+      },
+      "thanh_toan.csv": {
+        "columns": [
+          "Mã GD",
+          "PTTT",
+          "Tiền",
+          "Mã giao dịch",
+          "Thời điểm"
+        ],
+        "candidate_status_columns": {},
+        "candidate_partner_columns": {}
+      }
+    },
+    "target_file": null,
+    "date_col": null,
+    "order_id_col": null,
+    "revenue_col": null,
+    "status_col": null,
+    "cancel_status": [],
+    "exclude_summary_rule": {
+      "column": null,
+      "prefix": null
+    }
+  },
+  "biz_130": {
+    "scope": "train",
+    "store_dir": "train\\train\\data\\biz_130",
+    "files": {},
+    "target_file": null,
+    "date_col": null,
+    "order_id_col": null,
+    "revenue_col": null,
+    "status_col": null,
+    "cancel_status": [],
+    "exclude_summary_rule": {
+      "column": null,
+      "prefix": null
+    }
+  },
+  "dev_001": {
+    "scope": "public_test",
+    "store_dir": "data\\public_test\\data\\dev_001",
+    "files": {},
+    "target_file": null,
+    "date_col": null,
+    "order_id_col": null,
+    "revenue_col": null,
+    "status_col": null,
+    "cancel_status": [],
+    "exclude_summary_rule": {
+      "column": null,
+      "prefix": null
+    }
+  },
+  "dev_002": {
+    "scope": "public_test",
+    "store_dir": "data\\public_test\\data\\dev_002",
+    "files": {},
+    "target_file": null,
+    "date_col": null,
+    "order_id_col": null,
+    "revenue_col": null,
+    "status_col": null,
+    "cancel_status": [],
+    "exclude_summary_rule": {
+      "column": null,
+      "prefix": null
+    }
+  },
+  "dev_003": {
+    "scope": "public_test",
+    "store_dir": "data\\public_test\\data\\dev_003",
+    "files": {
+      "ton_kho.csv": {
+        "columns": [
+          "Ton kho",
+          "ma_sp",
+          "ten_hang",
+          "ĐVT"
+        ],
+        "candidate_status_columns": {},
+        "candidate_partner_columns": {}
+      }
+    },
+    "target_file": null,
+    "date_col": null,
+    "order_id_col": null,
+    "revenue_col": null,
+    "status_col": null,
+    "cancel_status": [],
+    "exclude_summary_rule": {
+      "column": null,
+      "prefix": null
+    }
+  },
+  "dev_004": {
+    "scope": "public_test",
+    "store_dir": "data\\public_test\\data\\dev_004",
+    "files": {},
+    "target_file": null,
+    "date_col": null,
+    "order_id_col": null,
+    "revenue_col": null,
+    "status_col": null,
+    "cancel_status": [],
+    "exclude_summary_rule": {
+      "column": null,
+      "prefix": null
+    }
+  },
+  "dev_005": {
+    "scope": "public_test",
+    "store_dir": "data\\public_test\\data\\dev_005",
+    "files": {},
+    "target_file": null,
+    "date_col": null,
+    "order_id_col": null,
+    "revenue_col": null,
+    "status_col": null,
+    "cancel_status": [],
+    "exclude_summary_rule": {
+      "column": null,
+      "prefix": null
+    }
+  },
+  "dev_006": {
+    "scope": "public_test",
+    "store_dir": "data\\public_test\\data\\dev_006",
+    "files": {},
+    "target_file": null,
+    "date_col": null,
+    "order_id_col": null,
+    "revenue_col": null,
+    "status_col": null,
+    "cancel_status": [],
+    "exclude_summary_rule": {
+      "column": null,
+      "prefix": null
+    }
+  },
+  "dev_007": {
+    "scope": "public_test",
+    "store_dir": "data\\public_test\\data\\dev_007",
+    "files": {
+      "chi_tiet_hoa_don.csv": {
+        "columns": [
+          "Bàn",
+          "Thành tiền",
+          "Nhóm khách hàng",
+          "Mặt hàng",
+          "Khu vực",
+          "Nguồn",
+          "Nội dung",
+          "Giờ bán",
+          "Giới tính",
+          "No.",
+          "Ngày giao dịch",
+          "Tiến độ",
+          "Trạng thái HĐĐT",
+          "Mã vạch",
+          "Khách trả",
+          "Họ tên khách",
+          "Mã khách mua",
+          "Còn nợ",
+          "Tiền giảm",
+          "Mã bill",
+          "Số khách",
+          "Sluong",
+          "Nhân viên bán",
+          "Phone",
+          "Tổng tiền hàng",
+          "Giảm giá HĐ",
+          "Addr",
+          "Phân loại",
+          "Số lượng lẻ",
+          "Đơn giá (đ)"
+        ],
+        "candidate_status_columns": {
+          "Tiến độ": [
+            "Xong",
+            "Đã hủy đơn"
+          ],
+          "Trạng thái HĐĐT": []
+        },
+        "candidate_partner_columns": {
+          "Nhóm khách hàng": [
+            "lẻ",
+            "sỉ",
+            "thân thiết"
+          ],
+          "Khách trả": [
+            "129 000",
+            "0",
+            "706 000",
+            "720 000",
+            "427 000"
+          ],
+          "Họ tên khách": [
+            "kl",
+            "Khách lẻ",
+            "lẻ",
+            "khách lẻ",
+            "Nguyễn Duy Hằng"
+          ],
+          "Mã khách mua": [
+            "KH0174",
+            "KH0050",
+            "KH0155",
+            "KH0066",
+            "KH0188"
+          ],
+          "Số khách": [
+            "1.0",
+            "2.0",
+            "5.0",
+            "6.0",
+            "8.0"
+          ]
+        }
+      },
+      "chi_tiet_nhap_hang.csv": {
+        "columns": [
+          "Mã NCC",
+          "Tổng tiền phiếu",
+          "SL nhập",
+          "Hàng hóa",
+          "STT",
+          "ĐVT nhập",
+          "Mã hàng bán",
+          "Giá nhập",
+          "Note",
+          "Ngày nhập",
+          "Thành tiền",
+          "Mã phiếu nhập",
+          "Trạng thái phiếu"
+        ],
+        "candidate_status_columns": {
+          "Trạng thái phiếu": [
+            "Đã nhập hàng"
+          ]
+        },
+        "candidate_partner_columns": {}
+      },
+      "danh_muc_hang.csv": {
+        "columns": [
+          "Tra cứu thông tin bổ sung",
+          "Đang kinh doanh",
+          "ĐVT",
+          "Giá vốn",
+          "Hàng bán",
+          "Nhóm",
+          "Giá",
+          "Tồn cuối",
+          "Mã SKU"
+        ],
+        "candidate_status_columns": {},
+        "candidate_partner_columns": {}
+      }
+    },
+    "target_file": null,
+    "date_col": null,
+    "order_id_col": null,
+    "revenue_col": null,
+    "status_col": null,
+    "cancel_status": [],
+    "exclude_summary_rule": {
+      "column": null,
+      "prefix": null
+    }
+  },
+  "dev_008": {
+    "scope": "public_test",
+    "store_dir": "data\\public_test\\data\\dev_008",
+    "files": {},
+    "target_file": null,
+    "date_col": null,
+    "order_id_col": null,
+    "revenue_col": null,
+    "status_col": null,
+    "cancel_status": [],
+    "exclude_summary_rule": {
+      "column": null,
+      "prefix": null
+    }
+  },
+  "dev_009": {
+    "scope": "public_test",
+    "store_dir": "data\\public_test\\data\\dev_009",
+    "files": {
+      "danh_sach_hoa_don.csv": {
+        "columns": [
+          "Ngày tháng",
+          "Trạng thái đơn",
+          "TongTien",
+          "Mã hóa đơn",
+          "Nợ",
+          "Đã thu",
+          "Đối tác",
+          "Giá trị hàng"
+        ],
+        "candidate_status_columns": {
+          "Trạng thái đơn": [
+            "Xong",
+            "trả hàng",
+            "hủy đơn"
+          ]
+        },
+        "candidate_partner_columns": {
+          "Đối tác": [
+            "Lý Anh Lan",
+            "Phan Ngân Bảo",
+            "Hoàng Huy Quang",
+            "lẻ",
+            "Hồ Loan Bình"
+          ]
+        }
+      }
+    },
+    "target_file": null,
+    "date_col": null,
+    "order_id_col": null,
+    "revenue_col": null,
+    "status_col": null,
+    "cancel_status": [],
+    "exclude_summary_rule": {
+      "column": null,
+      "prefix": null
+    }
+  },
+  "dev_010": {
+    "scope": "public_test",
+    "store_dir": "data\\public_test\\data\\dev_010",
+    "files": {
+      "chi_tiet_don.csv": {
+        "columns": [
+          "Mã bill",
+          "Cộng",
+          "CK",
+          "SoLuong",
+          "Mã H.hóa",
+          "SL quy đổi",
+          "No.",
+          "Đơn giá (đ)",
+          "dvt"
+        ],
+        "candidate_status_columns": {},
+        "candidate_partner_columns": {}
+      },
+      "don_hang.csv": {
+        "columns": [
+          "Kênh đặt",
+          "Thành tiền",
+          "Số CT",
+          "Con no",
+          "Date",
+          "Phương thức TT",
+          "Tiền giảm",
+          "Phí vận chuyển",
+          "Khách trả",
+          "Mã thẻ",
+          "Xử lý"
+        ],
+        "candidate_status_columns": {
+          "Xử lý": [
+            "completed",
+            "returned",
+            "cancelled"
+          ]
+        },
+        "candidate_partner_columns": {
+          "Khách trả": [
+            "569000",
+            "112.000đ",
+            "123000",
+            "60.000đ",
+            "494000"
+          ]
+        }
+      },
+      "khach_hang.csv": {
+        "columns": [
+          "Người tạo",
+          "Ghi chú KH",
+          "Khách lẻ/sỉ",
+          "Loại khách",
+          "Mã số thuế",
+          "Loại hình khách",
+          "Mã khách",
+          "Email",
+          "Tổng điểm",
+          "Trạng thái",
+          "Số CMND/CCCD",
+          "Phone",
+          "Công ty"
+        ],
+        "candidate_status_columns": {
+          "Trạng thái": [
+            "Đang hoạt động"
+          ]
+        },
+        "candidate_partner_columns": {
+          "Ghi chú KH": [],
+          "Khách lẻ/sỉ": [
+            "Lý Nhung Dương",
+            "Vương Hương Hằng",
+            "Hoàng Hùng Trang (0930872831)",
+            "Ông Trang Cường - 0799 921 469",
+            "Trần Phương Cường - 0791 666 159"
+          ],
+          "Loại khách": [
+            "thân thiết",
+            "lẻ",
+            "sỉ"
+          ],
+          "Loại hình khách": [
+            "Cá nhân"
+          ],
+          "Mã khách": [
+            "KH0001",
+            "KH0002",
+            "KH0003",
+            "KH0004",
+            "KH0005"
+          ]
+        }
+      },
+      "san_pham.csv": {
+        "columns": [
+          "Mô tả chi tiết",
+          "Mẫu ghi chú",
+          "Loại hàng hóa",
+          "Thương hiệu",
+          "Đơn vị tính",
+          "Ghi chú",
+          "Bảo hành",
+          "Nhóm hàng",
+          "Mã vạch EAN",
+          "Hình ảnh (url1,url2...)",
+          "ten_hang",
+          "Thuộc tính",
+          "Trọng lượng",
+          "Giá bán",
+          "Mã vạch",
+          "Được bán trực tiếp",
+          "Mã HH Liên quan"
+        ],
+        "candidate_status_columns": {},
+        "candidate_partner_columns": {
+          "Mẫu ghi chú": [],
+          "Ghi chú": []
+        }
+      },
+      "thanh_toan.csv": {
+        "columns": [
+          "Loại TT",
+          "Ngay thu",
+          "So tien",
+          "Mã đơn",
+          "Mã TT"
+        ],
+        "candidate_status_columns": {},
+        "candidate_partner_columns": {}
+      }
+    },
+    "target_file": null,
+    "date_col": null,
+    "order_id_col": null,
+    "revenue_col": null,
+    "status_col": null,
+    "cancel_status": [],
+    "exclude_summary_rule": {
+      "column": null,
+      "prefix": null
+    }
+  },
+  "dev_011": {
+    "scope": "public_test",
+    "store_dir": "data\\public_test\\data\\dev_011",
+    "files": {},
+    "target_file": null,
+    "date_col": null,
+    "order_id_col": null,
+    "revenue_col": null,
+    "status_col": null,
+    "cancel_status": [],
+    "exclude_summary_rule": {
+      "column": null,
+      "prefix": null
+    }
+  },
+  "dev_012": {
+    "scope": "public_test",
+    "store_dir": "data\\public_test\\data\\dev_012",
+    "files": {},
+    "target_file": null,
+    "date_col": null,
+    "order_id_col": null,
+    "revenue_col": null,
+    "status_col": null,
+    "cancel_status": [],
+    "exclude_summary_rule": {
+      "column": null,
+      "prefix": null
+    }
+  },
+  "dev_013": {
+    "scope": "public_test",
+    "store_dir": "data\\public_test\\data\\dev_013",
+    "files": {},
+    "target_file": null,
+    "date_col": null,
+    "order_id_col": null,
+    "revenue_col": null,
+    "status_col": null,
+    "cancel_status": [],
+    "exclude_summary_rule": {
+      "column": null,
+      "prefix": null
+    }
+  },
+  "dev_014": {
+    "scope": "public_test",
+    "store_dir": "data\\public_test\\data\\dev_014",
+    "files": {},
+    "target_file": null,
+    "date_col": null,
+    "order_id_col": null,
+    "revenue_col": null,
+    "status_col": null,
+    "cancel_status": [],
+    "exclude_summary_rule": {
+      "column": null,
+      "prefix": null
+    }
+  }
+}

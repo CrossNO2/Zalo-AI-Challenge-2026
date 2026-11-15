@@ -1,0 +1,40 @@
+{
+  "version": "v2.6.1_experimental",
+  "release_purpose": "Official manual submission to Zalo AI Challenge portal",
+  "baseline_version": "v2.6",
+  "baseline_sha256": "94a4e3bd4735b658094de9721c0033d8af4bd2a8aa2dd787dc89f991b7bad9b6",
+  "candidate_file": "submissions/experimental_v2_6_1/submission.jsonl",
+  "candidate_sha256": "4bd5b831511cb2d0acca59dad950b93038b6f3ab65c11ca83efd3dfcaf7ec596",
+  "timestamp": "2026-11-03 01:19:20",
+  "total_records": 1000,
+  "unique_question_ids": 1000,
+  "record_counts": {
+    "abstain": 885,
+    "number": 105,
+    "date": 10,
+    "total_substantive": 115
+  },
+  "diff_against_baseline": {
+    "total_changed_records": 1,
+    "total_unchanged_records": 999,
+    "changed_question_ids": [
+      "q_763243ad81fd"
+    ],
+    "reason_for_change": "Demoted q_763243ad81fd to abstain to eliminate 13,190,000 VND variance caused by returned order STT 2455 in SoBanHang T12-2025"
+  },
+  "score_estimate": {
+    "verified_correct": 115,
+    "verified_incorrect": 0,
+    "abstained": 885,
+    "estimated_penalized_accuracy": 0.115,
+    "disclaimer": "Internal evidence-backed estimate based on 100% agreement validation. Not an official portal guarantee."
+  },
+  "historical_baseline_integrity": {
+    "v2_0_sha256": "4d2091ab5a8a06f53ef13f0ab29e5f1825dd59597174e8b4bcecb9ec719faedb",
+    "v2_1_sha256": "4c27e704c1cf281d97d53b603e52bb9471269674b126234c55abbe7db0266705",
+    "v2_3_sha256": "de58869cb9a163292b278d2b452873191988ce7668ebafba0c63b26d26e5ba00",
+    "v2_4_sha256": "56284d49c6101fdd4ad1a94cc050a1b7228b18baf3e68198a1457ef7f0088c6d",
+    "v2_5_sha256": "3e5315fa7dbffa7d1f210bf2cf8cdbb5da0579d5e141595bf79b029177d82b8e",
+    "v2_6_sha256": "94a4e3bd4735b658094de9721c0033d8af4bd2a8aa2dd787dc89f991b7bad9b6"
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "phase": "U-R1",
+  "project": "DataMate — Zalo AI Challenge",
+  "audit_timestamp_iso8601": "2026-11-02T14:10:00+07:00",
+  "hardware": {
+    "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU (6GB VRAM)",
+    "cuda_compute_capability": "8.6",
+    "cpu": "Intel Core i5-13450HX",
+    "ram_system_gb": 16,
+    "os": "Windows 11 Home x64",
+    "python_version": "3.12.10"
+  },
+  "compatibility_matrix": [
+    {
+      "package_name": "torch",
+      "proposed_version": "2.5.1+cu124",
+      "python_312_compatible": true,
+      "windows_x64_compatible": true,
+      "wheel_availability": "Pre-built binary wheel (cu124)",
+      "qwen35_support": true,
+      "cuda_acceleration": true,
+      "notes": "Pre-installed and verified in .venv_qwen35. Fully supports Ampere sm_86 architecture."
+    },
+    {
+      "package_name": "torchvision",
+      "proposed_version": "0.20.1+cu124",
+      "python_312_compatible": true,
+      "windows_x64_compatible": true,
+      "wheel_availability": "Pre-built binary wheel (cu124)",
+      "qwen35_support": true,
+      "cuda_acceleration": true,
+      "notes": "Pre-installed in .venv_qwen35 as standard companion to PyTorch 2.5.1+cu124."
+    },
+    {
+      "package_name": "torchaudio",
+      "proposed_version": "2.5.1+cu124",
+      "python_312_compatible": true,
+      "windows_x64_compatible": true,
+      "wheel_availability": "Pre-built binary wheel (cu124)",
+      "qwen35_support": true,
+      "cuda_acceleration": true,
+      "notes": "Pre-installed in .venv_qwen35."
+    },
+    {
+      "package_name": "transformers",
+      "proposed_version": "5.22.1",
+      "python_312_compatible": true,
+      "windows_x64_compatible": true,
+      "wheel_availability": "Pre-built wheel on PyPI (transformers-5.22.1-py3-none-any.whl)",
+      "qwen35_support": true,
+      "cuda_acceleration": true,
+      "notes": "Official release supporting Qwen3_5ForConditionalGeneration. Requires tokenizers>=0.23.1,<0.24.0 and huggingface-hub>=1.31.0,<3.0."
+    },
+    {
+      "package_name": "tokenizers",
+      "proposed_version": "0.23.3",
+      "python_312_compatible": true,
+      "windows_x64_compatible": true,
+      "wheel_availability": "Pre-built binary wheel on PyPI (tokenizers-0.23.3-cp310-abi3-win_amd64.whl)",
+      "qwen35_support": true,
+      "cuda_acceleration": false,
+      "notes": "Stable ABI3 wheel for Windows x64. Satisfies transformers>=0.23.1 constraint without source compilation."
+    },
+    {
+      "package_name": "huggingface-hub",
+      "proposed_version": "2.4.0",
+      "python_312_compatible": true,
+      "windows_x64_compatible": true,
+      "wheel_availability": "Pure Python wheel on PyPI (huggingface_hub-2.4.0-py3-none-any.whl)",
+      "qwen35_support": true,
+      "cuda_acceleration": false,
+      "notes": "Resolves version conflict cleanly. Falls in allowable [1.31.0, 3.0.0) range."
+    },
+    {
+      "package_name": "safetensors",
+      "proposed_version": "0.8.0",
+      "python_312_compatible": true,
+      "windows_x64_compatible": true,
+      "wheel_availability": "Pre-built binary wheel on PyPI (safetensors-0.8.0-cp312-none-win_amd64.whl)",
+      "qwen35_support": true,
+      "cuda_acceleration": false,
+      "notes": "Satisfies safetensors>=0.8.0 constraint from transformers 5.22.1."
+    },
+    {
+      "package_name": "peft",
+      "proposed_version": "0.14.0",
+      "python_312_compatible": true,
+      "windows_x64_compatible": true,
+      "wheel_availability": "Pure Python wheel on PyPI (peft-0.14.0-py3-none-any.whl)",
+      "qwen35_support": true,
+      "cuda_acceleration": true,
+      "notes": "Enables QLoRA parameter-efficient fine-tuning on linear projections."
+    },
+    {
+      "package_name": "bitsandbytes",
+      "proposed_version": "0.45.2",
+      "python_312_compatible": true,
+      "windows_x64_compatible": true,
+      "wheel_availability": "Pre-built binary wheel on PyPI (bitsandbytes-0.45.2-cp312-cp312-win_amd64.whl)",
+      "qwen35_support": true,
+      "cuda_acceleration": true,
+      "notes": "Official multi-platform release with native Windows x64 CUDA 12 support."
+    },
+    {
+      "package_name": "accelerate",
+      "proposed_version": "1.4.0",
+      "python_312_compatible": true,
+      "windows_x64_compatible": true,
+      "wheel_availability": "Pure Python wheel on PyPI (accelerate-1.4.0-py3-none-any.whl)",
+      "qwen35_support": true,
+      "cuda_acceleration": true,
+      "notes": "Provides memory management and device placement for 4-bit model quantization."
+    },
+    {
+      "package_name": "datasets",
+      "proposed_version": "3.3.0",
+      "python_312_compatible": true,
+      "windows_x64_compatible": true,
+      "wheel_availability": "Pure Python wheel on PyPI (datasets-3.3.0-py3-none-any.whl)",
+      "qwen35_support": true,
+      "cuda_acceleration": false,
+      "notes": "Dataset formatting and tokenization serialization."
+    },
+    {
+      "package_name": "trl",
+      "proposed_version": "0.15.2",
+      "python_312_compatible": true,
+      "windows_x64_compatible": true,
+      "wheel_availability": "Pure Python wheel on PyPI (trl-0.15.2-py3-none-any.whl)",
+      "qwen35_support": true,
+      "cuda_acceleration": true,
+      "notes": "SFTTrainer and sequence packaging."
+    }
+  ],
+  "verification_status": {
+    "dry_run_exit_code": 0,
+    "dry_run_conflict_count": 0,
+    "environment_mutation": false,
+    "recommendation": "OPTION_B_PYPI_RELEASE"
+  }
+}

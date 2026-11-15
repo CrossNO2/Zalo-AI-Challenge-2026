@@ -1,0 +1,30 @@
+{
+  "source": "reports/task03_v1_baseline.json",
+  "threshold": 0.6,
+  "min_n": 15,
+  "groups": [
+    {
+      "key": "CANCEL_COUNT|number",
+      "n": 100,
+      "correct": 82,
+      "wilson": 0.7333
+    },
+    {
+      "key": "PEAK_DAY|date",
+      "n": 106,
+      "correct": 88,
+      "wilson": 0.7475
+    },
+    {
+      "key": "PERCENT|percent",
+      "n": 125,
+      "correct": 121,
+      "wilson": 0.9206
+    }
+  ],
+  "extra_rules": {
+    "min_worst_fold_precision": 0.6,
+    "min_stores": 8
+  },
+  "note": "v3-safe = exact v1 gate groups; new groups must satisfy Wilson>=0.60, worst-fold precision>=0.60, >=8 stores"
+}

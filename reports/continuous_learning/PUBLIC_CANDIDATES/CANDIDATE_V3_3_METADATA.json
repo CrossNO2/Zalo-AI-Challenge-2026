@@ -1,0 +1,21 @@
+{
+  "candidate_id": "V3.3_PRECISION_OPTIMIZED",
+  "timestamp": "2026-11-03T21:25:23.973053",
+  "source_submission": "D:\\Github\\Zalo AI Challenge\\submissions\\v3_3\\submission.jsonl",
+  "sha256": "59de94dc88cce81cd8848015af163225784009aac68ca0407e0250c6541669fd",
+  "total_records": 1000,
+  "unique_ids": 1000,
+  "type_distribution": {
+    "abstain": 905,
+    "number": 85,
+    "date": 10
+  },
+  "total_answered": 95,
+  "total_abstained": 905,
+  "schema_compliance": "100.0%",
+  "expected_score_lower_bound": "+0.065",
+  "expected_score_upper_bound": "+0.075",
+  "baseline_v3_2_score": "+0.052",
+  "net_expected_delta": "+0.013 to +0.023",
+  "verification_status": "READY_FOR_OWNER_REVIEW"
+}

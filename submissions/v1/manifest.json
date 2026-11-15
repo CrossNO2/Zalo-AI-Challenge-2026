@@ -1,0 +1,15 @@
+{
+  "version": "v1",
+  "created_at": "2026-11-02T15:48:29.296808",
+  "submission_file": "submission.jsonl",
+  "sha256": "390ded5e94206fa5b5d0eac56aaf5ea5d0e510fe3950db3ff44f6b200cbd849a",
+  "total_questions": 1000,
+  "statistics": {
+    "substantive_answers": 24,
+    "unanswerable": 6,
+    "abstain": 970
+  },
+  "engine": "Deterministic Verified Semantic Execution Engine (Qwen3.5-4B SLM Stack)",
+  "hardware": "RTX 3050 Laptop GPU 6GB VRAM (sm_86)",
+  "primary_objective": "Strictly Positive Public Accuracy (PA > 0) via zero false unanswerables & zero false answers"
+}

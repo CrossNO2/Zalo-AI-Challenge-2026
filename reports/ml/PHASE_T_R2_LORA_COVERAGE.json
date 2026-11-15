@@ -1,0 +1,173 @@
+{
+  "audit_metadata": {
+    "model_id": "Qwen/Qwen3.5-4B",
+    "architecture_class": "Qwen3_5ForConditionalGeneration",
+    "model_type": "qwen3_5",
+    "text_model_type": "qwen3_5_text",
+    "total_layers": 32,
+    "full_attention_layers_count": 8,
+    "linear_attention_layers_count": 24,
+    "audit_date": "2026-11-02",
+    "status": "VERIFIED_ON_OFFICIAL_MODEL_CLASS"
+  },
+  "named_modules_enumeration": {
+    "total_linear_modules_in_backbone": 248,
+    "module_counts_by_target_name": {
+      "q_proj": {
+        "count": 8,
+        "layers": [3, 7, 11, 15, 19, 23, 27, 31],
+        "architecture_group": "full_attention",
+        "module_path_pattern": "model.layers.{i}.self_attn.q_proj",
+        "peft_target_compatible": true
+      },
+      "k_proj": {
+        "count": 8,
+        "layers": [3, 7, 11, 15, 19, 23, 27, 31],
+        "architecture_group": "full_attention",
+        "module_path_pattern": "model.layers.{i}.self_attn.k_proj",
+        "peft_target_compatible": true
+      },
+      "v_proj": {
+        "count": 8,
+        "layers": [3, 7, 11, 15, 19, 23, 27, 31],
+        "architecture_group": "full_attention",
+        "module_path_pattern": "model.layers.{i}.self_attn.v_proj",
+        "peft_target_compatible": true
+      },
+      "o_proj": {
+        "count": 8,
+        "layers": [3, 7, 11, 15, 19, 23, 27, 31],
+        "architecture_group": "full_attention",
+        "module_path_pattern": "model.layers.{i}.self_attn.o_proj",
+        "peft_target_compatible": true
+      },
+      "gate_proj": {
+        "count": 32,
+        "layers": "0..31 (All 32 layers)",
+        "architecture_group": "mlp",
+        "module_path_pattern": "model.layers.{i}.mlp.gate_proj",
+        "peft_target_compatible": true
+      },
+      "up_proj": {
+        "count": 32,
+        "layers": "0..31 (All 32 layers)",
+        "architecture_group": "mlp",
+        "module_path_pattern": "model.layers.{i}.mlp.up_proj",
+        "peft_target_compatible": true
+      },
+      "down_proj": {
+        "count": 32,
+        "layers": "0..31 (All 32 layers)",
+        "architecture_group": "mlp",
+        "module_path_pattern": "model.layers.{i}.mlp.down_proj",
+        "peft_target_compatible": true
+      },
+      "in_proj_qkv": {
+        "count": 24,
+        "layers": [0, 1, 2, 4, 5, 6, 8, 9, 10, 12, 13, 14, 16, 17, 18, 20, 21, 22, 24, 25, 26, 28, 29, 30],
+        "architecture_group": "gated_deltanet_linear_attention",
+        "module_path_pattern": "model.layers.{i}.linear_attn.in_proj_qkv",
+        "peft_target_compatible": true
+      },
+      "in_proj_z": {
+        "count": 24,
+        "layers": [0, 1, 2, 4, 5, 6, 8, 9, 10, 12, 13, 14, 16, 17, 18, 20, 21, 22, 24, 25, 26, 28, 29, 30],
+        "architecture_group": "gated_deltanet_linear_attention",
+        "module_path_pattern": "model.layers.{i}.linear_attn.in_proj_z",
+        "peft_target_compatible": true
+      },
+      "in_proj_b": {
+        "count": 24,
+        "layers": [0, 1, 2, 4, 5, 6, 8, 9, 10, 12, 13, 14, 16, 17, 18, 20, 21, 22, 24, 25, 26, 28, 29, 30],
+        "architecture_group": "gated_deltanet_linear_attention",
+        "module_path_pattern": "model.layers.{i}.linear_attn.in_proj_b",
+        "peft_target_compatible": true
+      },
+      "in_proj_a": {
+        "count": 24,
+        "layers": [0, 1, 2, 4, 5, 6, 8, 9, 10, 12, 13, 14, 16, 17, 18, 20, 21, 22, 24, 25, 26, 28, 29, 30],
+        "architecture_group": "gated_deltanet_linear_attention",
+        "module_path_pattern": "model.layers.{i}.linear_attn.in_proj_a",
+        "peft_target_compatible": true
+      },
+      "out_proj": {
+        "count": 24,
+        "layers": [0, 1, 2, 4, 5, 6, 8, 9, 10, 12, 13, 14, 16, 17, 18, 20, 21, 22, 24, 25, 26, 28, 29, 30],
+        "architecture_group": "gated_deltanet_linear_attention",
+        "module_path_pattern": "model.layers.{i}.linear_attn.out_proj",
+        "peft_target_compatible": true
+      }
+    }
+  },
+  "non_linear_and_excluded_modules": {
+    "conv1d": {
+      "count": 24,
+      "module_type": "torch.nn.Conv1d",
+      "kernel_size": 4,
+      "parameters_per_layer": 30720,
+      "lora_eligible": false,
+      "decision": "EXCLUDED",
+      "technical_justification": "conv1d is a 1D depthwise short-convolution operating across 4 tokens for local token mixing. PEFT standard LoRA targets nn.Linear. Wrapping a kernel=4 Conv1d with LoRA is structurally unnecessary, un-supported by standard LoraConfig, and risks destabilizing the DeltaNet recurrent state."
+    },
+    "embed_tokens": {
+      "count": 1,
+      "module_type": "torch.nn.Embedding",
+      "vocab_size": 248320,
+      "embedding_dim": 2560,
+      "lora_eligible": false,
+      "decision": "FROZEN_BASE_WEIGHT",
+      "technical_justification": "Must remain frozen in 4-bit to prevent memory explosion (~1.27 GB extra if un-frozen)."
+    },
+    "lm_head": {
+      "count": 1,
+      "module_type": "torch.nn.Linear",
+      "tie_word_embeddings": true,
+      "lora_eligible": false,
+      "decision": "FROZEN_TIED_WEIGHT",
+      "technical_justification": "Tied directly to embed_tokens. Excluded from target_modules to prevent dual-gradient corruption."
+    },
+    "layernorms": {
+      "count": 65,
+      "module_type": "Qwen3_5RMSNorm",
+      "decision": "FROZEN",
+      "technical_justification": "RMSNorm parameters remain frozen in standard QLoRA."
+    }
+  },
+  "coverage_summary_by_group": {
+    "mlp_group": {
+      "total_layers": 32,
+      "adapted_layers": 32,
+      "modules_per_layer": 3,
+      "total_adapted_modules": 96,
+      "coverage_rate": 1.0
+    },
+    "full_attention_group": {
+      "total_layers": 8,
+      "adapted_layers": 8,
+      "modules_per_layer": 4,
+      "total_adapted_modules": 32,
+      "coverage_rate": 1.0
+    },
+    "gated_deltanet_group": {
+      "total_layers": 24,
+      "adapted_layers": 24,
+      "modules_per_layer": 5,
+      "total_adapted_modules": 120,
+      "coverage_rate": 1.0
+    },
+    "total_backbone_linear_projections": {
+      "total_available": 248,
+      "total_adapted": 248,
+      "overall_coverage_rate": 1.0
+    }
+  },
+  "trainable_parameters_accounting": {
+    "rank": 16,
+    "alpha": 16,
+    "trainable_parameters_count": 28246016,
+    "trainable_parameters_m": 28.25,
+    "backbone_total_parameters_b": 4.02,
+    "trainable_percentage": 0.7027,
+    "status": "VERIFIED_ACCURATE"
+  }
+}

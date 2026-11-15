@@ -1,0 +1,13 @@
+{
+  "version": "v1.2",
+  "created_at": "2026-11-02T20:21:34.612108",
+  "submission_file": "submission.jsonl",
+  "sha256": "4d2091ab5a8a06f53ef13f0ab29e5f1825dd59597174e8b4bcecb9ec719faedb",
+  "statistics": {
+    "abstain": 976,
+    "number": 21,
+    "date": 3,
+    "unanswerable": 0
+  },
+  "changelog": "1. Used [Gi\u00e1 tr\u1ecb h\u00e0ng] instead of [TongTien] for dev_009 revenue. 2. Converted 6 unanswerables to abstain."
+}

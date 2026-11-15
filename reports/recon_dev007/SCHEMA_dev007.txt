@@ -1,0 +1,172 @@
+== FILES trong dev_007 ==
+  README.md  4434 bytes
+  chi_tiet_hoa_don.csv  24907552 bytes
+  chi_tiet_nhap_hang.csv  183325 bytes
+  danh_muc_hang.csv  4505 bytes
+
+== chi_tiet_hoa_don.csv | encoding=utf-8-sig | delimiter=',' ==
+So dong du lieu: 121067 | so cot: 30
+
+CAC COT (index: ten):
+   0: Bàn
+   1: Thành tiền
+   2: Nhóm khách hàng
+   3: Mặt hàng
+   4: Khu vực
+   5: Nguồn
+   6: Nội dung
+   7: Giờ bán
+   8: Giới tính
+   9: No.
+  10: Ngày giao dịch
+  11: Tiến độ
+  12: Trạng thái HĐĐT
+  13: Mã vạch
+  14: Khách trả
+  15: Họ tên khách
+  16: Mã khách mua
+  17: Còn nợ
+  18: Tiền giảm
+  19: Mã bill
+  20: Số khách
+  21: Sluong
+  22: Nhân viên bán
+  23: Phone
+  24: Tổng tiền hàng
+  25: Giảm giá HĐ
+  26: Addr
+  27: Phân loại
+  28: Số lượng lẻ
+  29: Đơn giá (đ)
+
+3 dong dau:
+  Bàn 05 | 79k |  | Cơm chiên hải sản | trong nhà | store |  | 2025-02-01 08:54:32 |  | 1 | 01/02/2025 | Xong |  | SP0021 | 129 000 | kl |  | 0 | 0 | ORD000001 | 1 | 1 | NV004 |  | 129 000 | 0 |  | cơm mì cháo | 1 | 79k
+  Bàn 05 | 50k |  | Rau  muống xào tỏi | trong nhà | store |  | 2025-02-01 08:54:32 |  | 2 | 45689 | Xong |  | SP0001 | 129 000 | kl |  | 0 | 0 | ORD000001 | 1 | 1 | NV004 |  | 129 000 | 0 |  | rau | 1 | 50.000đ
+  B01 | 158k |  | Cánh gà chiên nước mắm | trong nhà | store |  | 2025-02-01 09:27:53 |  | 1 | 45689 | Đã hủy đơn |  | SP0003 | 0 | Khách lẻ |  | 0 | 0 | ORD000002 | 2 | 2 | NV004 |  | 524 000 | 10 000 |  | chiên xào | 2 | 79.000đ
+
+== TRANG THAI/TIEN DO: cot [11, 12] ==
+  [11] Tiến độ: 5 gia tri khac nhau
+      117800  'Xong'
+        2350  'Đã hủy đơn'
+         616  ''
+         246  'Đã trả hàng'
+          55  'Đang xử lý'
+  [12] Trạng thái HĐĐT: 1 gia tri khac nhau
+      121067  ''
+
+== NGAY: cot [10] ==
+  [10] Ngày giao dịch: 1193 gia tri khac nhau
+         616  ''
+         258  '21/06/2025'
+         258  '28/12/2025'
+         245  '30/08/2025'
+         244  '01/03/2025'
+         238  '20/06/2025'
+         238  '19/07/2025'
+         235  '03/05/2026'
+         233  '16/02/2025'
+         228  '19/04/2025'
+         226  '30/11/2025'
+         224  '08/11/2025'
+
+== TIEN/GIA: cot [1, 10, 11, 18, 24, 25, 29] ==
+  [1] Thành tiền: 1466 gia tri khac nhau
+        6740  '99.000đ'
+        4479  '79.000đ'
+        4144  '69.000đ'
+        3105  '10.000đ'
+        3077  '189.000đ'
+        2969  '89.000đ'
+        2342  '99k'
+        2253  '16.000đ'
+        2108  '125.000đ'
+        2053  '114.500đ'
+        2035  '50.000đ'
+        1826  '22.000đ'
+  [10] Ngày giao dịch: 1193 gia tri khac nhau
+         616  ''
+         258  '21/06/2025'
+         258  '28/12/2025'
+         245  '30/08/2025'
+         244  '01/03/2025'
+         238  '20/06/2025'
+         238  '19/07/2025'
+         235  '03/05/2026'
+         233  '16/02/2025'
+         228  '19/04/2025'
+         226  '30/11/2025'
+         224  '08/11/2025'
+  [11] Tiến độ: 5 gia tri khac nhau
+      117800  'Xong'
+        2350  'Đã hủy đơn'
+         616  ''
+         246  'Đã trả hàng'
+          55  'Đang xử lý'
+  [18] Tiền giảm: 46 gia tri khac nhau
+      118864  '0'
+         616  ''
+         202  '5000'
+         199  '2000'
+         191  '1000'
+         182  '4000'
+         162  '3000'
+         138  '6000'
+          69  '9000'
+          67  '10000'
+          47  '7000'
+          41  '8000'
+  [24] Tổng tiền hàng: 3410 gia tri khac nhau
+         616  ''
+         312  '198 000'
+         287  '168 000'
+         279  '297 000'
+         262  '208 000'
+         260  '277 000'
+         252  '178 000'
+         250  '188 000'
+         247  '347 000'
+         241  '99 000'
+         241  '218 000'
+         235  '158 000'
+  [25] Giảm giá HĐ: 3 gia tri khac nhau
+       91943  '10 000'
+       28508  '0'
+         616  ''
+  [29] Đơn giá (đ): 288 gia tri khac nhau
+        9738  '99.000đ'
+        6658  '79.000đ'
+        5878  '69.000đ'
+        4278  '189.000đ'
+        4241  '89.000đ'
+        3849  '10.000đ'
+        3310  '99k'
+        3248  '16.000đ'
+        3079  '125.000đ'
+        3017  '114.500đ'
+        2898  '50.000đ'
+        2698  '22.000đ'
+
+== MA BILL: cot [19] ==
+  [19] Mã bill: 32023 gia tri khac nhau
+         616  ''
+           9  'ORD023966'
+           8  'ORD000055'
+           8  'ORD000178'
+           8  'ORD000658'
+           8  'ORD000733'
+           8  'ORD001117'
+           8  'ORD001868'
+           8  'ORD002087'
+           8  'ORD002327'
+           8  'ORD002476'
+           8  'ORD005439'
+
+So dong bill bat dau bang 'ORD' (cot [19] Mã bill): 120451
+
+== CAU HOI CAN DOI SOAT ==
+q_3d519482d665 | as_of=2026-04-10 | baseline=58
+    Q: Bữa nay quán bán được mấy đơn rồi?
+q_6a52cddced60 | as_of=2026-09-19 | baseline=14240000
+    Q: Doanh thu của Sụn gà rang muối trong tháng 8 năm 2026 là bao nhiêu?
+q_6b6025944b9d | as_of=2026-09-19 | baseline=3870000
+    Q: Doanh thu của Trứng chiên thịt bằm trong tháng 7 năm 2025 là bao nhiêu?

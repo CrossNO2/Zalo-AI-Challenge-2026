@@ -1,0 +1,231 @@
+{
+  "baseline": [
+    "CANCEL_COUNT|number",
+    "PEAK_DAY|date",
+    "PERCENT|percent"
+  ],
+  "agree_groups": [
+    {
+      "route": "PERCENT",
+      "type": "percent",
+      "n": 76,
+      "correct": 72,
+      "wilson": 0.8723414339669251,
+      "stores": 17,
+      "worst_fold_precision": 0.875
+    },
+    {
+      "route": "ORDER_COUNT",
+      "type": "number",
+      "n": 140,
+      "correct": 108,
+      "wilson": 0.695174201504757,
+      "stores": 26,
+      "worst_fold_precision": 0.6538461538461539
+    }
+  ],
+  "cv": {
+    "0.6": {
+      "folds": [
+        {
+          "fold": 0,
+          "answered": 90,
+          "net": 72,
+          "pa": 0.072,
+          "groups": [
+            "ORDER_COUNT|number",
+            "PERCENT|percent"
+          ]
+        },
+        {
+          "fold": 1,
+          "answered": 107,
+          "net": 67,
+          "pa": 0.067,
+          "groups": [
+            "ORDER_COUNT|number",
+            "PEAK_DAY|date",
+            "PERCENT|percent"
+          ]
+        },
+        {
+          "fold": 2,
+          "answered": 83,
+          "net": 61,
+          "pa": 0.061,
+          "groups": [
+            "ORDER_COUNT|number",
+            "PERCENT|percent"
+          ]
+        },
+        {
+          "fold": 3,
+          "answered": 85,
+          "net": 39,
+          "pa": 0.039,
+          "groups": [
+            "CANCEL_COUNT|number",
+            "ORDER_COUNT|number",
+            "PERCENT|percent"
+          ]
+        },
+        {
+          "fold": 4,
+          "answered": 106,
+          "net": 88,
+          "pa": 0.088,
+          "groups": [
+            "ORDER_COUNT|number",
+            "PERCENT|percent"
+          ]
+        }
+      ],
+      "mean": 0.0654,
+      "std": 0.015957443404254954
+    },
+    "0.65": {
+      "folds": [
+        {
+          "fold": 0,
+          "answered": 90,
+          "net": 72,
+          "pa": 0.072,
+          "groups": [
+            "ORDER_COUNT|number",
+            "PERCENT|percent"
+          ]
+        },
+        {
+          "fold": 1,
+          "answered": 107,
+          "net": 67,
+          "pa": 0.067,
+          "groups": [
+            "ORDER_COUNT|number",
+            "PEAK_DAY|date",
+            "PERCENT|percent"
+          ]
+        },
+        {
+          "fold": 2,
+          "answered": 83,
+          "net": 61,
+          "pa": 0.061,
+          "groups": [
+            "ORDER_COUNT|number",
+            "PERCENT|percent"
+          ]
+        },
+        {
+          "fold": 3,
+          "answered": 85,
+          "net": 39,
+          "pa": 0.039,
+          "groups": [
+            "CANCEL_COUNT|number",
+            "ORDER_COUNT|number",
+            "PERCENT|percent"
+          ]
+        },
+        {
+          "fold": 4,
+          "answered": 106,
+          "net": 88,
+          "pa": 0.088,
+          "groups": [
+            "ORDER_COUNT|number",
+            "PERCENT|percent"
+          ]
+        }
+      ],
+      "mean": 0.0654,
+      "std": 0.015957443404254954
+    },
+    "0.7": {
+      "folds": [
+        {
+          "fold": 0,
+          "answered": 65,
+          "net": 57,
+          "pa": 0.057,
+          "groups": [
+            "PERCENT|percent"
+          ]
+        },
+        {
+          "fold": 1,
+          "answered": 77,
+          "net": 49,
+          "pa": 0.049,
+          "groups": [
+            "PEAK_DAY|date",
+            "PERCENT|percent"
+          ]
+        },
+        {
+          "fold": 2,
+          "answered": 57,
+          "net": 53,
+          "pa": 0.053,
+          "groups": [
+            "PERCENT|percent"
+          ]
+        },
+        {
+          "fold": 3,
+          "answered": 57,
+          "net": 29,
+          "pa": 0.029,
+          "groups": [
+            "CANCEL_COUNT|number",
+            "PERCENT|percent"
+          ]
+        },
+        {
+          "fold": 4,
+          "answered": 75,
+          "net": 63,
+          "pa": 0.063,
+          "groups": [
+            "PERCENT|percent"
+          ]
+        }
+      ],
+      "mean": 0.0502,
+      "std": 0.011565465835840769
+    }
+  },
+  "base_folds": [
+    {
+      "fold": 0,
+      "answered": 65,
+      "net": 57,
+      "pa": 0.057
+    },
+    {
+      "fold": 1,
+      "answered": 77,
+      "net": 49,
+      "pa": 0.049
+    },
+    {
+      "fold": 2,
+      "answered": 57,
+      "net": 53,
+      "pa": 0.053
+    },
+    {
+      "fold": 3,
+      "answered": 57,
+      "net": 29,
+      "pa": 0.029
+    },
+    {
+      "fold": 4,
+      "answered": 75,
+      "net": 63,
+      "pa": 0.063
+    }
+  ],
+  "base_mean": 0.0502
+}

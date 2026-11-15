@@ -1,0 +1,14 @@
+{
+ "business_id": "dev_010",
+ "date_min": "2025-05-01",
+ "date_max": "2026-09-06",
+ "n_orders": 25191,
+ "n_lines": 25191,
+ "statuses": [
+  "cancel",
+  "completed",
+  "return"
+ ],
+ "top_items": [],
+ "staff": []
+}

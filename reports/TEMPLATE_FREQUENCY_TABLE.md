@@ -1,0 +1,76 @@
+# TEMPLATE FREQUENCY TABLE ON TRAIN 3,000 QUESTIONS
+
+## By Structural Tuple (metric, grain, filter_shape, time_op)
+
+| metric | grain | filter_shape | time_op | count | pct |
+| --- | --- | --- | --- | --- | --- |
+| revenue | ORDER_HEADER | STORE_TOTAL | RANGE | 444 | 14.80% |
+| revenue_growth | ORDER_HEADER | STORE_TOTAL | PERIOD_OVER_PERIOD | 275 | 9.17% |
+| quantity_sold | ORDER_LINE | ENTITY | RANGE | 231 | 7.70% |
+| unknown | ORDER_HEADER | STORE_TOTAL | RANGE | 204 | 6.80% |
+| revenue | ORDER_LINE | ENTITY | RANGE | 183 | 6.10% |
+| aov | ORDER_HEADER | STORE_TOTAL | RANGE | 167 | 5.57% |
+| revenue | ORDER_HEADER | STORE_TOTAL | EQUALS | 139 | 4.63% |
+| cancellation_rate | ORDER_HEADER | FILTERED | RANGE | 139 | 4.63% |
+| revenue_share | ORDER_HEADER | STORE_TOTAL | RANGE | 131 | 4.37% |
+| cancelled_order_count | ORDER_HEADER | FILTERED | RANGE | 107 | 3.57% |
+| order_count | ORDER_HEADER | STORE_TOTAL | EQUALS | 100 | 3.33% |
+| unknown | ORDER_HEADER | STORE_TOTAL | EQUALS | 86 | 2.87% |
+| order_count | ORDER_HEADER | STORE_TOTAL | RANGE | 68 | 2.27% |
+| debt_balance | CUSTOMER_LEDGER | ENTITY | RANGE | 63 | 2.10% |
+| spending | ORDER_HEADER | ENTITY | RANGE | 61 | 2.03% |
+| unit_price | ORDER_LINE | ENTITY | EQUALS | 60 | 2.00% |
+| average_metric | ORDER_HEADER | STORE_TOTAL | RANGE | 57 | 1.90% |
+| none | NONE | ENTITY | RANGE | 44 | 1.47% |
+| debt_balance | CUSTOMER_LEDGER | ENTITY | EQUALS | 42 | 1.40% |
+| revenue | ORDER_LINE | ENTITY | EQUALS | 38 | 1.27% |
+| revenue | ORDER_HEADER | STORE_TOTAL | CONSECUTIVE_SEQUENCE | 37 | 1.23% |
+| order_count | ORDER_HEADER | FILTERED | RANGE | 36 | 1.20% |
+| percentage | ORDER_HEADER | STORE_TOTAL | RANGE | 36 | 1.20% |
+| purchase_cost | PURCHASE_ORDER | ENTITY | RANGE | 35 | 1.17% |
+| quantity_sold | ORDER_LINE | ENTITY | EQUALS | 32 | 1.07% |
+| stock_on_hand | INVENTORY_LEDGER | ENTITY | EQUALS | 30 | 1.00% |
+| customer_count | ORDER_HEADER | ENTITY | RANGE | 30 | 1.00% |
+| none | NONE | ENTITY | EQUALS | 26 | 0.87% |
+| gross_profit | ORDER_LINE | STORE_TOTAL | RANGE | 22 | 0.73% |
+| debt_amount | CUSTOMER_LEDGER | ENTITY | EQUALS | 19 | 0.63% |
+| order_count | ORDER_HEADER | FILTERED | EQUALS | 17 | 0.57% |
+| revenue | ORDER_HEADER | ENTITY | RANGE | 14 | 0.47% |
+| entity_count | ORDER_LINE | STORE_TOTAL | RANGE | 10 | 0.33% |
+| gross_profit | ORDER_LINE | STORE_TOTAL | EQUALS | 8 | 0.27% |
+| percentage | ORDER_HEADER | STORE_TOTAL | EQUALS | 7 | 0.23% |
+| customer_count | ORDER_HEADER | ENTITY | EQUALS | 2 | 0.07% |
+
+
+## By Concrete Template ID
+
+| template_id | count | pct |
+| --- | --- | --- |
+| T01_STORE_REVENUE_TIME_RANGE | 438 | 14.60% |
+| T12_REVENUE_GROWTH_PERIOD_OVER_PERIOD | 318 | 10.60% |
+| T25_AMBIGUOUS_OR_UNCLASSIFIED | 290 | 9.67% |
+| T14_AVERAGE_ORDER_VALUE | 224 | 7.47% |
+| T06_ITEM_REVENUE_TIME_RANGE | 221 | 7.37% |
+| T07_ITEM_QUANTITY_SOLD_TIME_RANGE | 172 | 5.73% |
+| T02_STORE_ORDER_COUNT_TIME_RANGE | 168 | 5.60% |
+| T09_PEAK_METRIC_DATE | 145 | 4.83% |
+| T05_ORDER_CANCELLATION_RATE | 139 | 4.63% |
+| T13_REVENUE_CONTRIBUTION_PERCENTAGE | 131 | 4.37% |
+| T04_CANCELLED_ORDER_COUNT | 107 | 3.57% |
+| T16_CUSTOMER_OUTSTANDING_DEBT | 105 | 3.50% |
+| T24_UNANSWERABLE_DATA_MISSING | 70 | 2.33% |
+| T10_TOP_N_SELLING_ITEMS_LIST | 66 | 2.20% |
+| T08_ITEM_UNIT_PRICE_LOOKUP | 60 | 2.00% |
+| T18_CUSTOMER_COUNT_OR_SPENDING | 60 | 2.00% |
+| T03_STORE_ORDER_COUNT_FILTERED | 53 | 1.77% |
+| T19_PURCHASE_ORDER_COST | 35 | 1.17% |
+| T26_TOP_N_CUSTOMERS_LIST | 33 | 1.10% |
+| T20_INVENTORY_STOCK_LEVEL | 30 | 1.00% |
+| T23_PROFIT_OR_MARGIN_METRIC | 30 | 1.00% |
+| T11_TOP_1_SELLING_ITEM_STRING | 25 | 0.83% |
+| T22_TREND_MONOTONIC_BOOLEAN | 23 | 0.77% |
+| T17_CUSTOMER_DEBT_TABLE | 19 | 0.63% |
+| T21_SEQUENTIAL_PERIOD_METRIC_LIST | 14 | 0.47% |
+| T27_STAFF_PERFORMANCE | 14 | 0.47% |
+| T28_COUNT_ENTITIES_WITH_THRESHOLD | 10 | 0.33% |
+

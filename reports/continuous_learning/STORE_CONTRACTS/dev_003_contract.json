@@ -1,0 +1,22 @@
+{
+  "business_id": "dev_003",
+  "profiled_timestamp": "2026-11-03T21:23:11.075997",
+  "tables": {},
+  "primary_order_table": "BanHang_PhieuThu.xlsx::Sheet1",
+  "primary_item_detail_table": "BanHang_TongHop_2025.xlsx::BanHang_LichSuGia",
+  "canonical_columns": {
+    "order_id": "Ma don",
+    "date": null,
+    "revenue": "Trạng thái giao",
+    "status": null,
+    "item_name": "Item",
+    "item_quantity": null,
+    "item_amount": null
+  },
+  "status_filters": {
+    "active_statuses": [],
+    "cancel_statuses": []
+  },
+  "summary_row_rules": [],
+  "deduplication_policy": "DROP_EXACT_DUPLICATES_IF_TECHNICAL_EXPORT_OVERLAP"
+}

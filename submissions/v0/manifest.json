@@ -1,0 +1,19 @@
+{
+  "competition": "Zalo AI Challenge 2026",
+  "track": "SLM (<=15B)",
+  "model": "Qwen/Qwen3.5-4B",
+  "quantization": "Q8_0 GGUF",
+  "inference_engine": "llama.cpp (build 12032, CUDA 12.4)",
+  "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU (6GB VRAM)",
+  "python_version": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "input_path": "D:\\Github\\Zalo AI Challenge\\public_test\\public_test\\questions.jsonl",
+  "output_path": "D:\\Github\\Zalo AI Challenge\\submissions\\v0\\submission.jsonl",
+  "timestamp": "2026-11-02T08:08:33Z",
+  "questions_count": 1000,
+  "records_count": 1000,
+  "unanswerables_count": 20,
+  "abstain_count": 980,
+  "answers_count": 0,
+  "sha256": "f258da965b559919d8184b06ad25c00480c437702ac8d3f877cf01e78a9ae9bd",
+  "validation_passed": true
+}

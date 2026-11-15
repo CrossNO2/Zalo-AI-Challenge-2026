@@ -1,0 +1,25 @@
+# ==============================================================================
+# DATAMATE — PHASE U-R3 MINIMAL CORE DEPENDENCY LOCK
+# Target: Qwen3.5-4B Tiny QLoRA Smoke Test
+# Hardware: NVIDIA GeForce RTX 3050 Laptop GPU (6GB VRAM, sm_86)
+# Platform: Windows 11 x64, Python 3.12.10 (.venv_qwen35)
+# Verification: pip install --dry-run PASSED (Exit Code 0)
+# ==============================================================================
+
+--extra-index-url https://download.pytorch.org/whl/cu124
+
+# --- SECTION 1: PYTORCH CORE CUDA 12.4 STACK ---
+torch==2.6.0+cu124
+torchvision==0.21.0+cu124
+torchaudio==2.6.0+cu124
+
+# --- SECTION 2: HUGGING FACE ARCHITECTURE & TOKENIZATION ---
+transformers==5.22.1
+tokenizers==0.23.3
+safetensors==0.8.0
+huggingface-hub==2.4.0
+
+# --- SECTION 3: QUANTIZATION & PEFT LO-RA ADAPTERS ---
+peft==0.21.2
+bitsandbytes==0.45.2
+accelerate==1.4.0

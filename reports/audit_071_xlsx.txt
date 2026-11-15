@@ -1,0 +1,697 @@
+== 1. Baseline: D:\Github\Zalo AI Challenge\submissions\BASELINE_PORTAL_071.jsonl
+   SHA256: bd0e3263f314b7b8cab383f1350530d0c060c0fc9bece1851ddd06dbebdea55d
+   so cau tra loi: 95
+   theo store: {'dev_001': 10, 'dev_002': 3, 'dev_004': 1, 'dev_005': 2, 'dev_006': 16, 'dev_007': 9, 'dev_008': 4, 'dev_009': 21, 'dev_010': 9, 'dev_012': 12, 'dev_014': 8}
+
+== 2. XLSX: cac sheet, 3 dong dau ==
+
+-- dev_001/Danh s├ích h├áng h├│a.xlsx
+   sheet 'Sheet1' 
+     Vị trí | Mã hàng hóa | Định mức tồn tối đ | Được bán trực tiếp | Ghi chú | Thuộc tính | Tên hàng hóa | Mã barcode | Mô tả sản phẩm | Mã HH Liên quan | Bảo hành | Nhóm hàng hóa
+      | SP0001 | 999999999 | 1 |  |  | Coca Cola 330ml | 8936254610875 |  |  |  | nước giải khát
+      | SP0002 | 999999999 | 1 |  |  | Pepsi 330ml | 8935497051209 |  |  |  | nước giải khát
+
+-- dev_001/So_chi_tiet_ban_hang.xlsx
+   sheet 'Sheet1' 
+     SỔ CHI TIẾT BÁN HÀ
+     Kỳ báo cáo: toàn b | Kênh bán: Tất cả
+     
+
+-- dev_002/BanHang_T10_2025.xlsx
+   sheet 'DonHang_ChiTiet' 
+     SỔ CHI TIẾT BÁN HÀ
+     Từ ngày 01/10/2025
+     
+
+-- dev_002/BanHang_T11_2025.xlsx
+   sheet 'DonHang_ChiTiet' 
+     SỔ CHI TIẾT BÁN HÀ
+     Từ ngày 01/11/2025
+     
+
+-- dev_002/BanHang_T12_2025.xlsx
+   sheet 'DonHang_ChiTiet' 
+     SỔ CHI TIẾT BÁN HÀ
+     Từ ngày 01/12/2025
+     
+
+-- dev_002/BanHang_T1_2025.xlsx
+   sheet 'DonHang_ChiTiet' 
+     SỔ CHI TIẾT BÁN HÀ
+     Từ ngày 01/01/2025
+     
+
+-- dev_002/BanHang_T1_2026.xlsx
+   sheet 'DonHang_ChiTiet' 
+     SỔ CHI TIẾT BÁN HÀ
+     Từ ngày 01/01/2026
+     
+
+-- dev_002/BanHang_T2_2025.xlsx
+   sheet 'DonHang_ChiTiet' 
+     SỔ CHI TIẾT BÁN HÀ
+     Từ ngày 01/02/2025
+     
+
+-- dev_002/BanHang_T2_2026.xlsx
+   sheet 'DonHang_ChiTiet' 
+     SỔ CHI TIẾT BÁN HÀ
+     Từ ngày 01/02/2026
+     
+
+-- dev_002/BanHang_T3_2025.xlsx
+   sheet 'DonHang_ChiTiet' 
+     SỔ CHI TIẾT BÁN HÀ
+     Từ ngày 01/03/2025
+     
+
+-- dev_002/BanHang_T3_2026.xlsx
+   sheet 'DonHang_ChiTiet' 
+     SỔ CHI TIẾT BÁN HÀ
+     Từ ngày 01/03/2026
+     
+
+-- dev_002/BanHang_T4_2025.xlsx
+   sheet 'DonHang_ChiTiet' 
+     SỔ CHI TIẾT BÁN HÀ
+     Từ ngày 01/04/2025
+     
+
+-- dev_002/BanHang_T4_2026.xlsx
+   sheet 'DonHang_ChiTiet' 
+     SỔ CHI TIẾT BÁN HÀ
+     Từ ngày 01/04/2026
+     
+
+-- dev_002/BanHang_T5_2025.xlsx
+   sheet 'DonHang_ChiTiet' 
+     SỔ CHI TIẾT BÁN HÀ
+     Từ ngày 01/05/2025
+     
+
+-- dev_002/BanHang_T5_2026.xlsx
+   sheet 'DonHang_ChiTiet' 
+     SỔ CHI TIẾT BÁN HÀ
+     Từ ngày 01/05/2026
+     
+
+-- dev_002/BanHang_T6_2025.xlsx
+   sheet 'DonHang_ChiTiet' 
+     SỔ CHI TIẾT BÁN HÀ
+     Từ ngày 01/06/2025
+     
+
+-- dev_002/BanHang_T7_2025.xlsx
+   sheet 'DonHang_ChiTiet' 
+     SỔ CHI TIẾT BÁN HÀ
+     Từ ngày 01/07/2025
+     
+
+-- dev_002/BanHang_T8_2025.xlsx
+   sheet 'DonHang_ChiTiet' 
+     SỔ CHI TIẾT BÁN HÀ
+     Từ ngày 01/08/2025
+     
+
+-- dev_002/BanHang_T9_2025.xlsx
+   sheet 'DonHang_ChiTiet' 
+     SỔ CHI TIẾT BÁN HÀ
+     Từ ngày 01/09/2025
+     
+
+-- dev_002/DanhSachQuyDoi.xlsx
+   sheet 'Sheet1' 
+     Tên sản phẩm | Đơn vị quy đổi | Tỉ lệ quy đổi | Đơn vị cơ bản
+     Bánh croissant | hộp | 6 | cái
+     Bánh tiramisu | hộp | 6 | cái
+
+-- dev_003/BanHang_PhieuThu.xlsx
+   sheet 'Sheet1' 
+     PTTT | Mã thanh toán | Ngày TT | Ma don | Tiền thu
+     Ví điện tử | PAY000001 | 45717.25146990741 | ORD000001 | 84,000
+     Tiền mặt | PAY000002 | 45717.2537962963 |  ORD000002 | 90,000
+
+-- dev_003/BanHang_TongHop_2025.xlsx
+   sheet 'BanHang' 
+     Đơn số | Phí ship | Công nợ | Tiền hàng trước gi | Nguồn | Tiền giảm | Tổng thanh toán | Mã NV bán | Da tra | Ngày HĐ | Trạng thái giao | Giờ tạo đơn
+     ORD000001 | 0 | 0 | 84,000 | store | 0 | 84,000 | NV002 | 84,000 | 1 thg 3 2025 | Xong | 45717.25146990741
+     ORD000001 | 0 | 0 | 84,000 | store | 0 | 84,000 | NV002 | 84,000 | 1 thg 3 2025 | Xong | 45717.25146990741
+   sheet 'BanHang_HangHoa' 
+     Thuộc tính | Trọng lượng | Nhóm hàng | Giá lẻ | Mã H.hóa | Được bán trực tiếp | Giá vốn hiện tại | Hình ảnh (url1,url | DVT | Bảo hành | Mô tả sản phẩm | Loại hàng hóa
+      |  | cà phê | 25000 | SP0001 | 1 | 6902 |  | ly |  |  | Hàng hóa
+      |  | cà phê | 31000 | SP0002 | 1 | 9112 |  | ly |  |  | Hàng hóa
+   sheet 'BanHang_KhachHang' 
+     Người tạo | Email | SĐT | Địa chỉ | Khách hàng mua | Đối tượng KH | Ghi chú | Mã KH mua | MST | Kiểu khách | Tổng điểm | CCCD
+     admin |  | 974532329 | 366 Hồng Bàng | Diệp Hạnh Hương -  | Cá nhân |  | KH0001 |  | lẻ | 0 | 
+     admin |  | 0352233328 | 470 Tỉnh Lộ 10 | Mai Giang Hiếu | Cá nhân |  | KH0002 |  | sỉ | 0 | 
+   sheet 'BanHang_DonViQuyDoi' 
+     Giá bán theo đơn v | Mã vạch | Bằng | Quy cách
+     210000 | SP0049 | 6 | hộp
+     282000 | SP0050 | 6 | hộp
+   sheet 'BanHang_LichSuGia' 
+     Giá cũ | Item | Mã H.hóa | Ngày áp dụng | Giá mới
+      | Cà phê đen (M) | SP0001 | 45717 | 25000
+      | Cà phê đen (L) | SP0002 | 45717 | 31000
+
+-- dev_003/BanHang_TongHop_2026.xlsx
+   sheet 'BanHang' 
+     Đơn số | Phí ship | Công nợ | Tiền hàng trước gi | Nguồn | Tiền giảm | Tổng thanh toán | Mã NV bán | Da tra | Ngày HĐ | Trạng thái giao | Giờ tạo đơn
+     ORD034403 | 0 | 0 | 37,000 | store | 0 | 37,000 | NV003 | 37,000 | 46023 | Xong | 46023.25188657407
+     ORD034404 | 0 | 0 | 35,000 | store | 0 | 35,000 | NV003 | 35,000 | 46023 | Xong | 46023.25644675926
+
+-- dev_003/BaoCaoCa.xlsx
+   sheet 'Sheet1' 
+     Ngày | Ca | Mã NV | Tiền mặt thu | Tiền mặt hoàn khác | Tiền mặt ròng của 
+     45717 | sáng | NV002 | 2403000 | 0 | 2403000
+     45717 | chiều | NV003 | 1719000 | 0 | 1719000
+
+-- dev_003/SoTay_ChiPhi.xlsx
+   sheet 'Sheet1' 
+     SỔ CHI PHÍ CỬA HÀN
+     
+     Ngày mua | Lưu ý | Tiền chi | Nhóm
+
+-- dev_003/SoTay_NhapHang.xlsx
+   sheet 'Sheet1' 
+     SỔ GHI NHẬP HÀNG
+     
+     Số phiếu | Product | Nhà cung cấp | Thành tiền | Lưu ý | Giá nhập | SL nhập | ĐVT nhập | Ngày nhập
+
+-- dev_004/BangGia.xlsx
+   sheet 'Sheet1' 
+     Giá cũ | Ngày áp dụng | Giá mới | Diễn giải
+      | 1 thg 1 2025 | 105k | Xi măng Hà Tiên PC
+     105.000đ | 23/07/2025 | 110.000đ | Xi măng Hà Tiên PC
+
+-- dev_004/DanhMuc.xlsx
+   sheet 'Sheet1' 
+     Hàng | Hệ số | ĐV gốc | Loại ĐV
+     Xi măng Hà Tiên PC | 20 | bao | tấn
+     Xi măng INSEE Powe | 20 | bao | tấn
+
+-- dev_004/SoBanHang.xlsx
+   sheet 'T01-2025' 
+     Đơn |  |  |  | Hàng |  |  | Tiền |  |  | 
+     Khách hàng (tên) | Giờ | Thời gian | Ma don | SL bán | dvt | Hàng bán | Trạng thái xử lý | Giá 1 đv | Amount | Tổng phiếu
+     lẻ | 45658.25652777778 | 1/1 | ORD000001 | 2 cái | cái | Bóng LED bulb Rạng | Đã hoàn thành | 45000 | 90k | 6367500
+   sheet 'T02-2025' 
+     Đơn |  |  |  | Hàng |  |  | Tiền |  |  | 
+     Khách hàng (tên) | Giờ | Thời gian | Ma don | SL bán | dvt | Hàng bán | Trạng thái xử lý | Giá 1 đv | Amount | Tổng phiếu
+     kl | 45689.27645833333 | 1 thg 2 2025 | ORD000821 | 3 m | m | Lưới B40 mạ kẽm kh | Hoàn thành | 48000 | 144.000đ | 834000
+   sheet 'T03-2025' 
+     Đơn |  |  |  | Hàng |  |  | Tiền |  |  | 
+     Khách hàng (tên) | Giờ | Thời gian | Ma don | SL bán | dvt | Hàng bán | Trạng thái xử lý | Giá 1 đv | Amount | Tổng phiếu
+     lẻ | 45717.26167824074 | 1 thg 3 2025 | ORD001541 | 1 | thùng | Sơn Maxilite trong | đã xong | 750.000đ | 750k | 750k
+   sheet 'T04-2025' 
+     Đơn |  |  |  | Hàng |  |  | Tiền |  |  | 
+     Khách hàng (tên) | Giờ | Thời gian | Ma don | SL bán | dvt | Hàng bán | Trạng thái xử lý | Giá 1 đv | Amount | Tổng phiếu
+     lẻ | 45748.25346064815 | 01/04/2025 | ORD002461 | 1 | bình | Nước tinh khiết Vi | Đã hoàn thành | 55k | 55.000đ | 55.000đ
+   sheet 'T05-2025' 
+     Đơn |  |  |  | Hàng |  |  | Tiền |  |  | 
+     Khách hàng (tên) | Giờ | Thời gian | Ma don | SL bán | dvt | Hàng bán | Trạng thái xử lý | Giá 1 đv | Amount | Tổng phiếu
+     Tăng Châu Loan | 45778.26450231481 | 1 thg 5 2025 | ORD003358 | 10 | bao | Xi măng Hà Tiên PC | Đã hoàn thành | 105.000đ | 1,05tr | 1050k
+   sheet 'T06-2025' 
+     Đơn |  |  |  | Hàng |  |  | Tiền |  |  | 
+     Khách hàng (tên) | Giờ | Thời gian | Ma don | SL bán | dvt | Hàng bán | Trạng thái xử lý | Giá 1 đv | Amount | Tổng phiếu
+     Hà Quang Dương | 45809.53107638889 | 1/6 | ORD004182 | -1 | bình | Nước tinh khiết Vi | hàng trả về | 55.000đ | -55000 | -55.000đ
+   sheet 'T07-2025' 
+     Đơn |  |  |  | Hàng |  |  | Tiền |  |  | 
+     Khách hàng (tên) | Giờ | Thời gian | Ma don | SL bán | dvt | Hàng bán | Trạng thái xử lý | Giá 1 đv | Amount | Tổng phiếu
+     Hà Hoa Huy | 45839.2542824074 | 01/07/2025 | ORD005110 | 10 | bao | Xi măng Hà Tiên PC | Hoàn thành | 105.000đ | 1,05tr | 2320k
+   sheet 'T08-2025' 
+     Đơn |  |  |  | Hàng |  |  | Tiền |  |  | 
+     Khách hàng (tên) | Giờ | Thời gian | Ma don | SL bán | dvt | Hàng bán | Trạng thái xử lý | Giá 1 đv | Amount | Tổng phiếu
+     Vương Ngọc Huy | 45870.26019675926 | 1/8 | ORD006015 | 1 m3 | m3 | Cát san lấp | đã xong | 240000 | 240000 | 240000
+   sheet 'T09-2025' 
+     Đơn |  |  |  | Hàng |  |  | Tiền |  |  | 
+     Khách hàng (tên) | Giờ | Thời gian | Ma don | SL bán | dvt | Hàng bán | Trạng thái xử lý | Giá 1 đv | Amount | Tổng phiếu
+     Khách lẻ | 45901.26484953704 | 1/9 | ORD006916 | 1 | gói | Keo chà ron Weber  | đã xong | 38.000đ | 38k | 6103000
+   sheet 'T10-2025' 
+     Đơn |  |  |  | Hàng |  |  | Tiền |  |  | 
+     Khách hàng (tên) | Giờ | Thời gian | Ma don | SL bán | dvt | Hàng bán | Trạng thái xử lý | Giá 1 đv | Amount | Tổng phiếu
+     Nguyễn Hồng Huy | 45931.27703703703 | 01/10/2025 | ORD007767 | 1 cây | cây | Thép hộp 40x80 dày | Đã hoàn thành | 310000 | 310k | 1tr380
+   sheet 'T11-2025' 
+     Đơn |  |  |  | Hàng |  |  | Tiền |  |  | 
+     Khách hàng (tên) | Giờ | Thời gian | Ma don | SL bán | dvt | Hàng bán | Trạng thái xử lý | Giá 1 đv | Amount | Tổng phiếu
+     Triệu Hồng Duy | 45962.25613425926 | 1/11 | ORD008628 | 2 | thùng | Gạch ốp tường Vigl | Đã hoàn thành | 280000 | 560000 | 560000
+   sheet 'T12-2025' 
+     Đơn |  |  |  | Hàng |  |  | Tiền |  |  | 
+     Khách hàng (tên) | Giờ | Thời gian | Ma don | SL bán | dvt | Hàng bán | Trạng thái xử lý | Giá 1 đv | Amount | Tổng phiếu
+     Tống Hải Quang | 45992.28914351852 | 01/12/2025 | ORD009454 | 1 thùng | thùng | Gạch ốp tường Vigl | Huỷ đơn | 294000 | 294000 | 894k
+   sheet 'T01-2026' 
+     Đơn |  |  |  | Hàng |  |  | Tiền |  |  | 
+     Khách hàng (tên) | Giờ | Thời gian | Ma don | SL bán | dvt | Hàng bán | Trạng thái xử lý | Giá 1 đv | Amount | Tổng phiếu
+     Đặng Thanh Hạnh | 46023.26537037037 | 46023 | ORD010387 | 5 bao | bao | Xi măng INSEE Powe | đã xong | 100000 | 500.000đ | 500k
+   sheet 'T02-2026' 
+     Đơn |  |  |  | Hàng |  |  | Tiền |  |  | 
+     Khách hàng (tên) | Giờ | Thời gian | Ma don | SL bán | dvt | Hàng bán | Trạng thái xử lý | Giá 1 đv | Amount | Tổng phiếu
+     Chung Hồng Dương | 46054.32065972222 | 1 thg 2 2026 | ORD011232 | 1 | cuộn 10m | Lưới B40 mạ kẽm kh | đã xong | 480000 | 480000 | 501.500đ
+   sheet 'T03-2026' 
+     Đơn |  |  |  | Hàng |  |  | Tiền |  |  | 
+     Khách hàng (tên) | Giờ | Thời gian | Ma don | SL bán | dvt | Hàng bán | Trạng thái xử lý | Giá 1 đv | Amount | Tổng phiếu
+     Kiều Hùng Quân | 46082.29344907407 | 01/03/2026 | ORD011788 | 1 | m | Lưới B40 mạ kẽm kh | Hoàn thành | 48.000đ | 48.000đ | 60000
+   sheet 'T04-2026' 
+     Đơn |  |  |  | Hàng |  |  | Tiền |  |  | 
+     Khách hàng (tên) | Giờ | Thời gian | Ma don | SL bán | dvt | Hàng bán | Trạng thái xử lý | Giá 1 đv | Amount | Tổng phiếu
+     khách lẻ | 46113.26421296296 | 1 thg 4 2026 | ORD012627 | 5 | bao | Xi măng INSEE Powe | Đã hoàn thành | 100000 | 500.000đ | 500.000đ
+   sheet 'T05-2026' 
+     Đơn |  |  |  | Hàng |  |  | Tiền |  |  | 
+     Khách hàng (tên) | Giờ | Thời gian | Ma don | SL bán | dvt | Hàng bán | Trạng thái xử lý | Giá 1 đv | Amount | Tổng phiếu
+     Hoàng Cường Giang | 46143.31596064815 | 46143 | ORD013534 | 3 | m3 | Đá mi bụi | Hoàn thành | 315.000đ | 945000 | 948900
+   sheet 'T06-2026' 
+     Đơn |  |  |  | Hàng |  |  | Tiền |  |  | 
+     Khách hàng (tên) | Giờ | Thời gian | Ma don | SL bán | dvt | Hàng bán | Trạng thái xử lý | Giá 1 đv | Amount | Tổng phiếu
+     Bạch Hoa Cường | 46174.25539351852 | 46174 | ORD014383 | 3 | viên | Gạch ống 8x8x18 Tu | đã xong | 1.300đ | 3.900đ | 113.900đ
+
+-- dev_004/SoGiaoHang.xlsx
+   sheet 'Sheet1' 
+     Số lượng giao | Biển số xe | Lượt giao | Số đơn | Thời gian giao | Hàng hóa | Lái xe | ĐV gốc
+     2 | 51D-479.21 | 1 | ORD000001 | 45659 | Bóng LED bulb Rạng | Huỳnh Đạt | cái
+     5 | 51D-479.21 | 1 | ORD000001 | 45659 | Gạch thẻ đặc 4x8x1 | Huỳnh Đạt | viên
+
+-- dev_004/SoHanNo.xlsx
+   sheet 'Sheet1' 
+     Mã đơn hàng | Kỳ hạn | Ngày phải trả
+     ORD000002 | 30 | 45688
+     ORD000013 | 60 | 45718
+
+-- dev_004/SoNhapHang.xlsx
+   sheet 'Sheet1' 
+     Product | ĐVT | Số phiếu | Ghi chú | Nhà cung cấp | Thành tiền | Giá nhập | Ngày nhập | SL nhập
+     Xi măng Hà Tiên PC | tấn | PN00001 | nhập đầu kỳ | Cty Triệu Hương | 18400k | 1840k | 1 thg 1 2025 | 10
+     Xi măng INSEE Powe | tấn | PN00001 | nhập đầu kỳ | Cty Triệu Hương | 12tr460 | 1tr780 | 1 thg 1 2025 | 7
+
+-- dev_004/TonKho.xlsx
+   sheet 'Sheet1' 
+     Tồn cuối | ĐV gốc | Tên sản phẩm
+     56 | bao | Xi măng Hà Tiên PC
+     136 | bao | Xi măng INSEE Powe
+
+-- dev_005/BanHang_Thang01_2025.xlsx
+   sheet 'DonHang_ChiTiet' 
+     Trạng thái đơn hàn | Đặt hàng (Đã duyệt
+     Từ ngày 01/01/2025
+     
+
+-- dev_005/BanHang_Thang01_2026.xlsx
+   sheet 'DonHang_ChiTiet' 
+     Trạng thái đơn hàn | Đặt hàng (Đã duyệt
+     Từ ngày 01/01/2026
+     
+
+-- dev_005/BanHang_Thang02_2025.xlsx
+   sheet 'DonHang_ChiTiet' 
+     Trạng thái đơn hàn | Đặt hàng (Đã duyệt
+     Từ ngày 01/02/2025
+     
+
+-- dev_005/BanHang_Thang02_2026.xlsx
+   sheet 'DonHang_ChiTiet' 
+     Trạng thái đơn hàn | Đặt hàng (Đã duyệt
+     Từ ngày 01/02/2026
+     
+
+-- dev_005/BanHang_Thang03_2025.xlsx
+   sheet 'DonHang_ChiTiet' 
+     Trạng thái đơn hàn | Đặt hàng (Đã duyệt
+     Từ ngày 01/03/2025
+     
+
+-- dev_005/BanHang_Thang03_2026.xlsx
+   sheet 'DonHang_ChiTiet' 
+     Trạng thái đơn hàn | Đặt hàng (Đã duyệt
+     Từ ngày 01/03/2026
+     
+
+-- dev_005/BanHang_Thang04_2025.xlsx
+   sheet 'DonHang_ChiTiet' 
+     Trạng thái đơn hàn | Đặt hàng (Đã duyệt
+     Từ ngày 01/04/2025
+     
+
+-- dev_005/BanHang_Thang04_2026.xlsx
+   sheet 'DonHang_ChiTiet' 
+     Trạng thái đơn hàn | Đặt hàng (Đã duyệt
+     Từ ngày 01/04/2026
+     
+
+-- dev_005/BanHang_Thang05_2025.xlsx
+   sheet 'DonHang_ChiTiet' 
+     Trạng thái đơn hàn | Đặt hàng (Đã duyệt
+     Từ ngày 01/05/2025
+     
+
+-- dev_005/BanHang_Thang05_2026.xlsx
+   sheet 'DonHang_ChiTiet' 
+     Trạng thái đơn hàn | Đặt hàng (Đã duyệt
+     Từ ngày 01/05/2026
+     
+
+-- dev_005/BanHang_Thang06_2025.xlsx
+   sheet 'DonHang_ChiTiet' 
+     Trạng thái đơn hàn | Đặt hàng (Đã duyệt
+     Từ ngày 01/06/2025
+     
+
+-- dev_005/BanHang_Thang07_2025.xlsx
+   sheet 'DonHang_ChiTiet' 
+     Trạng thái đơn hàn | Đặt hàng (Đã duyệt
+     Từ ngày 01/07/2025
+     
+
+-- dev_005/BanHang_Thang08_2025.xlsx
+   sheet 'DonHang_ChiTiet' 
+     Trạng thái đơn hàn | Đặt hàng (Đã duyệt
+     Từ ngày 01/08/2025
+     
+
+-- dev_005/BanHang_Thang09_2025.xlsx
+   sheet 'DonHang_ChiTiet' 
+     Trạng thái đơn hàn | Đặt hàng (Đã duyệt
+     Từ ngày 01/09/2025
+     
+
+-- dev_005/BanHang_Thang10_2025.xlsx
+   sheet 'DonHang_ChiTiet' 
+     Trạng thái đơn hàn | Đặt hàng (Đã duyệt
+     Từ ngày 01/10/2025
+     
+
+-- dev_005/BanHang_Thang11_2025.xlsx
+   sheet 'DonHang_ChiTiet' 
+     Trạng thái đơn hàn | Đặt hàng (Đã duyệt
+     Từ ngày 01/11/2025
+     
+
+-- dev_005/BanHang_Thang12_2025.xlsx
+   sheet 'DonHang_ChiTiet' 
+     Trạng thái đơn hàn | Đặt hàng (Đã duyệt
+     Từ ngày 01/12/2025
+     
+
+-- dev_005/DanhSachQuyDoi.xlsx
+   sheet 'Sheet1' 
+     Tên sản phẩm | Đơn vị quy đổi | Tỉ lệ quy đổi | Đơn vị cơ bản
+     Panadol Extra hộp  | vỉ | 12 | viên
+     Panadol Extra hộp  | hộp | 15 vỉ | viên
+
+-- dev_005/DanhSachSanPham.xlsx
+   sheet 'Sheet1' 
+     Định mức tồn tối t | Mã SKU | Được bán trực tiếp | Ghi chú | Mẫu ghi chú | Bảo hành | Tên sản phẩm | Mã HH Liên quan | Mô tả chi tiết | Thương hiệu | Tồn lớn nhất | Đơn vị
+     0 | SP0001 | 1 |  |  |  | Panadol Extra hộp  |  |  |  | 999999999 | viên
+     0 | SP0002 | 1 |  |  |  | Hapacol 250 hộp 24 |  |  |  | 999999999 | gói
+
+-- dev_005/DanhSachThuoc.xlsx
+   sheet 'Sheet1' 
+     Mã SKU | Hoạt chất | Thuốc kê đơn
+     SP0001 | Paracetamol + Cafe | 0
+     SP0002 | Paracetamol | 0
+
+-- dev_005/DonHang_Lo.xlsx
+   sheet 'Sheet1' 
+     Mã đơn hàng | Mã lô | Số lượng | Số lượng trả
+     ORD000001 | N2501227 | 1 | 0
+     ORD000002 | O2501732 | 1 | 0
+
+-- dev_005/DonNhapHang.xlsx
+   sheet 'Sheet1' 
+     Mã đơn nhập | Ngày nhập | Mã nhà cung cấp
+     PN00001 | 01/01/2025 | NCC002
+     PN00002 | 04/01/2025 | NCC004
+
+-- dev_005/DonNhapHang_ChiTiet.xlsx
+   sheet 'Sheet1' 
+     Mã đơn nhập | Mã SKU | Mã lô | Hạn sử dụng | Số lượng nhập
+     PN00138 | SP0001 | A2505755 | 14/01/2028 | 360
+     PN00108 | SP0001 | B2504662 | 04/05/2027 | 360
+
+-- dev_008/ChiTietHoaDon_1.xlsx
+   sheet 'Sheet1' 
+     Bill | Trạng thái HĐĐT | Mã người mua | Bàn | Đơn vị (tính) | Phi ship | Thành tiền | Giảm (đ) | Giờ bán | Tổng tiền hàng | Addr | Giới tính
+     ORD000001 |  | KH0022 |  | đĩa | 15000 | 198000 | 0 | 45658.32574074074 | 532.000đ | 93 Nguyễn Thị Minh | 
+     ORD000001 |  | KH0022 |  | lon | 15000 | 44000 | 0 | 45658.32574074074 | 532.000đ | 93 Nguyễn Thị Minh | 
+
+-- dev_008/ChiTietHoaDon_2.xlsx
+   sheet 'Sheet1' 
+     Bill | Trạng thái HĐĐT | Mã người mua | Bàn | Đơn vị (tính) | Phi ship | Thành tiền | Giảm (đ) | Giờ bán | Tổng tiền hàng | Addr | Giới tính
+     ORD026196 |  | KH0139 | Bàn 16 | tô | 0 | 109000 | 0 | 46039.60969907408 | 716.500đ | 208 Lê Quang Định | 
+     ORD026196 |  | KH0139 | Bàn 16 | chai | 0 | 19000 | 0 | 46039.60969907408 | 716.500đ | 208 Lê Quang Định | 
+
+-- dev_008/ChiTietNhapHang.xlsx
+   sheet 'Sheet1' 
+     Giá nhập | Mã NCC | Trạng thái phiếu | Ngày nhập | STT | Mã phiếu nhập | Tổng tiền phiếu | Lưu ý | Tên mặt hàng | Mã vạch | Thành tiền | SL nhập
+     16.000đ | NCC004 | Đã nhập hàng | 01/01/2025 | 1 | PN00001 | 294.770.300đ | nhập đầu kỳ | Rau muống xào tỏi | SP0001 | 4,544tr | 284
+     360.000đ | NCC004 | Đã nhập hàng | 01/01/2025 | 2 | PN00001 | 294,7703tr | nhập đầu kỳ | Bia Tiger lon | SP0002 | 4,32tr | 12
+
+-- dev_008/DanhMucHang.xlsx
+   sheet 'Sheet1' 
+     Hàng | Đang kinh doanh | Mã sản phẩm bán | DVT | Tồn thực | Loại hàng | Giá vốn | Giá hiện tại
+     Rau muống xào tỏi | 1 | SP0001 | đĩa | 279 | rau | 16 076 | 50 000
+     Bia Tiger lon | 1 | SP0002 | lon | 199 | bia | 16 000 | 22 000
+
+-- dev_011/SoBanHang.xlsx
+   sheet 'Ghi tắt' 
+     Ghi tắt | Tên hàng | Loại
+     Cáp C | Cáp Type-C 1m | phụ kiện
+     Cáp C-L | Cáp Type-C sang Li | phụ kiện
+   sheet 'Sổ bán hàng' 
+     Ngày | STT | Khách | Hàng | IMEI | SL | Giá | Thành tiền | Bớt | Thu máy cũ | Khách trả | Ghi chú
+     45809 | 1 | Khách lẻ | Sạc 25W SS |  | 2 | 290000 | 580000 | 10000 |  | 720000
+     45809 |  |  | Cáp C-L |  | 1 | 150000 | 150000
+
+-- dev_012/DanhSachTho.xlsx
+   sheet 'Sheet1' 
+     Họ tên | Ngày vào làm | Hoa hồng (%)
+     Hà Loan Đạt | 45075 | 32
+     Lương Chi Đức | 45554 | 25
+
+-- dev_012/SoSuaXe.xlsx
+   sheet 'T7-2025' 
+     
+     Ngày | Xe | Làm gì | Thợ | Tiền | Ghi chú
+     01/07/2025 | future 59B6-219.16 | vệ sinh nồi | A.Đức | 120000
+   sheet 'T8-2025' 
+     
+     Ngày | Xe | Làm gì | Thợ | Tiền | Ghi chú
+     45870 | grande 51L3-168.55 | thay bugi + bdtq + | a Đạt | 310.000đ | xe để lại qua đêm
+   sheet 'T9-2025' 
+     
+     Ngày | Xe | Làm gì | Thợ | Tiền | Ghi chú
+     01/09/2025 | sirius 51M2-125.32 | thay nhớt + vá xe | a An | 120.000đ
+   sheet 'T10-2025' 
+     
+     Ngày | Xe | Làm gì | Thợ | Tiền | Ghi chú
+     01/10/2025 | LEAD 61H7-440.84 | nhớt Honda, thay n | Đức | 215.000đ
+   sheet 'T11-2025' 
+     
+     Ngày | Xe | Làm gì | Thợ | Tiền | Ghi chú
+     1 thg 11 2025 | AB 51U2-574.02 | bố thắng trước, vá | Đạt | 105.000đ
+   sheet 'T12-2025' 
+     
+     Ngày | Xe | Làm gì | Thợ | Tiền | Ghi chú
+     01/12/2025 | Wave RSX 59N7-534. | bố thắng trước | a Phúc | 80.000đ | xe để lại qua đêm
+   sheet 'T1-2026' 
+     
+     Ngày | Xe | Làm gì | Thợ | Tiền | Ghi chú
+     46023 | Wave α 51S3-559.01 | thay vỏ | A.Đức | 336.000đ
+   sheet 'T2-2026' 
+     
+     Ngày | Xe | Làm gì | Thợ | Tiền | Ghi chú
+     1 thg 2 2026 | sirius 61B2-515.41 | nhớt | A.Đạt | 95000
+   sheet 'T3-2026' 
+     
+     Ngày | Xe | Làm gì | Thợ | Tiền | Ghi chú
+     1 thg 3 2026 | Sirius FI 60S4-802 | bảo dưỡng, bu gi | Đạt | 295.500đ
+   sheet 'T4-2026' 
+     
+     Ngày | Xe | Làm gì | Thợ | Tiền | Ghi chú
+     01/04/2026 | LEAD 59G4-721.13 | curoa | a An | 280.000đ
+   sheet 'T5-2026' 
+     
+     Ngày | Xe | Làm gì | Thợ | Tiền | Ghi chú
+     01/05/2026 | Air Blade 50C5-913 | đèn pha | A.Đức | 58000
+   sheet 'T6-2026' 
+     
+     Ngày | Xe | Làm gì | Thợ | Tiền | Ghi chú
+     46174 | janus 59C2-382.22 | làm nồi | a Đạt | 126000
+   sheet 'T7-2026' 
+     
+     Ngày | Xe | Làm gì | Thợ | Tiền | Ghi chú
+     01/07/2026 | Vision 59X5-435.74 | láp | a Phúc | 30.000đ
+   sheet 'T8-2026' 
+     
+     Ngày | Xe | Làm gì | Thợ | Tiền | Ghi chú
+     1 thg 8 2026 | Vision 110 72B9-22 | làm nồi, rửa, má p | Đức | 226.000đ
+
+-- dev_013/BanHang_2025.xlsx
+   sheet 'T05-2025' 
+     Tiền |  | Hàng hoá |  |  | Hoá đơn |  |  |  | 
+     ĐG | TT | SL | ĐVT | Tên hàng | HĐ | Ngày | Khách | Kênh | Ghi chú
+     305.000đ | 305.000đ | 1 | bịch | Tã quần Bobby size | ORD000001 | 1 thg 5 2025 | Đặng Thanh Thắng | Tại tiệm
+   sheet 'T06-2025' 
+     Tiền |  | Hàng hoá |  |  | Hoá đơn |  |  |  | 
+     ĐG | TT | SL | ĐVT | Tên hàng | HĐ | Ngày | Khách | Kênh | Ghi chú
+     95.000đ | 95.000đ | 1 | chai | Tắm gội toàn thân  | ORD000842 | 1/6 | Lâm Phong An | Zalo
+   sheet 'T07-2025' 
+     Tiền |  | Hàng hoá |  |  | Hoá đơn |  |  |  | 
+     ĐG | TT | SL | ĐVT | Tên hàng | HĐ | Ngày | Khách | Kênh | Ghi chú
+     145.000đ | 145.000đ | 1 | bịch | Miếng lót sơ sinh  | ORD001662 | 45839 | Khách lẻ | Zalo
+   sheet 'T08-2025' 
+     Tiền |  | Hàng hoá |  |  | Hoá đơn |  |  |  | 
+     ĐG | TT | SL | ĐVT | Tên hàng | HĐ | Ngày | Khách | Kênh | Ghi chú
+     380.000đ | 380.000đ | 1 | bịch | Tã quần Moony size | ORD002534 | 45870 | Châu Thu Tâm | Sàn TMĐT
+   sheet 'T09-2025' 
+     Tiền |  | Hàng hoá |  |  | Hoá đơn |  |  |  | 
+     ĐG | TT | SL | ĐVT | Tên hàng | HĐ | Ngày | Khách | Kênh | Ghi chú
+     380.000đ | 760.000đ | 2 | bịch | Tã quần Moony size | ORD003382 | 1 thg 9 2025 | Khách lẻ | Sàn TMĐT
+   sheet 'T10-2025' 
+     Tiền |  | Hàng hoá |  |  | Hoá đơn |  |  |  | 
+     ĐG | TT | SL | ĐVT | Tên hàng | HĐ | Ngày | Khách | Kênh | Ghi chú
+     145.000đ | 145.000đ | 1 | bịch | Miếng lót sơ sinh  | ORD004151 | 1 thg 10 2025 | Doãn Dũng Sơn | Tại tiệm
+   sheet 'T11-2025' 
+     Tiền |  | Hàng hoá |  |  | Hoá đơn |  |  |  | 
+     ĐG | TT | SL | ĐVT | Tên hàng | HĐ | Ngày | Khách | Kênh | Ghi chú
+     425.000đ | 425.000đ | 1 | cái | Bình sữa Comotomo  | ORD005036 | 1/11 | Khách lẻ | Sàn TMĐT
+   sheet 'T12-2025' 
+     Tiền |  | Hàng hoá |  |  | Hoá đơn |  |  |  | 
+     ĐG | TT | SL | ĐVT | Tên hàng | HĐ | Ngày | Khách | Kênh | Ghi chú
+     435.000đ | 435.000đ | 1 | lon | Sữa Abbott Grow Go | ORD005848 | 1 thg 12 2025 | Khách lẻ | Zalo
+
+-- dev_013/BanHang_2026.xlsx
+   sheet 'T01-2026' 
+     Tiền |  | Hàng hoá |  |  | Hoá đơn |  |  |  | 
+     ĐG | TT | SL | ĐVT | Tên hàng | HĐ | Ngày | Khách | Kênh | Ghi chú
+     150.000đ | 150.000đ | 1 | hộp | Nước muối sinh lý  | ORD006691 | 1/1 | Khách lẻ | Sàn TMĐT
+   sheet 'T02-2026' 
+     Tiền |  | Hàng hoá |  |  | Hoá đơn |  |  |  | 
+     ĐG | TT | SL | ĐVT | Tên hàng | HĐ | Ngày | Khách | Kênh | Ghi chú
+     340.000đ | 340.000đ | 1 | bịch | Tã quần Huggies Dr | ORD007525 | 46054 | Tô Ngọc Bích | Tại tiệm
+   sheet 'T03-2026' 
+     Tiền |  | Hàng hoá |  |  | Hoá đơn |  |  |  | 
+     ĐG | TT | SL | ĐVT | Tên hàng | HĐ | Ngày | Khách | Kênh | Ghi chú
+     435.000đ | 435.000đ | 1 | lon | Sữa Abbott Grow Go | ORD008453 | 01/03/2026 | Hà Hà Hằng | Zalo
+   sheet 'T04-2026' 
+     Tiền |  | Hàng hoá |  |  | Hoá đơn |  |  |  | 
+     ĐG | TT | SL | ĐVT | Tên hàng | HĐ | Ngày | Khách | Kênh | Ghi chú
+     165.500đ | 331.000đ | 2 | chai | Dầu tràm Huế Kim V | ORD009313 | 46113 | Hồ Hằng Thắng | Tại tiệm
+   sheet 'T05-2026' 
+     Tiền |  | Hàng hoá |  |  | Hoá đơn |  |  |  | 
+     ĐG | TT | SL | ĐVT | Tên hàng | HĐ | Ngày | Khách | Kênh | Ghi chú
+     279.000đ | 279.000đ | 1 | cái | Bình tập uống Rich | ORD010120 | 01/05/2026 | Khách lẻ | Tại tiệm
+   sheet 'T06-2026' 
+     Tiền |  | Hàng hoá |  |  | Hoá đơn |  |  |  | 
+     ĐG | TT | SL | ĐVT | Tên hàng | HĐ | Ngày | Khách | Kênh | Ghi chú
+     524.000đ | 1.048.000đ | 2 | lon | Sữa Similac IQ số  | ORD011025 | 1/6 | Khách lẻ | Zalo
+
+-- dev_013/QuanLy.xlsx
+   sheet 'DanhMuc' 
+     Tên hàng | Tên gọi khác | Nhóm | Hãng | Số / Size | ĐVT | Quy đổi
+     Sữa Similac 5G số  | similac 1, similac | sữa bột | Similac | Số 1 | lon
+     Sữa Similac 5G số  | similac 2, similac | sữa bột | Similac | Số 2 | lon
+   sheet 'KhachHang' 
+     Tên KH | SĐT | Tên bé | Ngày đăng ký | Điểm hiện có
+     Châu Thu Tâm | 0980590313 | Xoài | 45487 | 35
+     Lê Quang Đạt | 0977421922 | Sữa | 45799 | 232
+   sheet 'NhapHang' 
+     Ngày | Số phiếu | Nhà cung cấp | Hàng | SL | ĐVT | Đơn giá | Thành tiền | Ghi chú
+     45778 | PN00001 | Cty Phạm Giang | Sữa Similac 5G số  | 29 | lon | 484k | 14036k | nhập đầu kỳ
+     45778 | PN00001 | Cty Phạm Giang | Sữa Similac 5G số  | 24 | lon | 482k | 11568k | nhập đầu kỳ
+   sheet 'KhuyenMai' 
+     Chương trình | Hàng áp dụng | Từ ngày | Đến ngày
+     Giảm 10k cho đơn t | Tất cả | 45778 | 46203
+     Giảm 30k mỗi bịch  | Miếng lót sơ sinh  | 45798 | 45809
+
+-- dev_014/SoBanHang.xlsx
+   sheet 'Ghi tắt' 
+     Ghi tắt | Tên hàng | Loại
+     Cáp C | Cáp Type-C 1m | phụ kiện
+     Cáp C-L | Cáp Type-C sang Li | phụ kiện
+   sheet 'T7-2025' 
+     
+     Ngày | STT | Khách | Hàng | IMEI | SL | Giá | Thành tiền | Bớt | Khách trả | Ghi chú
+     45839 | 1 | Triệu Linh An 0327 | IP16 128 đen | 358841973775088 | 1 | 19tr990 | 19.990.000đ | 10000 | 20.100.000đ
+   sheet 'T8-2025' 
+     
+     Ngày | STT | Khách | Hàng | IMEI | SL | Giá | Thành tiền | Bớt | Khách trả | Ghi chú
+     45870 | 378 | Trần Hương Mai (09 | Miếng dán lưng PPF |  | 1 | 70000 | 70000 | 10.000đ | 560000
+   sheet 'T9-2025' 
+     
+     Ngày | STT | Khách | Hàng | IMEI | SL | Giá | Thành tiền | Bớt | Khách trả | Ghi chú
+     01/09/2025 | 814 | lẻ | Thẻ nhớ microSD 64 |  | 1 | 160000 | 160000 |  | 160000
+   sheet 'T10-2025' 
+     
+     Ngày | STT | Khách | Hàng | IMEI | SL | Giá | Thành tiền | Bớt | Khách trả | Ghi chú
+     01/10/2025 | 1208 | Phùng Lan Trung (0 | CL 9D |  | 1 | 100000 | 100000 |  | 220.000đ
+   sheet 'T11-2025' 
+     
+     Ngày | STT | Khách | Hàng | IMEI | SL | Giá | Thành tiền | Bớt | Khách trả | Ghi chú
+     45962 | 1606 | kl | Kính cường lực 9D |  | 2 | 100.000đ | 200000 |  | 200.000đ
+   sheet 'T12-2025' 
+     
+     Ngày | STT | Khách | Hàng | IMEI | SL | Giá | Thành tiền | Bớt | Khách trả | Ghi chú
+     01/12/2025 | 2043 | Dương Sơn Anh (032 | IP16PM 256 đen | 352269387291755 /  | 2 | 30tr990 | 61tr980 | 80.000đ | 61900k
+   sheet 'T1-2026' 
+     
+     Ngày | STT | Khách | Hàng | IMEI | SL | Giá | Thành tiền | Bớt | Khách trả | Ghi chú
+     01/01/2026 | 2462 | lẻ | Dán PPF |  | 1 | 70k | 70.000đ |  | 70.000đ
+   sheet 'T2-2026' 
+     
+     Ngày | STT | Khách | Hàng | IMEI | SL | Giá | Thành tiền | Bớt | Khách trả | Ghi chú
+     01/02/2026 | 2899 | kl | Dây đeo |  | 1 | 40.000đ | 40000 |  | 40.000đ
+   sheet 'T3-2026' 
+     
+     Ngày | STT | Khách | Hàng | IMEI | SL | Giá | Thành tiền | Bớt | Khách trả | Ghi chú
+     46082 | 3415 | Khách lẻ | Cáp Type-C sang Li |  | 2 | 157.500đ | 315000 | 10000 | 305.000đ
+   sheet 'T4-2026' 
+     
+     Ngày | STT | Khách | Hàng | IMEI | SL | Giá | Thành tiền | Bớt | Khách trả | Ghi chú
+     46113 | 3816 | Trịnh Thắng Hoa -  | Sạc MagSafe |  | 1 | 550.000đ | 550.000đ | 10k | 540k
+   sheet 'T5-2026' 
+     
+     Ngày | STT | Khách | Hàng | IMEI | SL | Giá | Thành tiền | Bớt | Khách trả | Ghi chú
+     46143 | 4209 | Nguyễn Thắng Châu  | IP12 64 CŨ | 358117143254530 | 1 | 6300000 | 6.300.000đ | 10.000đ | 3090k
+   sheet 'T6-2026' 
+     
+     Ngày | STT | Khách | Hàng | IMEI | SL | Giá | Thành tiền | Bớt | Khách trả | Ghi chú
+     01/06/2026 | 4653 | kl | CL chống nhìn trộm |  | 1 | 180k | 180000 |  | 180.000đ
+   sheet 'T7-2026' 
+     
+     Ngày | STT | Khách | Hàng | IMEI | SL | Giá | Thành tiền | Bớt | Khách trả | Ghi chú
+     01/07/2026 | 5053 | Hà Linh Nhung 0797 | CL 9D |  | 1 | 105.000đ | 105000 | 5000 | 100k
+   sheet 'T8-2026' 
+     
+     Ngày | STT | Khách | Hàng | IMEI | SL | Giá | Thành tiền | Bớt | Khách trả | Ghi chú
+     01/08/2026 | 5505 | Cao Đạt Hải - 0352 | Cáp C |  | 1 | 90.000đ | 90000 | 10000 | 335k
+   sheet 'T9-2026' 
+     
+     Ngày | STT | Khách | Hàng | IMEI | SL | Giá | Thành tiền | Bớt | Khách trả | Ghi chú
+     46266 | 5914 | Trịnh Hải Ngọc (03 | CL 9D |  | 1 | 105000 | 105000 |  | 105000
+
+-- dev_014/SoNo.xlsx
+   sheet 'Sổ nợ' 
+     Ngày | Khách | SĐT | Nợ | Đã trả | Ngày trả | Ghi chú
+     02/07/2025 | Quách Cường Lan | 0909377857 | 270k | 270k | 30/07/2025 | STT 26
+     45841 | Giang Quân An | 0359938682 | 240.000đ | 80k | 17/07/2025 | STT 34
+   sheet 'Trả góp' 
+     Ngày | STT | Khách | SĐT | Máy | Giá | Trả trước | Số kỳ | Góp/tháng | Hạn góp (ngày) | Ngày góp | Đã góp
+     45841 | 33 | Đinh Mai Hoa | 0988028309 | iPhone 16 128GB Đe | 19.980.000đ | 4,38tr | 6 | 2.600.000đ | 3 | 05/08/2025 | 2,6tr
+      | 33 |  |  |  |  |  |  |  |  | 03/09/2025 | 2,6tr
+   sheet 'Bảo hành' 
+     Ngày nhận | Khách | SĐT | Máy | IMEI | Ngày mua | Lỗi | Xử lý
+     45860 | Phan Trung Hoàng | 0703695348 | Xiaomi Redmi Note  | 353862268796170 | 03/07/2025 | màn hình sọc | thay linh kiện
+     11/08/2025 | Thân Bình Hiếu | 0324923706 | iPhone 15 | 356354004843729 | 03/08/2025 | màn hình sọc | đổi máy khác
+
+-- dev_014/ThuMayCu.xlsx
+   sheet 'Sheet1' 
+     Ngày | Khách | SĐT | Máy thu | Tình trạng | IMEI | Giá thu | Trừ vào (STT sổ bá
+     45841 | Trần Phương Hồng | 0973495724 | Samsung Galaxy A32 | trầy nhẹ | 354987866187974 | 1.200.000đ | 30
+     04/07/2025 | Triệu Linh An | 0327988481 | Samsung Galaxy S21 | bể kính lưng | 357656628792010 | 3000k | 53
+
+== 3. dev_006: 7 cau nghi ngo ==
+  q_4807f35b3b8c | as_of=2026-08-08 | 071=777 | 07/2025 bán được bao nhiêu miếng Băng cá nhân Urgo Transparent hộp 100 miếng?
+  q_6cb40ee1f329 | as_of=2026-08-08 | 071=33 | Cho mình xem Costar Omega 3 1000mg lọ 100 viên trong T12/2025 bán được bao nhiêu lọ?
+  q_6dc8a5070da6 | as_of=2026-08-08 | 071=167 | Zyrtec 10mg hộp 1 vỉ x 10 viên th7/2026 bán được tổng bn viên?
+  q_f20f4f3ec923 | as_of=2026-08-08 | 071=950 | 5-2025 tiệm bán ra bnhiu viên Panadol 500mg hộp 10 vỉ x 12 viên?
+  q_f264ab49a2c8 | as_of=2026-08-08 | 071=64 | Nature's Bounty Vitamin E 400 IU chai 30 viên T5/2026 bán được mấy chai?
+  q_f9912ee059c9 | as_of=2026-08-08 | 071=90158700 | Th6/2026 các đơn nhân viên Võ Trung Hoa bán cộng lại được bnhiu tiền hàng?
+  q_3b70619cf8cc | as_of=2026-08-08 | 071=77101300 | cko e coi tổng tiền hàng kác đơn nv Từ Hùng Hằng bán trog th4/2025 jùm mik nha 🙏

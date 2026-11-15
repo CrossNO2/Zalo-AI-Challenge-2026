@@ -1,0 +1,1268 @@
+{
+  "catalog": {
+    "biz_101": {
+      "ban_hang.csv": {
+        "size_bytes": 5356971,
+        "ext": ".csv",
+        "rows": 56502,
+        "sheets_or_tables": 1
+      },
+      "pos.sqlite": {
+        "size_bytes": 0,
+        "ext": ".sqlite",
+        "table_counts": {},
+        "sheets_or_tables": 0
+      }
+    },
+    "biz_102": {
+      "DanhSachQuyDoi.xlsx": {
+        "size_bytes": 7331,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 78
+        },
+        "sheets_or_tables": 1
+      },
+      "DonHang_ChiTiet.xlsx": {
+        "size_bytes": 4164123,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "T01_2025": 6675,
+          "T02_2025": 5961,
+          "T03_2025": 4786,
+          "T04_2025": 4588,
+          "T05_2025": 4576,
+          "T06_2025": 4288,
+          "T07_2025": 4569,
+          "T08_2025": 4627,
+          "T09_2025": 4411,
+          "T10_2025": 4716,
+          "T11_2025": 4606,
+          "T12_2025": 4437,
+          "T01_2026": 4731,
+          "T02_2026": 7257,
+          "T03_2026": 4744,
+          "T04_2026": 4313,
+          "T05_2026": 4396,
+          "T06_2026": 2366
+        },
+        "sheets_or_tables": 18
+      }
+    },
+    "biz_103": {
+      "DanhSachQuyDoi.xlsx": {
+        "size_bytes": 7331,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 78
+        },
+        "sheets_or_tables": 1
+      },
+      "DonHang_ChiTiet.xlsx": {
+        "size_bytes": 1732323,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "04.2025": 2756,
+          "05.2025": 2849,
+          "06.2025": 2638,
+          "07.2025": 2789,
+          "08.2025": 2921,
+          "09.2025": 2747,
+          "10.2025": 2943,
+          "11.2025": 2884,
+          "12.2025": 2854,
+          "01.2026": 2939,
+          "02.2026": 4737,
+          "03.2026": 2906,
+          "04.2026": 3006,
+          "05.2026": 2857,
+          "06.2026": 2761,
+          "07.2026": 995
+        },
+        "sheets_or_tables": 16
+      }
+    },
+    "biz_104": {
+      "DanhSachQuyDoi.xlsx": {
+        "size_bytes": 4974,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 3
+        },
+        "sheets_or_tables": 1
+      },
+      "DonHang_ChiTiet.xlsx": {
+        "size_bytes": 2712353,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 62895
+        },
+        "sheets_or_tables": 1
+      }
+    },
+    "biz_105": {
+      "BangGia.xlsx": {
+        "size_bytes": 6795,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 79
+        },
+        "sheets_or_tables": 1
+      },
+      "DanhMuc.xlsx": {
+        "size_bytes": 4958,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 3
+        },
+        "sheets_or_tables": 1
+      },
+      "SoBanHang_1.xlsx": {
+        "size_bytes": 5250351,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Thang 02 2025": 6492,
+          "Thang 03 2025": 8141,
+          "Thang 04 2025": 7765,
+          "Thang 05 2025": 8074,
+          "Thang 06 2025": 8042,
+          "Thang 07 2025": 8309,
+          "Thang 08 2025": 8704,
+          "Thang 09 2025": 8210,
+          "Thang 10 2025": 8855,
+          "Thang 11 2025": 8445,
+          "Thang 12 2025": 8830,
+          "Thang 01 2026": 9061
+        },
+        "sheets_or_tables": 12
+      },
+      "SoBanHang_2026.xlsx": {
+        "size_bytes": 2198939,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Thang 02 2026": 6301,
+          "Thang 03 2026": 9242,
+          "Thang 04 2026": 8949,
+          "Thang 05 2026": 9533,
+          "Thang 06 2026": 7326
+        },
+        "sheets_or_tables": 5
+      },
+      "SoNhapHang.xlsx": {
+        "size_bytes": 60958,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 1374
+        },
+        "sheets_or_tables": 1
+      },
+      "TonKho.xlsx": {
+        "size_bytes": 6067,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 51
+        },
+        "sheets_or_tables": 1
+      }
+    },
+    "biz_106": {
+      "BaoCaoTonKho.xlsx": {
+        "size_bytes": 6422,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 51
+        },
+        "sheets_or_tables": 1
+      },
+      "DanhSachChiTietNhapHang.xlsx": {
+        "size_bytes": 50490,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 1563
+        },
+        "sheets_or_tables": 1
+      },
+      "DanhSachDonViTinh.xlsx": {
+        "size_bytes": 4941,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 3
+        },
+        "sheets_or_tables": 1
+      },
+      "DanhSachHoaDon.xlsx": {
+        "size_bytes": 4490407,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 78850
+        },
+        "sheets_or_tables": 1
+      },
+      "DanhSachHoaDonChiTiet_1.xlsx": {
+        "size_bytes": 4855395,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 100003
+        },
+        "sheets_or_tables": 1
+      },
+      "DanhSachHoaDonChiTiet_2.xlsx": {
+        "size_bytes": 1431527,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 29419
+        },
+        "sheets_or_tables": 1
+      },
+      "DanhSachKhachHang.xlsx": {
+        "size_bytes": 17679,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 241
+        },
+        "sheets_or_tables": 1
+      },
+      "DanhSachNhapHang.xlsx": {
+        "size_bytes": 19054,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 514
+        },
+        "sheets_or_tables": 1
+      },
+      "DanhSachSanPham.xlsx": {
+        "size_bytes": 9031,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 51
+        },
+        "sheets_or_tables": 1
+      },
+      "SoQuy.xlsx": {
+        "size_bytes": 2621767,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 78674
+        },
+        "sheets_or_tables": 1
+      }
+    },
+    "biz_107": {
+      "SoBanHang.xlsx": {
+        "size_bytes": 1697393,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 43606
+        },
+        "sheets_or_tables": 1
+      }
+    },
+    "biz_108": {
+      "BaoCaoTonKho.xlsx": {
+        "size_bytes": 7156,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 61
+        },
+        "sheets_or_tables": 1
+      },
+      "DanhSachChiTietNhapHang.xlsx": {
+        "size_bytes": 70954,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 2294
+        },
+        "sheets_or_tables": 1
+      },
+      "DanhSachHoaDon.xlsx": {
+        "size_bytes": 2054137,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 31502
+        },
+        "sheets_or_tables": 1
+      },
+      "DanhSachHoaDonChiTiet.xlsx": {
+        "size_bytes": 3945077,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 78984
+        },
+        "sheets_or_tables": 1
+      },
+      "DanhSachKhachHang.xlsx": {
+        "size_bytes": 26957,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 301
+        },
+        "sheets_or_tables": 1
+      },
+      "DanhSachNhapHang.xlsx": {
+        "size_bytes": 18728,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 500
+        },
+        "sheets_or_tables": 1
+      },
+      "DanhSachSanPham.xlsx": {
+        "size_bytes": 8709,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 61
+        },
+        "sheets_or_tables": 1
+      }
+    },
+    "biz_109": {
+      "DanhSachHoaDonChiTiet.xlsx": {
+        "size_bytes": 4680160,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 83285
+        },
+        "sheets_or_tables": 1
+      },
+      "DuLieuBanHang.xlsx": {
+        "size_bytes": 3611239,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "DanhSachHoaDon": 33066,
+          "DanhSachSanPham": 61,
+          "DanhSachKhachHang": 321,
+          "BaoCaoTonKho": 61,
+          "DanhSachNhapHang": 562,
+          "DanhSachChiTietNhapHang": 2226,
+          "SoQuy": 36975,
+          "DanhSachDonViTinh": 78
+        },
+        "sheets_or_tables": 8
+      }
+    },
+    "biz_110": {
+      "danh_sach_hoa_don.csv": {
+        "size_bytes": 2263247,
+        "ext": ".csv",
+        "rows": 29318,
+        "sheets_or_tables": 1
+      }
+    },
+    "biz_111": {
+      "chi_tiet_don.csv": {
+        "size_bytes": 4262790,
+        "ext": ".csv",
+        "rows": 106586,
+        "sheets_or_tables": 1
+      },
+      "don_hang.csv": {
+        "size_bytes": 4148992,
+        "ext": ".csv",
+        "rows": 66470,
+        "sheets_or_tables": 1
+      },
+      "khach_hang.csv": {
+        "size_bytes": 23670,
+        "ext": ".csv",
+        "rows": 201,
+        "sheets_or_tables": 1
+      },
+      "san_pham.csv": {
+        "size_bytes": 4027,
+        "ext": ".csv",
+        "rows": 51,
+        "sheets_or_tables": 1
+      },
+      "thanh_toan.csv": {
+        "size_bytes": 3519305,
+        "ext": ".csv",
+        "rows": 66196,
+        "sheets_or_tables": 1
+      }
+    },
+    "biz_112": {
+      "Danh s├ích h├áng h├│a.xlsx": {
+        "size_bytes": 7759,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 51
+        },
+        "sheets_or_tables": 1
+      },
+      "So_chi_tiet_ban_hang_1.xlsx": {
+        "size_bytes": 3723763,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "T04_2025": 6527,
+          "T05_2025": 6906,
+          "T06_2025": 6887,
+          "T07_2025": 6896,
+          "T08_2025": 7423,
+          "T09_2025": 6957,
+          "T10_2025": 7166,
+          "T11_2025": 7160,
+          "T12_2025": 7244,
+          "T01_2026": 7482,
+          "T02_2026": 5271,
+          "T03_2026": 7597,
+          "T04_2026": 7320,
+          "T05_2026": 7806
+        },
+        "sheets_or_tables": 14
+      },
+      "So_chi_tiet_ban_hang_2026.xlsx": {
+        "size_bytes": 567451,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "T06_2026": 7087,
+          "T07_2026": 7660
+        },
+        "sheets_or_tables": 2
+      }
+    },
+    "biz_113": {
+      "SoBanHang.xlsx": {
+        "size_bytes": 1261484,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 32995
+        },
+        "sheets_or_tables": 1
+      }
+    },
+    "biz_114": {
+      "ban_hang.csv": {
+        "size_bytes": 2672061,
+        "ext": ".csv",
+        "rows": 26120,
+        "sheets_or_tables": 1
+      }
+    },
+    "biz_115": {
+      "Bß║úng k├¬ phiß║┐u giao h├áng.xlsx": {
+        "size_bytes": 955401,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 24878
+        },
+        "sheets_or_tables": 1
+      },
+      "Chi tiß║┐t c├┤ng nß╗ú theo hß║ín.xlsx": {
+        "size_bytes": 41522,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 2305
+        },
+        "sheets_or_tables": 1
+      },
+      "Danh s├ích h├áng h├│a.xlsx": {
+        "size_bytes": 8637,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 61
+        },
+        "sheets_or_tables": 1
+      },
+      "So_chi_tiet_ban_hang.xlsx": {
+        "size_bytes": 1537339,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "02.2025": 1539,
+          "03.2025": 2056,
+          "04.2025": 1997,
+          "05.2025": 1995,
+          "06.2025": 1925,
+          "07.2025": 1911,
+          "08.2025": 1862,
+          "09.2025": 1941,
+          "10.2025": 1890,
+          "11.2025": 1825,
+          "12.2025": 1936,
+          "01.2026": 1896,
+          "02.2026": 1253,
+          "03.2026": 1971,
+          "04.2026": 1760,
+          "05.2026": 980
+        },
+        "sheets_or_tables": 16
+      }
+    },
+    "biz_116": {
+      "Bao_cao_ban_hang.xlsx": {
+        "size_bytes": 3467387,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "So_chi_tiet_ban_hang": 39890,
+          "Danh sách hàng hóa": 56,
+          "Bảng kê phiếu giao hàng": 35371,
+          "Chi tiết công nợ theo hạn": 3804
+        },
+        "sheets_or_tables": 4
+      }
+    },
+    "biz_117": {
+      "BangGia.xlsx": {
+        "size_bytes": 7933,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 101
+        },
+        "sheets_or_tables": 1
+      },
+      "DanhMuc.xlsx": {
+        "size_bytes": 5419,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 15
+        },
+        "sheets_or_tables": 1
+      },
+      "SoBanHang.xlsx": {
+        "size_bytes": 2057708,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Tháng 01-2025": 1600,
+          "Tháng 02-2025": 1536,
+          "Tháng 03-2025": 2075,
+          "Tháng 04-2025": 1994,
+          "Tháng 05-2025": 2104,
+          "Tháng 06-2025": 2094,
+          "Tháng 07-2025": 1975,
+          "Tháng 08-2025": 2118,
+          "Tháng 09-2025": 2125,
+          "Tháng 10-2025": 2052,
+          "Tháng 11-2025": 2017,
+          "Tháng 12-2025": 2119,
+          "Tháng 01-2026": 2352,
+          "Tháng 02-2026": 1519,
+          "Tháng 03-2026": 2342,
+          "Tháng 04-2026": 2336,
+          "Tháng 05-2026": 1521
+        },
+        "sheets_or_tables": 17
+      },
+      "SoGiaoHang.xlsx": {
+        "size_bytes": 1105555,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 28412
+        },
+        "sheets_or_tables": 1
+      },
+      "SoHanNo.xlsx": {
+        "size_bytes": 50319,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 2723
+        },
+        "sheets_or_tables": 1
+      },
+      "SoNhapHang.xlsx": {
+        "size_bytes": 62646,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 1135
+        },
+        "sheets_or_tables": 1
+      },
+      "TonKho.xlsx": {
+        "size_bytes": 6986,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 61
+        },
+        "sheets_or_tables": 1
+      }
+    },
+    "biz_118": {
+      "Bß║úng k├¬ phiß║┐u giao h├áng.xlsx": {
+        "size_bytes": 1543852,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 41202
+        },
+        "sheets_or_tables": 1
+      },
+      "Chi tiß║┐t c├┤ng nß╗ú theo hß║ín.xlsx": {
+        "size_bytes": 79885,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 4918
+        },
+        "sheets_or_tables": 1
+      },
+      "Danh s├ích h├áng h├│a.xlsx": {
+        "size_bytes": 8303,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 56
+        },
+        "sheets_or_tables": 1
+      },
+      "So_chi_tiet_ban_hang.xlsx": {
+        "size_bytes": 2405611,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "T02-2025": 2079,
+          "T03-2025": 2533,
+          "T04-2025": 2467,
+          "T05-2025": 2668,
+          "T06-2025": 2538,
+          "T07-2025": 2458,
+          "T08-2025": 2480,
+          "T09-2025": 2596,
+          "T10-2025": 2399,
+          "T11-2025": 2458,
+          "T12-2025": 2518,
+          "T01-2026": 2565,
+          "T02-2026": 1627,
+          "T03-2026": 2441,
+          "T04-2026": 2353,
+          "T05-2026": 2387,
+          "T06-2026": 2192,
+          "T07-2026": 2267,
+          "T08-2026": 2299,
+          "T09-2026": 756
+        },
+        "sheets_or_tables": 20
+      }
+    },
+    "biz_119": {
+      "BaoCaoTonKho.xlsx": {
+        "size_bytes": 7744,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 71
+        },
+        "sheets_or_tables": 1
+      },
+      "DanhSachChiTietNhapHang.xlsx": {
+        "size_bytes": 135947,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 3123
+        },
+        "sheets_or_tables": 1
+      },
+      "DanhSachHoaDon.xlsx": {
+        "size_bytes": 2009534,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "T01-2025": 2070,
+          "T02-2025": 1824,
+          "T03-2025": 2033,
+          "T04-2025": 1953,
+          "T05-2025": 2007,
+          "T06-2025": 1881,
+          "T07-2025": 1913,
+          "T08-2025": 1927,
+          "T09-2025": 1868,
+          "T10-2025": 1829,
+          "T11-2025": 1765,
+          "T12-2025": 1835,
+          "T01-2026": 1755,
+          "T02-2026": 1747,
+          "T03-2026": 1729,
+          "T04-2026": 1690,
+          "T05-2026": 1765,
+          "T06-2026": 1731,
+          "T07-2026": 744
+        },
+        "sheets_or_tables": 19
+      },
+      "DanhSachHoaDonChiTiet.xlsx": {
+        "size_bytes": 3131071,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 65732
+        },
+        "sheets_or_tables": 1
+      },
+      "DanhSachHoaDonChiTietLo.xlsx": {
+        "size_bytes": 1505076,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 65484
+        },
+        "sheets_or_tables": 1
+      },
+      "DanhSachKhachHang.xlsx": {
+        "size_bytes": 21353,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 301
+        },
+        "sheets_or_tables": 1
+      },
+      "DanhSachLoHang.xlsx": {
+        "size_bytes": 97602,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 3123
+        },
+        "sheets_or_tables": 1
+      },
+      "DanhSachNhapHang.xlsx": {
+        "size_bytes": 20043,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 555
+        },
+        "sheets_or_tables": 1
+      },
+      "DanhSachSanPham.xlsx": {
+        "size_bytes": 10015,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 71
+        },
+        "sheets_or_tables": 1
+      },
+      "DanhSachThuoc.xlsx": {
+        "size_bytes": 6602,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 71
+        },
+        "sheets_or_tables": 1
+      }
+    },
+    "biz_120": {
+      "BaoCaoTonKho.xlsx": {
+        "size_bytes": 8250,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 81
+        },
+        "sheets_or_tables": 1
+      },
+      "DanhSachChiTietNhapHang.xlsx": {
+        "size_bytes": 168010,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 3867
+        },
+        "sheets_or_tables": 1
+      },
+      "DanhSachHoaDon.xlsx": {
+        "size_bytes": 2795116,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "01.2025": 2585,
+          "02.2025": 2460,
+          "03.2025": 2761,
+          "04.2025": 2578,
+          "05.2025": 2699,
+          "06.2025": 2654,
+          "07.2025": 2784,
+          "08.2025": 2710,
+          "09.2025": 2798,
+          "10.2025": 2786,
+          "11.2025": 2821,
+          "12.2025": 2885,
+          "01.2026": 3004,
+          "02.2026": 2818,
+          "03.2026": 3002,
+          "04.2026": 2910,
+          "05.2026": 3055,
+          "06.2026": 1097
+        },
+        "sheets_or_tables": 18
+      },
+      "DanhSachHoaDonChiTiet.xlsx": {
+        "size_bytes": 4117462,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 90707
+        },
+        "sheets_or_tables": 1
+      },
+      "DanhSachHoaDonChiTietLo.xlsx": {
+        "size_bytes": 2137397,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 92760
+        },
+        "sheets_or_tables": 1
+      },
+      "DanhSachKhachHang.xlsx": {
+        "size_bytes": 22756,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 351
+        },
+        "sheets_or_tables": 1
+      },
+      "DanhSachLoHang.xlsx": {
+        "size_bytes": 119578,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 3867
+        },
+        "sheets_or_tables": 1
+      },
+      "DanhSachNhapHang.xlsx": {
+        "size_bytes": 19502,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 527
+        },
+        "sheets_or_tables": 1
+      },
+      "DanhSachSanPham.xlsx": {
+        "size_bytes": 11009,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 81
+        },
+        "sheets_or_tables": 1
+      },
+      "DanhSachThuoc.xlsx": {
+        "size_bytes": 6755,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 81
+        },
+        "sheets_or_tables": 1
+      }
+    },
+    "biz_121": {
+      "DonHang_ChiTiet.xlsx": {
+        "size_bytes": 3680417,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 82923
+        },
+        "sheets_or_tables": 1
+      },
+      "DuLieuXuat.xlsx": {
+        "size_bytes": 1846509,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "DanhSachQuyDoi": 84,
+          "DanhSachSanPham": 81,
+          "DonNhapHang": 567,
+          "DonNhapHang_ChiTiet": 3666,
+          "DonHang_Lo": 84746,
+          "DanhSachThuoc": 81
+        },
+        "sheets_or_tables": 6
+      }
+    },
+    "biz_122": {
+      "DanhSachQuyDoi.xlsx": {
+        "size_bytes": 7415,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 84
+        },
+        "sheets_or_tables": 1
+      },
+      "DanhSachSanPham.xlsx": {
+        "size_bytes": 9409,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 76
+        },
+        "sheets_or_tables": 1
+      },
+      "DanhSachThuoc.xlsx": {
+        "size_bytes": 6693,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 76
+        },
+        "sheets_or_tables": 1
+      },
+      "DonHang_ChiTiet_1.xlsx": {
+        "size_bytes": 4221329,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "T01-2025": 5519,
+          "T02-2025": 4912,
+          "T03-2025": 5358,
+          "T04-2025": 5083,
+          "T05-2025": 5603,
+          "T06-2025": 5430,
+          "T07-2025": 5449,
+          "T08-2025": 5440,
+          "T09-2025": 5638,
+          "T10-2025": 5574,
+          "T11-2025": 5591,
+          "T12-2025": 5701,
+          "T01-2026": 5830,
+          "T02-2026": 5555,
+          "T03-2026": 6021,
+          "T04-2026": 5818,
+          "T05-2026": 6007
+        },
+        "sheets_or_tables": 17
+      },
+      "DonHang_ChiTiet_2026.xlsx": {
+        "size_bytes": 415854,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "T06-2026": 5754,
+          "T07-2026": 3437
+        },
+        "sheets_or_tables": 2
+      },
+      "DonHang_Lo_1.xlsx": {
+        "size_bytes": 2020408,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 100001
+        },
+        "sheets_or_tables": 1
+      },
+      "DonHang_Lo_2.xlsx": {
+        "size_bytes": 122668,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 5800
+        },
+        "sheets_or_tables": 1
+      },
+      "DonNhapHang.xlsx": {
+        "size_bytes": 14349,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 561
+        },
+        "sheets_or_tables": 1
+      },
+      "DonNhapHang_ChiTiet.xlsx": {
+        "size_bytes": 125026,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 4052
+        },
+        "sheets_or_tables": 1
+      }
+    },
+    "biz_123": {
+      "pos.sqlite": {
+        "size_bytes": 18591744,
+        "ext": ".sqlite",
+        "table_counts": {
+          "chi_nhanh": 1,
+          "nhan_vien": 3,
+          "khach_hang": 300,
+          "nha_cung_cap": 5,
+          "san_pham": 80,
+          "don_vi_sp": 83,
+          "phieu_nhap": 540,
+          "chi_tiet_nhap": 2953,
+          "don_hang": 33630,
+          "chi_tiet_don": 64149,
+          "thanh_toan": 33816,
+          "tra_hang": 273,
+          "the_kho": 65514,
+          "lich_su_gia": 109,
+          "lo_hang": 2953,
+          "chi_tiet_don_lo": 64422,
+          "thong_tin_thuoc": 80
+        },
+        "sheets_or_tables": 17
+      }
+    },
+    "biz_124": {
+      "BanHang_BanTheoLo.xlsx": {
+        "size_bytes": 2299706,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 97881
+        },
+        "sheets_or_tables": 1
+      },
+      "BanHang_ChiTietHoaDon.xlsx": {
+        "size_bytes": 5920874,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 97034
+        },
+        "sheets_or_tables": 1
+      },
+      "BanHang_DonViQuyDoi.xlsx": {
+        "size_bytes": 6628,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 84
+        },
+        "sheets_or_tables": 1
+      },
+      "BanHang_HangHoa.xlsx": {
+        "size_bytes": 10120,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 81
+        },
+        "sheets_or_tables": 1
+      },
+      "BanHang_HoaDon.xlsx": {
+        "size_bytes": 3642860,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 51045
+        },
+        "sheets_or_tables": 1
+      },
+      "BanHang_KhachHang.xlsx": {
+        "size_bytes": 25161,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 381
+        },
+        "sheets_or_tables": 1
+      },
+      "BanHang_LichSuGia.xlsx": {
+        "size_bytes": 9207,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 115
+        },
+        "sheets_or_tables": 1
+      },
+      "BanHang_LoHang.xlsx": {
+        "size_bytes": 124813,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 3944
+        },
+        "sheets_or_tables": 1
+      },
+      "BanHang_PhieuThu.xlsx": {
+        "size_bytes": 1729121,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 51239
+        },
+        "sheets_or_tables": 1
+      },
+      "BanHang_Thuoc.xlsx": {
+        "size_bytes": 6748,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 81
+        },
+        "sheets_or_tables": 1
+      },
+      "SoTay_ChiPhi.xlsx": {
+        "size_bytes": 6465,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 78
+        },
+        "sheets_or_tables": 1
+      },
+      "SoTay_NhapHang.xlsx": {
+        "size_bytes": 262334,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 3946
+        },
+        "sheets_or_tables": 1
+      },
+      "ton_kho.csv": {
+        "size_bytes": 4469,
+        "ext": ".csv",
+        "rows": 81,
+        "sheets_or_tables": 1
+      }
+    },
+    "biz_125": {
+      "ban_hang.csv": {
+        "size_bytes": 8018553,
+        "ext": ".csv",
+        "rows": 79053,
+        "sheets_or_tables": 1
+      }
+    },
+    "biz_126": {
+      "SoBanHang.xlsx": {
+        "size_bytes": 2497068,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 66430
+        },
+        "sheets_or_tables": 1
+      }
+    },
+    "biz_127": {
+      "chi_tiet_don.csv": {
+        "size_bytes": 5805224,
+        "ext": ".csv",
+        "rows": 131193,
+        "sheets_or_tables": 1
+      },
+      "don_hang.csv": {
+        "size_bytes": 2221071,
+        "ext": ".csv",
+        "rows": 33875,
+        "sheets_or_tables": 1
+      },
+      "khach_hang.csv": {
+        "size_bytes": 17234,
+        "ext": ".csv",
+        "rows": 201,
+        "sheets_or_tables": 1
+      },
+      "san_pham.csv": {
+        "size_bytes": 5533,
+        "ext": ".csv",
+        "rows": 62,
+        "sheets_or_tables": 1
+      },
+      "thanh_toan.csv": {
+        "size_bytes": 1804055,
+        "ext": ".csv",
+        "rows": 33474,
+        "sheets_or_tables": 1
+      }
+    },
+    "biz_128": {
+      "BaoCaoTonKho.xlsx": {
+        "size_bytes": 6839,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 56
+        },
+        "sheets_or_tables": 1
+      },
+      "DanhSachChiTietNhapHang.xlsx": {
+        "size_bytes": 48676,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 1455
+        },
+        "sheets_or_tables": 1
+      },
+      "DanhSachHoaDon.xlsx": {
+        "size_bytes": 1576827,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "04.2025": 1538,
+          "05.2025": 1525,
+          "06.2025": 1390,
+          "07.2025": 1576,
+          "08.2025": 1556,
+          "09.2025": 1540,
+          "10.2025": 1597,
+          "11.2025": 1458,
+          "12.2025": 1574,
+          "01.2026": 1616,
+          "02.2026": 1002,
+          "03.2026": 1612,
+          "04.2026": 1603,
+          "05.2026": 1602,
+          "06.2026": 1593,
+          "07.2026": 1685,
+          "08.2026": 1691,
+          "09.2026": 365
+        },
+        "sheets_or_tables": 18
+      },
+      "DanhSachHoaDonChiTiet.xlsx": {
+        "size_bytes": 4230261,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 99651
+        },
+        "sheets_or_tables": 1
+      },
+      "DanhSachHoaDonPhongBan.xlsx": {
+        "size_bytes": 472422,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 23881
+        },
+        "sheets_or_tables": 1
+      },
+      "DanhSachKhachHang.xlsx": {
+        "size_bytes": 16616,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 181
+        },
+        "sheets_or_tables": 1
+      },
+      "DanhSachNhapHang.xlsx": {
+        "size_bytes": 18179,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 480
+        },
+        "sheets_or_tables": 1
+      },
+      "DanhSachSanPham.xlsx": {
+        "size_bytes": 8698,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 57
+        },
+        "sheets_or_tables": 1
+      }
+    },
+    "biz_129": {
+      "chi_tiet_don.csv": {
+        "size_bytes": 6738227,
+        "ext": ".csv",
+        "rows": 145480,
+        "sheets_or_tables": 1
+      },
+      "don_hang.csv": {
+        "size_bytes": 2251873,
+        "ext": ".csv",
+        "rows": 38500,
+        "sheets_or_tables": 1
+      },
+      "khach_hang.csv": {
+        "size_bytes": 20493,
+        "ext": ".csv",
+        "rows": 221,
+        "sheets_or_tables": 1
+      },
+      "san_pham.csv": {
+        "size_bytes": 6034,
+        "ext": ".csv",
+        "rows": 62,
+        "sheets_or_tables": 1
+      },
+      "thanh_toan.csv": {
+        "size_bytes": 2052493,
+        "ext": ".csv",
+        "rows": 38073,
+        "sheets_or_tables": 1
+      }
+    },
+    "biz_130": {
+      "Danh s├ích h├áng h├│a.xlsx": {
+        "size_bytes": 8474,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 62
+        },
+        "sheets_or_tables": 1
+      },
+      "So_chi_tiet_ban_hang_1.xlsx": {
+        "size_bytes": 4147195,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 100004
+        },
+        "sheets_or_tables": 1
+      },
+      "So_chi_tiet_ban_hang_2.xlsx": {
+        "size_bytes": 3015637,
+        "ext": ".xlsx",
+        "sheet_counts": {
+          "Sheet1": 72534
+        },
+        "sheets_or_tables": 1
+      }
+    }
+  },
+  "total_files": 129,
+  "total_tables_sheets": 339,
+  "total_rows": 3997599
+}

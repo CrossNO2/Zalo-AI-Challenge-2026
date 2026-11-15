@@ -1,0 +1,245 @@
+[
+  {
+    "question_id": "q_4b2f4e1688fa",
+    "business_id": "dev_006",
+    "question": "T4/2026 có mấy đơn bị huỷ ha?",
+    "predicted_value": 29,
+    "track1_value": 29,
+    "track2_value": 29,
+    "status": "MATCH"
+  },
+  {
+    "question_id": "q_e5fc1ce4c0a1",
+    "business_id": "dev_006",
+    "question": "hom nay doanh thu cua hang bao nhieu?",
+    "predicted_value": 6554800,
+    "track1_value": 6554800,
+    "track2_value": 6554800,
+    "status": "MATCH"
+  },
+  {
+    "question_id": "q_d8706faef72f",
+    "business_id": "dev_006",
+    "question": "Hqua bán được nhiêu tiền z?",
+    "predicted_value": 11589500,
+    "track1_value": 11589500,
+    "track2_value": 11589500,
+    "status": "MATCH"
+  },
+  {
+    "question_id": "q_57632dfbe478",
+    "business_id": "dev_006",
+    "question": "11-2025 tiệm bán đc bnhiu tiền?",
+    "predicted_value": 276585400,
+    "track1_value": 276585400,
+    "track2_value": 276585400,
+    "status": "MATCH"
+  },
+  {
+    "question_id": "q_f823bf8a8442",
+    "business_id": "dev_006",
+    "question": "Doanh thu T10/2025 được bao nhiêu?",
+    "predicted_value": 271792800,
+    "track1_value": 271792800,
+    "track2_value": 271792800,
+    "status": "MATCH"
+  },
+  {
+    "question_id": "q_9ed7874d83b8",
+    "business_id": "dev_006",
+    "question": "quy 2/2025 doanh thu tiem minh duoc bao nhieu",
+    "predicted_value": 723077600,
+    "track1_value": 723077600,
+    "track2_value": 723077600,
+    "status": "MATCH"
+  },
+  {
+    "question_id": "q_3b70619cf8cc",
+    "business_id": "dev_006",
+    "question": "cko e coi tổng tiền hàng kác đơn nv Từ Hùng Hằng bán trog th4/2025 jùm mik nha 🙏",
+    "predicted_value": 77101300,
+    "track1_value": 77101300,
+    "track2_value": 77101300,
+    "status": "MATCH"
+  },
+  {
+    "question_id": "q_f9912ee059c9",
+    "business_id": "dev_006",
+    "question": "Th6/2026 các đơn nhân viên Võ Trung Hoa bán cộng lại được bnhiu tiền hàng?",
+    "predicted_value": 90158700,
+    "track1_value": 90158700,
+    "track2_value": 90158700,
+    "status": "MATCH"
+  },
+  {
+    "question_id": "q_715e9ea420ef",
+    "business_id": "dev_006",
+    "question": "Th2/2026 bnhiu ngày dthu từ 8.400.000đ trở lên?",
+    "predicted_value": 13,
+    "track1_value": 13,
+    "track2_value": 13,
+    "status": "MATCH"
+  },
+  {
+    "question_id": "q_908d0d681cd8",
+    "business_id": "dev_006",
+    "question": "6-2026 co may ngay ban duoc tu 9.700.000 dong tro len?",
+    "predicted_value": 8,
+    "track1_value": 8,
+    "track2_value": 8,
+    "status": "MATCH"
+  },
+  {
+    "question_id": "q_f9f2c930f630",
+    "business_id": "dev_006",
+    "question": "7 ngày gần nhất cửa hàng bán được mấy đơn?",
+    "predicted_value": 497,
+    "track1_value": 497,
+    "track2_value": 497,
+    "status": "MATCH"
+  },
+  {
+    "question_id": "q_f20f4f3ec923",
+    "business_id": "dev_006",
+    "question": "5-2025 tiệm bán ra bnhiu viên Panadol 500mg hộp 10 vỉ x 12 viên?",
+    "predicted_value": 950,
+    "track1_value": 950,
+    "track2_value": 950,
+    "status": "MATCH"
+  },
+  {
+    "question_id": "q_f264ab49a2c8",
+    "business_id": "dev_006",
+    "question": "Nature's Bounty Vitamin E 400 IU chai 30 viên T5/2026 bán được mấy chai?",
+    "predicted_value": 64,
+    "track1_value": 64,
+    "track2_value": 64,
+    "status": "MATCH"
+  },
+  {
+    "question_id": "q_4807f35b3b8c",
+    "business_id": "dev_006",
+    "question": "07/2025 bán được bao nhiêu miếng Băng cá nhân Urgo Transparent hộp 100 miếng?",
+    "predicted_value": 777,
+    "track1_value": 777,
+    "track2_value": 777,
+    "status": "MATCH"
+  },
+  {
+    "question_id": "q_6cb40ee1f329",
+    "business_id": "dev_006",
+    "question": "Cho mình xem Costar Omega 3 1000mg lọ 100 viên trong T12/2025 bán được bao nhiêu lọ?",
+    "predicted_value": 33,
+    "track1_value": 33,
+    "track2_value": 33,
+    "status": "MATCH"
+  },
+  {
+    "question_id": "q_6dc8a5070da6",
+    "business_id": "dev_006",
+    "question": "Zyrtec 10mg hộp 1 vỉ x 10 viên th7/2026 bán được tổng bn viên?",
+    "predicted_value": 167,
+    "track1_value": 167,
+    "track2_value": 167,
+    "status": "MATCH"
+  },
+  {
+    "question_id": "q_17743de8e260",
+    "business_id": "dev_010",
+    "question": "6-2026 bị huỷ mấy đơn nhỉ?",
+    "predicted_value": 36,
+    "track1_value": 36,
+    "track2_value": 36,
+    "status": "MATCH"
+  },
+  {
+    "question_id": "q_57942b4c8feb",
+    "business_id": "dev_010",
+    "question": "Th11/2025 đếm đh huỷ được bnhiu?",
+    "predicted_value": 43,
+    "track1_value": 43,
+    "track2_value": 43,
+    "status": "MATCH"
+  },
+  {
+    "question_id": "q_b36cb72072f1",
+    "business_id": "dev_010",
+    "question": "Thang 4 nam 2026 co bao nhieu don bi huy?",
+    "predicted_value": 50,
+    "track1_value": 50,
+    "track2_value": 50,
+    "status": "MATCH"
+  },
+  {
+    "question_id": "q_4647d2db74e4",
+    "business_id": "dev_010",
+    "question": "Quý 3/2025 tiệm có bao nhiêu đơn hàng nhỉ?",
+    "predicted_value": 4206,
+    "track1_value": 4206,
+    "track2_value": 4206,
+    "status": "MATCH"
+  },
+  {
+    "question_id": "q_d8da698d3e5d",
+    "business_id": "dev_010",
+    "question": "Quy 2/2026 ban duoc bao nhieu don hang?",
+    "predicted_value": 4267,
+    "track1_value": 4267,
+    "track2_value": 4267,
+    "status": "MATCH"
+  },
+  {
+    "question_id": "q_edf890b68dfd",
+    "business_id": "dev_010",
+    "question": "Bữa qua tiệm có mấy đơn hen?",
+    "predicted_value": 46,
+    "track1_value": 46,
+    "track2_value": 46,
+    "status": "MATCH"
+  },
+  {
+    "question_id": "q_d69464555c58",
+    "business_id": "dev_010",
+    "question": "Hom qua tiem len duoc may don vay?",
+    "predicted_value": 35,
+    "track1_value": 35,
+    "track2_value": 35,
+    "status": "MATCH"
+  },
+  {
+    "question_id": "q_914529f4d2e2",
+    "business_id": "dev_010",
+    "question": "Hqua có bnhiu đh?",
+    "predicted_value": 33,
+    "track1_value": 33,
+    "track2_value": 33,
+    "status": "MATCH"
+  },
+  {
+    "question_id": "q_f7fcc8fad30b",
+    "business_id": "dev_010",
+    "question": "Hnay được mấy đh rồi nhỉ?",
+    "predicted_value": 37,
+    "track1_value": 37,
+    "track2_value": 37,
+    "status": "MATCH"
+  },
+  {
+    "question_id": "q_7e293cd1013a",
+    "business_id": "dev_010",
+    "question": "Doanh thu hôm qua của cửa hàng là bao nhiêu?",
+    "predicted_value": 14768000,
+    "track1_value": 14768000,
+    "track2_value": 14768000,
+    "status": "MATCH"
+  },
+  {
+    "question_id": "q_4b0def80878e",
+    "business_id": "dev_010",
+    "question": "Hôm qua bán được nhiêu tiền vậy?",
+    "predicted_value": 19615500,
+    "track1_value": 19615500,
+    "track2_value": 19615500,
+    "status": "MATCH"
+  }
+]

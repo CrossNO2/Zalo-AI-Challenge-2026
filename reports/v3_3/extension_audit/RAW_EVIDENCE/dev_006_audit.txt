@@ -1,0 +1,6 @@
+dev_006 SQLite DB: D:\Github\Zalo AI Challenge\public_test\public_test\data\dev_006\pos.sqlite
+Total Orders: 37833
+Cancelled Orders: 395
+Returned Orders: 352
+Revenue Columns: TongTienHang (4,258,692,700) vs TongThanhToan (4,278,447,700)
+Rulebook §1 Compliance: TongTienHang equals sum of line item totals after line discount

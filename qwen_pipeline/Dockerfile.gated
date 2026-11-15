@@ -1,0 +1,5 @@
+﻿FROM datamate-dayc
+
+COPY engine_v5/dm /app/engine_v5/dm
+COPY qwen_pipeline/predict_hybrid.py /app/qwen_pipeline/predict_hybrid.py
+COPY qwen_pipeline/gate_config.json /app/qwen_pipeline/gate_config.json

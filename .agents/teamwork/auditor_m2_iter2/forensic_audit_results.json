@@ -1,0 +1,112 @@
+{
+  "verdict": "CLEAN",
+  "total_checks": 21,
+  "total_violations": 0,
+  "findings": [
+    [
+      "Source AST Parse",
+      true,
+      "Script successfully parsed as valid Python AST"
+    ],
+    [
+      "No Hardcoded ID Mappings",
+      true,
+      "Found 0 suspicious hardcoded ID mappings"
+    ],
+    [
+      "No Facade or Dummy Logic",
+      true,
+      "No facade or bypass patterns detected"
+    ],
+    [
+      "Enforced SQLite Read-Only Mode",
+      true,
+      "Confirmed SQLite connection uses mode=ro and uri=True"
+    ],
+    [
+      "No Naive Quote Chopping in Prompts",
+      true,
+      "No [:250] or [:100] slice patterns found in source code"
+    ],
+    [
+      "Train SFT SQLite Execution Success",
+      true,
+      "142/142 queries executed without error on SQLite"
+    ],
+    [
+      "Train SFT Gold Answer Match",
+      true,
+      "142/142 executed SQLite results match Gold Answer"
+    ],
+    [
+      "Holdout Val SQLite Execution Success",
+      true,
+      "49/49 queries executed without error on SQLite"
+    ],
+    [
+      "Holdout Val Gold Answer Match",
+      true,
+      "49/49 executed SQLite results match Gold Answer"
+    ],
+    [
+      "Zero Data Leakage (Gold SQL/Answers in Prompts)",
+      true,
+      "0 leakage detected across 100% of prompts"
+    ],
+    [
+      "System Prompt Sample Quotes Syntax",
+      true,
+      "0 unclosed single quotes detected (100% clean quote pairings)"
+    ],
+    [
+      "Qwen 9B Tokenizer Load",
+      true,
+      "Loaded Qwen3_5Tokenizer successfully from local snapshot"
+    ],
+    [
+      "Train SFT Sequence Length Budget (<= 384 tokens)",
+      true,
+      "min=256, avg=303.4, max=383 tokens | Violations > 384: 0"
+    ],
+    [
+      "Holdout Val Sequence Length Budget (<= 384 tokens)",
+      true,
+      "min=269, avg=304.4, max=371 tokens | Violations > 384: 0"
+    ],
+    [
+      "SHA256 Match (train_sft.jsonl)",
+      true,
+      "Expected 194f986ee9a82cb224295dc8e62f6b4feb04e45b47cb9e79b5a12f71c03c0c95 | Actual 194f986ee9a82cb224295dc8e62f6b4feb04e45b47cb9e79b5a12f71c03c0c95"
+    ],
+    [
+      "SHA256 Match (holdout_val.jsonl)",
+      true,
+      "Expected f1bb968544b59e2c98764c31cba4621ad5b21c6e747bee0f4d3b25ef8a2e95c1 | Actual f1bb968544b59e2c98764c31cba4621ad5b21c6e747bee0f4d3b25ef8a2e95c1"
+    ],
+    [
+      "SHA256 Match (holdout_questions.jsonl)",
+      true,
+      "Expected da8a2df2b927fda6bdd1434e5d220333a903a312cd14f9048561814265049846 | Actual da8a2df2b927fda6bdd1434e5d220333a903a312cd14f9048561814265049846"
+    ],
+    [
+      "Engine Abstain Exclusivity (No Easy Answered Queries in SFT)",
+      true,
+      "142/142 confirmed abstained by deterministic engine"
+    ],
+    [
+      "Train Stores vs Holdout Stores Zero Overlap",
+      true,
+      "0 overlapping stores (Train stores: 23, Holdout stores: 6)"
+    ],
+    [
+      "Holdout Val Stores Pure Subset",
+      true,
+      "Holdout Val stores subset of 6 holdout stores: ['biz_103', 'biz_104', 'biz_115', 'biz_120', 'biz_124', 'biz_128']"
+    ],
+    [
+      "Holdout Questions Exact Match",
+      true,
+      "Holdout questions cover exactly the 6 holdout stores: ['biz_103', 'biz_104', 'biz_115', 'biz_120', 'biz_124', 'biz_128']"
+    ]
+  ]
+}

@@ -1,0 +1,10 @@
+﻿{
+    "source":  "engine_v5/reports/candidates/BASELINE_PORTAL_081_CANDIDATE.jsonl",
+    "candidate":  "submissions/candidates/DAY1_CANDIDATE.jsonl",
+    "sha256":  "20891419CD618A87138512F387C40569BC1AB715F9BD4CCE441C025A147DA222",
+    "n_rows":  1000,
+    "n_changed_vs_071":  5,
+    "n_new_day1_answers":  0,
+    "status":  "REVIEW_ONLY_NOT_SUBMITTED",
+    "note":  "Day 1 archetype work did not add new verified public answers; candidate is byte-identical to 081."
+}

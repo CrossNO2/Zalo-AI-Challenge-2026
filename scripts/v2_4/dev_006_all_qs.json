@@ -1,0 +1,668 @@
+[
+  {
+    "id": "q_033e37dde4d5",
+    "business_id": "dev_006",
+    "question": "Tuần này bán được tổng cộng bao nhiêu gói rồi ha?",
+    "as_of_date": "2026-06-25"
+  },
+  {
+    "id": "q_0389b0c41da6",
+    "business_id": "dev_006",
+    "question": "Dịp Tết âm lịch 2026 có doanh thu hơn hay kém 17 ngày trước Tết bao nhiêu %?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_049f0a34efdc",
+    "business_id": "dev_006",
+    "question": "02/2026 có mấy khách mua từ 4 đơn trở lên z?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_052834325528",
+    "business_id": "dev_006",
+    "question": "10/25 doanh thu ca chieu hon hay kem ca sang may %?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_0641a621b596",
+    "business_id": "dev_006",
+    "question": "Kể giúp dthu 3 tháng liền từ T4/2025 tới T6/2025, theo thứ tự thời gian.",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_0878814b6a76",
+    "business_id": "dev_006",
+    "question": "Thang nay nhap cua ncc nao nhieu tien nhat z?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_0a9819711554",
+    "business_id": "dev_006",
+    "question": "Le Son Trung T7/2026: no them bnhiu tien, tra no bnhiu?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_0b78b53675c1",
+    "business_id": "dev_006",
+    "question": "Tết âm lịch 2026 sp nào bán chạy nhất?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_0ca19cd317cb",
+    "business_id": "dev_006",
+    "question": "Kể giúp các sp còn lô tồn hết hạn trong 90 ngày tới.",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_113d86c3eb6a",
+    "business_id": "dev_006",
+    "question": "Dthu th8/2025 hơn hay kém tháng trước mấy %?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_169bfdcce0ae",
+    "business_id": "dev_006",
+    "question": "Trong tat ca khach co mua 12/2025, khach mua it nhat 6 don chiem may phan tram?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_1c2ff6b4820f",
+    "business_id": "dev_006",
+    "question": "2/2026 hàng mô lãi gộp nhiều nhất rứa?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_210d0cfc81e5",
+    "business_id": "dev_006",
+    "question": "Tinh tai ngay 08/08/2026, Berocca Performance vien sui tuyp 10 vien con lo gan het han nhat la het han ngay may?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_29efb04a938b",
+    "business_id": "dev_006",
+    "question": "Khach nu 5-2025 dong gop may phan tram tong doanh thu?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_2d5eb3a196b7",
+    "business_id": "dev_006",
+    "question": "Tháng 11 năm 2025 tiệm đòi được bnhiu tiền nợ từ khách mua chịu?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_35c586d5d831",
+    "business_id": "dev_006",
+    "question": "Th9/2025 khách nhóm sỉ trung bình mỗi đơn bao nhiêu tiền hàng?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_393267cfdee1",
+    "business_id": "dev_006",
+    "question": "Mấy lô còn tồn có hạn dùng từ 08/08/2026 tới hết 06/12/2026 đang đọng bnhiu tiền vốn ha?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_39abf982c56e",
+    "business_id": "dev_006",
+    "question": "th7/2025 sp nao lãi gộp cao nhut z ta",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_3b70619cf8cc",
+    "business_id": "dev_006",
+    "question": "cko e coi tổng tiền hàng kác đơn nv Từ Hùng Hằng bán trog th4/2025 jùm mik nha 🙏",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_3c935a94dc79",
+    "business_id": "dev_006",
+    "question": "Đến hết 17/12/2025 chia tiền nợ còn lại theo tuổi nợ 0–7 ngày, 8–15 ngày và trên 15 ngày, từng nhóm có bao nhiêu tiền?",
+    "as_of_date": "2025-12-17"
+  },
+  {
+    "id": "q_411cb8ae0f94",
+    "business_id": "dev_006",
+    "question": "Lô Oresol 245 DHG hộp 20 gói gần hết hạn nhất, hsd là ngày mấy z?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_41a1d3818421",
+    "business_id": "dev_006",
+    "question": "Khách mua từ 6 đh trở lên chiếm bnhiu % số khách đã mua 08/2025 z?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_41e962bb640f",
+    "business_id": "dev_006",
+    "question": "Tuần trước cửa hàng bán được bao nhiêu tiền nhỉ?",
+    "as_of_date": "2025-06-11"
+  },
+  {
+    "id": "q_468d8ef6f198",
+    "business_id": "dev_006",
+    "question": "Th nay nhom khach si mua tong bnhiu dthu?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_4807f35b3b8c",
+    "business_id": "dev_006",
+    "question": "07/2025 bán được bao nhiêu miếng Băng cá nhân Urgo Transparent hộp 100 miếng?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_481401f5b908",
+    "business_id": "dev_006",
+    "question": "Tính tại ngày 08/08/2026, lô Augmentin 625mg hộp 2 vỉ x 7 viên cận date nhứt hết hạn ngày nào?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_4838293f61b5",
+    "business_id": "dev_006",
+    "question": "Tuần rồi bình quân mỗi đơn đem dề bao nhiêu doanh thu vậy?",
+    "as_of_date": "2025-04-22"
+  },
+  {
+    "id": "q_48b77f4a1b30",
+    "business_id": "dev_006",
+    "question": "11/2025 khách Vương Chi Hà nợ thêm bnhiu tiền, trả bớt nợ được bnhiu?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_4b2f4e1688fa",
+    "business_id": "dev_006",
+    "question": "T4/2026 có mấy đơn bị huỷ ha?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_4b3bc2d8b207",
+    "business_id": "dev_006",
+    "question": "Den het ngay 13/12/2025 tiem con bao nhieu khach no chua tra xong?",
+    "as_of_date": "2025-12-13"
+  },
+  {
+    "id": "q_4c8fda6cf0df",
+    "business_id": "dev_006",
+    "question": "Tại ngày 11/05/2026 ai đang nợ tiệm nhiều nhất, cho top 3 kèm số nợ từng người nha.",
+    "as_of_date": "2026-05-11"
+  },
+  {
+    "id": "q_4d20e306e0bc",
+    "business_id": "dev_006",
+    "question": "Cuoi ngay hom nay co may mat hang dang chay hang?",
+    "as_of_date": "2026-06-07"
+  },
+  {
+    "id": "q_4e3c77d294d3",
+    "business_id": "dev_006",
+    "question": "hoi nhanh, th5/2026 dthu don ban tai quay chiem bn % tong dthu kua shop mik luon",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_501cc0b20b1b",
+    "business_id": "dev_006",
+    "question": "Kể từ ngày Acyclovir Stella kem 5% tuýp 5g tăng giá lên 18.000đ/tuýp, số tuýp bán trong 30 ngày đầu so với 30 ngày ngay trước đó nhiều hơn hay ít hơn bao nhiêu phần trăm?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_51f4751e4eb3",
+    "business_id": "dev_006",
+    "question": "Th3/2026, dthu các đơn trả xi ô đi và các đơn trả ví điện tử lần lượt là bnhiu?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_5598af728eea",
+    "business_id": "dev_006",
+    "question": "Th11/2025 top 3 sp bán chạy nhất là gì z?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_57028085023b",
+    "business_id": "dev_006",
+    "question": "Lợi nhuận gộp 2/2026 được bnhiu?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_57632dfbe478",
+    "business_id": "dev_006",
+    "question": "11-2025 tiệm bán đc bnhiu tiền?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_583a942f4d85",
+    "business_id": "dev_006",
+    "question": "Khách nhóm thân thiết tháng ni bìn quân mỗi đơn mua bao nhiêu tiền rứa?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_5e7b3b2822b9",
+    "business_id": "dev_006",
+    "question": "Tu khi Hapacol 250 hop 24 goi tang gia len 2.100d/goi, so goi ban trong 7 ngay ke tu ngay tang so voi 7 ngay lien truoc nhieu hay it hon bao nhieu %?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_60022421ae73",
+    "business_id": "dev_006",
+    "question": "Vitamin C 500mg Quapharco hop 10 vi x 10 vien thang 9 nam 2025: lay so vien nhap vo tru so vien ban ra thi duoc bao nhieu?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_611bf24dd2f9",
+    "business_id": "dev_006",
+    "question": "Xem giúp mình tháng 11/2025, nhà cung cấp uy tín của cửa hàng là ai?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_624351bf768f",
+    "business_id": "dev_006",
+    "question": "6/2025 các đơn trả bằng chuyển khoản đem về bao nhiêu doanh thu?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_647711394825",
+    "business_id": "dev_006",
+    "question": "10-2025 nhân viên Đinh Đạt Đức bán được bnhiu tiền vậy?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_64e62d4bea7d",
+    "business_id": "dev_006",
+    "question": "Dthu bq mỗi đơn tuần trc là bnhiu?",
+    "as_of_date": "2026-03-03"
+  },
+  {
+    "id": "q_682e548226be",
+    "business_id": "dev_006",
+    "question": "Doanh thu 3 thang lien nhau tinh toi 3-2026, tung thang bao nhieu, xep tu thang cu toi thang gan nhat?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_68d46c34c960",
+    "business_id": "dev_006",
+    "question": "Dthu th5/2026, th6/2026, th7/2026 lần lượt bnhiu?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_690a98214478",
+    "business_id": "dev_006",
+    "question": "Doanh thu thang nay so voi cung so ngay cua thang truoc tang hay giam may %?",
+    "as_of_date": "2025-11-24"
+  },
+  {
+    "id": "q_69b7d08012e5",
+    "business_id": "dev_006",
+    "question": "Tới ngày 27/03/2026 tiền khách nợ chưa thu còn bnhiu?",
+    "as_of_date": "2026-03-27"
+  },
+  {
+    "id": "q_6c18fd06a115",
+    "business_id": "dev_006",
+    "question": "Hom nay ban duoc may don?",
+    "as_of_date": "2025-06-06"
+  },
+  {
+    "id": "q_6c4f54f5fb85",
+    "business_id": "dev_006",
+    "question": "Nhung sp nao con hang trong kho co hsd tu 08/08/2026 toi het 05/01/2027 vay?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_6cb40ee1f329",
+    "business_id": "dev_006",
+    "question": "Cho mình xem Costar Omega 3 1000mg lọ 100 viên trong T12/2025 bán được bao nhiêu lọ?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_6dc8a5070da6",
+    "business_id": "dev_006",
+    "question": "Zyrtec 10mg hộp 1 vỉ x 10 viên th7/2026 bán được tổng bn viên?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_6f0c8057ccdb",
+    "business_id": "dev_006",
+    "question": "Nhập hàng T8/2025 tốn nhiêu tiền z?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_715e9ea420ef",
+    "business_id": "dev_006",
+    "question": "Th2/2026 bnhiu ngày dthu từ 8.400.000đ trở lên?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_78569aa4cbd0",
+    "business_id": "dev_006",
+    "question": "Thuốc kê đơn tháng ni, mấy % tổng doanh thu?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_78737a198776",
+    "business_id": "dev_006",
+    "question": "Khách có mua th5/2025, mấy % mua từ 4 đơn trở lên?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_7b45716b3dda",
+    "business_id": "dev_006",
+    "question": "Tháng 6/2025 tiệm cất hàng hết tổng cộng bao nhiêu tiền?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_7bc2b2afb992",
+    "business_id": "dev_006",
+    "question": "So voi thang truoc, doanh thu th5/2026 tang hay giam bao nhieu %?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_86198c3c128b",
+    "business_id": "dev_006",
+    "question": "Tuần này 5 mặt hàng nào bán chạy nhất?",
+    "as_of_date": "2025-07-20"
+  },
+  {
+    "id": "q_8865baf2a84d",
+    "business_id": "dev_006",
+    "question": "Th6/2026 dthu ca chiều so ca sáng chênh bnhiu %?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_8c88fcb609eb",
+    "business_id": "dev_006",
+    "question": "Phosphalugel hộp 26 gói từ hồi lên giá 5.400 đồng/gói, 30 ngày đầu bán nhiều hay ít hơn 30 ngày liền trước bao nhiêu %, tính theo số gói?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_908d0d681cd8",
+    "business_id": "dev_006",
+    "question": "6-2026 co may ngay ban duoc tu 9.700.000 dong tro len?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_928423a8bbc6",
+    "business_id": "dev_006",
+    "question": "Dthu tháng 7/26 so với tháng 7/25 tăng hay giảm bnhiu %?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_94acd8f437f4",
+    "business_id": "dev_006",
+    "question": "T5/2026 sp nao lai gop nhieu nhat?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_95a45f58351b",
+    "business_id": "dev_006",
+    "question": "Hnay tổng bnhiu đh z?",
+    "as_of_date": "2025-05-10"
+  },
+  {
+    "id": "q_976e38598dde",
+    "business_id": "dev_006",
+    "question": "Th7/2026 nhóm khách thân thiết mang về dthu bnhiu?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_9ab76e4d9f5e",
+    "business_id": "dev_006",
+    "question": "Tuần rồi 3 khách nào mua nhiều tiền nhất vậy?",
+    "as_of_date": "2025-09-23"
+  },
+  {
+    "id": "q_9d8949165b5e",
+    "business_id": "dev_006",
+    "question": "Khách sộp nhất tháng 5/2026 là ai?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_9ed7874d83b8",
+    "business_id": "dev_006",
+    "question": "quy 2/2025 doanh thu tiem minh duoc bao nhieu",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_a0046e6fede0",
+    "business_id": "dev_006",
+    "question": "2/2026 nhóm giảm đau hạ sốt dthu bnhiu?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_a91c8a25a22f",
+    "business_id": "dev_006",
+    "question": "Dthu thuốc kê đơn tháng 12 năm 2025 là bnhui?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_ae44d3539448",
+    "business_id": "dev_006",
+    "question": "T3/2026 Diệp Hồng Hồng ghi nợ thêm nhiêu, trả nợ lại nhiêu vậy?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_b01bee67cde2",
+    "business_id": "dev_006",
+    "question": "Hết ngày hôm nay tiệm đang đứt hàng mấy mặt hàng?",
+    "as_of_date": "2025-10-25"
+  },
+  {
+    "id": "q_b189b9465fe7",
+    "business_id": "dev_006",
+    "question": "2/26 ngày nào dthu cao nhất z?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_b24515210e17",
+    "business_id": "dev_006",
+    "question": "Th 6/25 lãi gộp được nhiêu vậy?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_b6f52d2a9ace",
+    "business_id": "dev_006",
+    "question": "Chị cho em hỏi th 8/25 nhóm dụng cụ y tế bán được bao nhiêu tiền ạ?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_bb4017bc0666",
+    "business_id": "dev_006",
+    "question": "09/2025 tỉ lệ huỷ đơn là bnhiu %?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_bbfddbd1d363",
+    "business_id": "dev_006",
+    "question": "Tính đến hết 10/10/2025, các khoản nợ có tuổi nợ quá 7 ngày còn bnhiu tiền?",
+    "as_of_date": "2025-10-10"
+  },
+  {
+    "id": "q_bd0fbda87c14",
+    "business_id": "dev_006",
+    "question": "Tháng 11/25 thuốc có hoạt chất Loratadin bán được bnhiu tiền?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_beeab8ab97fc",
+    "business_id": "dev_006",
+    "question": "Tuần trước trung bìh 1 đơn giá trị bao nhiêu?",
+    "as_of_date": "2026-02-17"
+  },
+  {
+    "id": "q_c0f375f0d480",
+    "business_id": "dev_006",
+    "question": "Th 5/26 co bao nhieu phan tram don bi huy vay?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_c1a3be0d7376",
+    "business_id": "dev_006",
+    "question": "Cuoi ngay 01/06/2025 tiem co may mat hang het hang?",
+    "as_of_date": "2025-06-01"
+  },
+  {
+    "id": "q_c3439f11c9b0",
+    "business_id": "dev_006",
+    "question": "Hàng sẽ hết hạn trong 180 ngày tới còn tồn bao nhiêu tiền vốn?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_c788ebe0ce0b",
+    "business_id": "dev_006",
+    "question": "Th9/2025 Hagifen 400mg DHG hộp 10 vỉ x 10 viên, số viên nhập trừ số viên bán ra chênh bnhiu?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_ca9e9c233325",
+    "business_id": "dev_006",
+    "question": "Tháng 9/2025 tiệm thu được bao nhiêu tiền khách trả nợ cho các đơn bán thiếu?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_cfa36137a14a",
+    "business_id": "dev_006",
+    "question": "Th4 dthu khách nhóm thân thiết chiếm mấy phần trăm dthu cả tiệm z?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_d1e7b2bde646",
+    "business_id": "dev_006",
+    "question": "6/2025 thuốc kê đơn đem về bao nhiêu doanh thu?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_d3ed369d528c",
+    "business_id": "dev_006",
+    "question": "Đếm dúp các khách còn thiếu tiền đến hết 16/11/2025 được bao nhiêu người nhé?",
+    "as_of_date": "2025-11-16"
+  },
+  {
+    "id": "q_d41b61e31b85",
+    "business_id": "dev_006",
+    "question": "Tháng 6/25, tháng 7/25 hay tháng 8/25, tháng nào dthu cao nhất?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_d721d81da2d5",
+    "business_id": "dev_006",
+    "question": "Tới hết ngày 28/12/2025, anh xem giúp em tổng tiền khách còn nợ ở các đơn đã đặt quá 7 ngày là bao nhiêu ạ?",
+    "as_of_date": "2025-12-28"
+  },
+  {
+    "id": "q_d76d6563e547",
+    "business_id": "dev_006",
+    "question": "11/25 tiem lai gop bao nhieu z?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_d770b2c75598",
+    "business_id": "dev_006",
+    "question": "Biosubtyl-II hộp 25 gói T11/2025: tổng gói nhập trừ tổng gói bán?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_d8706faef72f",
+    "business_id": "dev_006",
+    "question": "Hqua bán được nhiêu tiền z?",
+    "as_of_date": "2026-06-18"
+  },
+  {
+    "id": "q_e5fc1ce4c0a1",
+    "business_id": "dev_006",
+    "question": "hom nay doanh thu cua hang bao nhieu?",
+    "as_of_date": "2025-07-06"
+  },
+  {
+    "id": "q_e97f2c304dc0",
+    "business_id": "dev_006",
+    "question": "3-2026 nhom ho cam cum chiem may phan tram tong doanh thu?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_ee2df6a3e957",
+    "business_id": "dev_006",
+    "question": "tíh tới ngày 8/5/2026, 3 khách nợ nhìu nhứt là ai, từg ngừi kòn nợ bnhiu giùm nhoa",
+    "as_of_date": "2026-05-08"
+  },
+  {
+    "id": "q_f1c0ff1d2330",
+    "business_id": "dev_006",
+    "question": "Hết ngày 08/08/2026, hàng tồn trong kho tính giá vốn là bao nhiêu tiền?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_f20f4f3ec923",
+    "business_id": "dev_006",
+    "question": "5-2025 tiệm bán ra bnhiu viên Panadol 500mg hộp 10 vỉ x 12 viên?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_f264ab49a2c8",
+    "business_id": "dev_006",
+    "question": "Nature's Bounty Vitamin E 400 IU chai 30 viên T5/2026 bán được mấy chai?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_f823bf8a8442",
+    "business_id": "dev_006",
+    "question": "Doanh thu T10/2025 được bao nhiêu?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_f9182884552a",
+    "business_id": "dev_006",
+    "question": "Tien hang nhap vo thang nay tong la bao nhieu z?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_f9912ee059c9",
+    "business_id": "dev_006",
+    "question": "Th6/2026 các đơn nhân viên Võ Trung Hoa bán cộng lại được bnhiu tiền hàng?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_f9f2c930f630",
+    "business_id": "dev_006",
+    "question": "7 ngày gần nhất cửa hàng bán được mấy đơn?",
+    "as_of_date": "2026-03-23"
+  },
+  {
+    "id": "q_fa1084dc1d3f",
+    "business_id": "dev_006",
+    "question": "Bà bầu dùng Acemuc Kids 200mg hộp 30 gói được không?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_fb409424a396",
+    "business_id": "dev_006",
+    "question": "nè mik hỏi xíu, hiện kòn bn lô chua ban het mà hạn dùng rơi zô 120 ngay toi",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_fbaf2023cfb6",
+    "business_id": "dev_006",
+    "question": "Thang 6 nam 2025 nhap ve bnhiu vien Tiffy Dey hop 25 vi x 4 vien?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_fbe115817066",
+    "business_id": "dev_006",
+    "question": "Tính tới ngày 16/06/2025, còn bnhiu khách thiếu tiền tiệm z?",
+    "as_of_date": "2025-06-16"
+  },
+  {
+    "id": "q_fc8cdf9ab156",
+    "business_id": "dev_006",
+    "question": "Tháng 10 năm 2025 có mấy đơn tiền hàng từ 280.000đ trở lên vậy?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_ff354156a3c4",
+    "business_id": "dev_006",
+    "question": "Dthu nhóm khách sỉ chiếm mấy % tổng dthu tháng 6/26?",
+    "as_of_date": "2026-08-08"
+  },
+  {
+    "id": "q_ffd749264313",
+    "business_id": "dev_006",
+    "question": "Doanh thu tháng 9/2025 so dới tháng trước lên hay xuống bao nhiêu % dậy?",
+    "as_of_date": "2026-08-08"
+  }
+]

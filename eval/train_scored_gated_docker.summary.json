@@ -1,0 +1,10 @@
+{
+  "n": 3000,
+  "abstain": 2668,
+  "correct": 291,
+  "wrong_value": 41,
+  "answered": 332,
+  "net": 250,
+  "accuracy": 0.097,
+  "pa_1000": 0.0833
+}

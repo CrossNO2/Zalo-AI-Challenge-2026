@@ -1,0 +1,39 @@
+# ==============================================================================
+# DATAMATE — PHASE U-R1 DEPENDENCY LOCK PROPOSAL
+# Target: Qwen3.5-4B QLoRA Training on Windows 11 x64 (RTX 3050 Laptop GPU 6GB)
+# Resolver Verification: pip install --dry-run PASSED (Code 0)
+# ==============================================================================
+
+# ------------------------------------------------------------------------------
+# OPTION B: RECOMMENDED PRODUCTION-GRADE LOCK (PyPI Release)
+# ------------------------------------------------------------------------------
+# Core PyTorch Framework (Pre-installed via index: https://download.pytorch.org/whl/cu124)
+torch==2.5.1+cu124
+torchvision==0.20.1+cu124
+torchaudio==2.5.1+cu124
+
+# Hugging Face Ecosystem & Model Architecture Support
+transformers==5.22.1
+tokenizers==0.23.3
+safetensors==0.8.0
+huggingface-hub==2.4.0
+
+# Quantization & Fine-Tuning
+bitsandbytes==0.45.2
+peft==0.14.0
+accelerate==1.4.0
+datasets==3.3.0
+trl==0.15.2
+
+# ------------------------------------------------------------------------------
+# OPTION A: ALTERNATE DEV COMMIT LOCK (Git Main)
+# ------------------------------------------------------------------------------
+# transformers @ git+https://github.com/huggingface/transformers@f90e93c4f83974f634860e246cdfd2c68666d605
+# tokenizers==0.23.3
+# safetensors==0.8.0
+# huggingface-hub==2.4.0
+# bitsandbytes==0.45.2
+# peft==0.14.0
+# accelerate==1.4.0
+# datasets==3.3.0
+# trl==0.15.2

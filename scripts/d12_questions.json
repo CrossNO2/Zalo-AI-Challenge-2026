@@ -1,0 +1,302 @@
+[
+  {
+    "id": "q_027f5441831d",
+    "business_id": "dev_012",
+    "question": "Tháng 8/2025 thợ Đoàn Bảo Phúc lãnh bao nhiêu tiền huê hồng?",
+    "as_of_date": "2026-08-31"
+  },
+  {
+    "id": "q_05cde771f4c3",
+    "business_id": "dev_012",
+    "question": "Th2/2026 không tính xe quay lại bảo hành, bình quân 1 phiếu sửa hết bnhiu tiền?",
+    "as_of_date": "2026-08-31"
+  },
+  {
+    "id": "q_06b7f437fcc4",
+    "business_id": "dev_012",
+    "question": "Tho Dam Lan An thang nay lam duoc tong bao nhieu tien roi?",
+    "as_of_date": "2026-08-31"
+  },
+  {
+    "id": "q_07e2508ad671",
+    "business_id": "dev_012",
+    "question": "check jum, shop mik thang nay bn chiec SH Mode khac nhau zo sua hen",
+    "as_of_date": "2026-08-31"
+  },
+  {
+    "id": "q_1205eaa6091a",
+    "business_id": "dev_012",
+    "question": "Doanh thu T8/2025 so thang lien truoc, cao hay thap hon bao nhieu % nhi?",
+    "as_of_date": "2026-08-31"
+  },
+  {
+    "id": "q_1c0046277ff9",
+    "business_id": "dev_012",
+    "question": "Bảng hoa hồng thợ th7/2026, ai nhiều tiền thì xếp lên trên nghe.",
+    "as_of_date": "2026-08-31"
+  },
+  {
+    "id": "q_20b7bbf203c7",
+    "business_id": "dev_012",
+    "question": "Hoa hồng từng thợ th 3/26, cho bảng xếp tiền giảm dần nghe?",
+    "as_of_date": "2026-08-31"
+  },
+  {
+    "id": "q_2536e243a16c",
+    "business_id": "dev_012",
+    "question": "Quý 2/2026 tổng dthu bnhiu rứa?",
+    "as_of_date": "2026-08-31"
+  },
+  {
+    "id": "q_2e00e336cad2",
+    "business_id": "dev_012",
+    "question": "Tháng ni đếm phiếu sửa xe được mấy phiếu?",
+    "as_of_date": "2026-08-31"
+  },
+  {
+    "id": "q_31cad30c7e96",
+    "business_id": "dev_012",
+    "question": "Tổng dthu tháng 2/26 là bnhiu hè?",
+    "as_of_date": "2026-08-31"
+  },
+  {
+    "id": "q_32733a8ce625",
+    "business_id": "dev_012",
+    "question": "10/2025 dòng xe mô đem lại nhiều tiền sửa nhất?",
+    "as_of_date": "2026-08-31"
+  },
+  {
+    "id": "q_33cb3a334a80",
+    "business_id": "dev_012",
+    "question": "Tháng 8/2025 thợ Hà Loan Đạt mần được bao nhiêu lượt xe?",
+    "as_of_date": "2026-08-31"
+  },
+  {
+    "id": "q_34a5b4766a27",
+    "business_id": "dev_012",
+    "question": "Phiếu có thu tiền tháng 8 năm 2025 trung bình 1 phiếu bao nhiêu tiền hè?",
+    "as_of_date": "2026-08-31"
+  },
+  {
+    "id": "q_35b891c4eebe",
+    "business_id": "dev_012",
+    "question": "Trong tháng 3/2026, ai là thợ nhiệt tình nhất?",
+    "as_of_date": "2026-08-31"
+  },
+  {
+    "id": "q_36edc7d2e347",
+    "business_id": "dev_012",
+    "question": "Th3/2026 thợ mô làm nhiều lựơt xe nhất?",
+    "as_of_date": "2026-08-31"
+  },
+  {
+    "id": "q_3da612131082",
+    "business_id": "dev_012",
+    "question": "Th2/2026 thợ mô hoa hồng cao nhất?",
+    "as_of_date": "2026-08-31"
+  },
+  {
+    "id": "q_3e6a7564332d",
+    "business_id": "dev_012",
+    "question": "Ngày nào trong tháng 10 năm 2025 tiệm bán được nhiều tiền nhất?",
+    "as_of_date": "2026-08-31"
+  },
+  {
+    "id": "q_4067c5f50ef7",
+    "business_id": "dev_012",
+    "question": "Th2/2026 tiệm lên bnhiu phiếu sửa xe?",
+    "as_of_date": "2026-08-31"
+  },
+  {
+    "id": "q_40a6843b2c37",
+    "business_id": "dev_012",
+    "question": "Tong tien ban hang hom qua?",
+    "as_of_date": "2025-11-06"
+  },
+  {
+    "id": "q_4375c623b7c7",
+    "business_id": "dev_012",
+    "question": "Trong tháng 1, ngày mà tiệm bán ra nhiều tiền nhất là ngày nào nhỉ?",
+    "as_of_date": "2026-08-31"
+  },
+  {
+    "id": "q_4d15340145ad",
+    "business_id": "dev_012",
+    "question": "T8/2026 ngay nao ban duoc nhieu tien nhat?",
+    "as_of_date": "2026-08-31"
+  },
+  {
+    "id": "q_4e280a1755de",
+    "business_id": "dev_012",
+    "question": "Lượt xe sửa điện tháng 8/25 bnhiu?",
+    "as_of_date": "2026-08-31"
+  },
+  {
+    "id": "q_508b7320c153",
+    "business_id": "dev_012",
+    "question": "Trong quý 3 năm 2025, doanh thu của cửa hàng được bao nhiêu tiền?",
+    "as_of_date": "2026-08-31"
+  },
+  {
+    "id": "q_569dcd86abb4",
+    "business_id": "dev_012",
+    "question": "Th3/2026 trung bình mỗi thứ Tư tiệm xửa mấy nượt xe?",
+    "as_of_date": "2026-08-31"
+  },
+  {
+    "id": "q_5ec7806c7f29",
+    "business_id": "dev_012",
+    "question": "Trong tháng 1/2026, bao nhiêu xe Air Blade khác nhau vào tiệm?",
+    "as_of_date": "2026-08-31"
+  },
+  {
+    "id": "q_6b5bd6d88cc7",
+    "business_id": "dev_012",
+    "question": "Quý 4/2025 phiếu bảo hành chiếm bnhiu % số phiếu thu tiền rứa?",
+    "as_of_date": "2026-08-31"
+  },
+  {
+    "id": "q_78126a171991",
+    "business_id": "dev_012",
+    "question": "Doanh thu bữa ni của tiệm được bao nhiêu?",
+    "as_of_date": "2025-10-17"
+  },
+  {
+    "id": "q_79b2abb21862",
+    "business_id": "dev_012",
+    "question": "Hôm qua tiệm thu về bao nhiêu doanh thu?",
+    "as_of_date": "2025-10-05"
+  },
+  {
+    "id": "q_7de8d58e315c",
+    "business_id": "dev_012",
+    "question": "Tháng 9/2025 tiệm thay dầu láp cho bao nhiêu lượt xe?",
+    "as_of_date": "2026-08-31"
+  },
+  {
+    "id": "q_7f91e434b0fc",
+    "business_id": "dev_012",
+    "question": "Tháng 10 năm 2025 có mấy chiếc xe vô sửa từ 2 lần trở lênn?",
+    "as_of_date": "2026-08-31"
+  },
+  {
+    "id": "q_82711851c76a",
+    "business_id": "dev_012",
+    "question": "Tháng 5 năm 2026 thợ Đoàn Bảo Phúc sửa được nhiêu lượt xe hè?",
+    "as_of_date": "2026-08-31"
+  },
+  {
+    "id": "q_8ce765944937",
+    "business_id": "dev_012",
+    "question": "ê, kac ngay thứ 3 thang nay trung binh 1 ngay kó bnhiu luot xe zô shop mik z nè 📊",
+    "as_of_date": "2026-08-31"
+  },
+  {
+    "id": "q_99f979b5d0b4",
+    "business_id": "dev_012",
+    "question": "So với tháng trước đó, 7/2026 dthu lên hay xuống mấy %?",
+    "as_of_date": "2026-08-31"
+  },
+  {
+    "id": "q_9f2824253517",
+    "business_id": "dev_012",
+    "question": "xem júp mik nha, tháng này thợ Đàm Lan An làm đc mí phiếu sửa xe hen",
+    "as_of_date": "2026-08-31"
+  },
+  {
+    "id": "q_a225dc12182c",
+    "business_id": "dev_012",
+    "question": "Trong tháng 9/2025, ai là thợ chăm chỉ nhất?",
+    "as_of_date": "2026-08-31"
+  },
+  {
+    "id": "q_ad512cd0cb75",
+    "business_id": "dev_012",
+    "question": "3/26 thợ mô làm ra nhiều tiền nhất rứa?",
+    "as_of_date": "2026-08-31"
+  },
+  {
+    "id": "q_b127103da0d2",
+    "business_id": "dev_012",
+    "question": "Luong Chi Duc thang 4/26 ban tong cong bnhiu tien?",
+    "as_of_date": "2026-08-31"
+  },
+  {
+    "id": "q_b3059f66db30",
+    "business_id": "dev_012",
+    "question": "Thợ nhận nhiều phiếu sửa nhất tháng ni là ai rứa?",
+    "as_of_date": "2026-08-31"
+  },
+  {
+    "id": "q_b342fe1e1211",
+    "business_id": "dev_012",
+    "question": "Th4/2026 thợ nào làm ra dthu cao nhất?",
+    "as_of_date": "2026-08-31"
+  },
+  {
+    "id": "q_b6d750b9ba50",
+    "business_id": "dev_012",
+    "question": "Có bao nhiêu chiếc xe Wave Alpha được mang tới sửa tháng 12/2025, mỗi xe tính một lần?",
+    "as_of_date": "2026-08-31"
+  },
+  {
+    "id": "q_c3158f13ca1c",
+    "business_id": "dev_012",
+    "question": "Th9/2025 đến hết th11/2025 tiệm có bnhiu xe khách quen, tức xe vô sửa từ 2 lần trở lên z?",
+    "as_of_date": "2026-08-31"
+  },
+  {
+    "id": "q_c38425d8aec8",
+    "business_id": "dev_012",
+    "question": "Tháng ni bnhiu phiếu sửa có vá ruột xe rứa?",
+    "as_of_date": "2026-08-31"
+  },
+  {
+    "id": "q_c69505022fd3",
+    "business_id": "dev_012",
+    "question": "e ơi cko a xin cái bảng tien hoa hồng kua mọi thợ th11/2025 nha, xep tu cao xuong thap",
+    "as_of_date": "2026-08-31"
+  },
+  {
+    "id": "q_c803650fe803",
+    "business_id": "dev_012",
+    "question": "Quý 2/2026 bnhiu nượt xe quay lại bảo hành?",
+    "as_of_date": "2026-08-31"
+  },
+  {
+    "id": "q_d3b768308def",
+    "business_id": "dev_012",
+    "question": "Doanh thu tháng 4/2026 tăng dảm bao nhiêu % xo với tháng liền trước?",
+    "as_of_date": "2026-08-31"
+  },
+  {
+    "id": "q_e4fd11ebbadf",
+    "business_id": "dev_012",
+    "question": "Th5/2026 dthu cũa tiệm ra bao nhiêu rứa?",
+    "as_of_date": "2026-08-31"
+  },
+  {
+    "id": "q_eb606434a18e",
+    "business_id": "dev_012",
+    "question": "08/2026 tiệm nhận mấy phiếu bảo hành rứa?",
+    "as_of_date": "2026-08-31"
+  },
+  {
+    "id": "q_ec8d9cfa0f6b",
+    "business_id": "dev_012",
+    "question": "Tính bình quân 1 phiếu thu tiền th1/2026 được nhiêu rứa?",
+    "as_of_date": "2026-08-31"
+  },
+  {
+    "id": "q_f3a93a869037",
+    "business_id": "dev_012",
+    "question": "7-2026 tien hang cac phieu tho Ha Loan Dat lam cong lai bnhiu?",
+    "as_of_date": "2026-08-31"
+  },
+  {
+    "id": "q_f9c80cc2d330",
+    "business_id": "dev_012",
+    "question": "Tháng 11/25 tiệm bán tổng cộng đươcj bnhiu tiền?",
+    "as_of_date": "2026-08-31"
+  }
+]

@@ -1,0 +1,93 @@
+{
+  "audit_metadata": {
+    "timestamp": "2026-11-02T11:52:32.989653",
+    "auditor_role": "Principal ML Engineer & Independent Dataset Auditor",
+    "dataset_file": "data/ml/golden_dataset_approved.jsonl",
+    "total_samples": 516
+  },
+  "provenance_mechanics": {
+    "generator_script": "src/dataset/golden_pipeline.py",
+    "algorithm_type": "Deterministic Heuristic Keyword & Regex Pattern Matching",
+    "data_sources": [
+      "train/train/questions.jsonl (Question text, as_of_date, business_id)",
+      "train/train/answers.jsonl (ans_type only: used as guard condition)"
+    ],
+    "use_of_official_answers": {
+      "type_guard_used": true,
+      "answer_value_used_in_plan": false,
+      "explanation": "golden_pipeline.py requires ans.get('type') == 'percent'/'number'/'unanswerable'/'string'/'list' to fire rules. It does not inspect the numerical value."
+    },
+    "answer_alignment_reality": {
+      "type_level_alignment": "100.0% (516/516 match target_type == ans.type)",
+      "numerical_execution_alignment": "0.0% PROVEN (Semantic engine src/engine/ is EMPTY. Execution verification has never been performed)."
+    },
+    "rulebook_traceability_reality": {
+      "nature": "Template-level hardcoded evidence references per pattern.",
+      "dynamic_per_sample_audit": false
+    },
+    "human_review_reality": {
+      "human_reviewed_count": 0,
+      "human_reviewed_percentage": 0.0
+    }
+  },
+  "audit_findings": {
+    "overall_summary": {
+      "correct_samples": 450,
+      "correct_percentage": 87.21,
+      "incorrect_samples": 66,
+      "incorrect_percentage": 12.79
+    },
+    "intent_breakdown": {
+      "METRIC_AGGREGATE": {
+        "total": 368,
+        "correct": 319,
+        "incorrect": 49,
+        "accuracy_pct": 86.68
+      },
+      "GROUP_BY_RANKING": {
+        "total": 33,
+        "correct": 30,
+        "incorrect": 3,
+        "accuracy_pct": 90.91
+      },
+      "CUMULATIVE_STATUS": {
+        "total": 22,
+        "correct": 8,
+        "incorrect": 14,
+        "accuracy_pct": 36.36
+      },
+      "PERIOD_COMPARISON": {
+        "total": 23,
+        "correct": 23,
+        "incorrect": 0,
+        "accuracy_pct": 100.0
+      },
+      "UNANSWERABLE": {
+        "total": 70,
+        "correct": 70,
+        "incorrect": 0,
+        "accuracy_pct": 100.0
+      }
+    },
+    "defect_taxonomy": {
+      "WRONG_METRIC_CUSTOMER_COUNT_AS_BALANCE": 10,
+      "WRONG_METRIC_DAY_COUNT_AS_REVENUE": 7,
+      "MISSING_PRODUCT_FILTER": 10,
+      "MISSING_SHIFT_FILTER": 4,
+      "MISSING_CUSTOMER_GROUP_FILTER": 13,
+      "WRONG_METRIC_ORDER_COUNT_AS_REVENUE": 7,
+      "WRONG_RANKING_DIMENSION": 3,
+      "MISSING_DEBT_AGING_FILTER": 4,
+      "MISSING_THRESHOLD_FILTER": 8
+    }
+  },
+  "circular_validation_analysis": {
+    "risk_level": "CRITICAL",
+    "mechanism": "The validator (tier1_schema, tier2_context) only validates structural schema and basic bounds (regex, date range). Because golden_pipeline.py was tailored to produce plans conforming to these bounds, passing validation was circular. The validator cannot detect that a question about shifts, ingredient filters, or customer counts was stripped of its semantic constraints."
+  },
+  "remediation_recommendations": {
+    "immediate_action": "Quarantine the 67 defective samples or repair their filters before using them in SFT.",
+    "clean_baseline_count": 450,
+    "readiness_verdict": "CONDITIONALLY_READY (449 clean samples can serve as SFT baseline after filtering out the 67 defective samples)."
+  }
+}

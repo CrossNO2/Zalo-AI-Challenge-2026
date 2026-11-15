@@ -1,0 +1,60 @@
+{
+  "raw_train_questions": {
+    "file": "train/train/questions.jsonl",
+    "sha256": "b258ebd978a6d51b3b0b431b26926f958e56522beeb7da2984fea8333e21cec1"
+  },
+  "raw_train_answers": {
+    "file": "train/train/answers.jsonl",
+    "sha256": "0b5fe9d13edf5fae306bda9cafaf699c06b639846c8e1d9e41c39a86d1160b3d"
+  },
+  "QUESTION_MINING_REPORT.md": {
+    "path": "reports/v4_0_question_mining/QUESTION_MINING_REPORT.md",
+    "sha256": "f0db102df65c00b2b3915497db448d4b0df00a47e6241c0e00c1bb0727f9afcc",
+    "bytes": 10905
+  },
+  "question_frames.jsonl": {
+    "path": "reports/v4_0_question_mining/question_frames.jsonl",
+    "sha256": "0fce5da59ea167a5df8f376074117f599d789bf91ba76948838ea83975602129",
+    "bytes": 1893878
+  },
+  "template_catalog.json": {
+    "path": "reports/v4_0_question_mining/template_catalog.json",
+    "sha256": "d3c06eabcad76f1c4165a7b8fccefad1f98d453b3a19cc92b2391c5d9eb42a9f",
+    "bytes": 20549
+  },
+  "template_distribution.csv": {
+    "path": "reports/v4_0_question_mining/template_distribution.csv",
+    "sha256": "4cda0200db009c168c578136c3499abce26aa65b1683860e5d902bc4805de3e0",
+    "bytes": 2786
+  },
+  "store_template_distribution.csv": {
+    "path": "reports/v4_0_question_mining/store_template_distribution.csv",
+    "sha256": "935a40230a65edb8539aba844a5940887a8daee0fcf4c2f8757fb9bf65474dba",
+    "bytes": 20099
+  },
+  "answer_type_distribution.csv": {
+    "path": "reports/v4_0_question_mining/answer_type_distribution.csv",
+    "sha256": "14eb8aeadb375aedd89727b007e220ab9ae881f79b54d661218d75bfd6893d8a",
+    "bytes": 430
+  },
+  "unclassified_questions.csv": {
+    "path": "reports/v4_0_question_mining/unclassified_questions.csv",
+    "sha256": "227c961b7557ea6380de98eb1569607b928c52e13025db1efb93dbc9ce040578",
+    "bytes": 57582
+  },
+  "ambiguous_questions.csv": {
+    "path": "reports/v4_0_question_mining/ambiguous_questions.csv",
+    "sha256": "8559430b1d67ef1e385b13bd09a8a4b7c99dc47a30a4fed17129aebb9e8290b9",
+    "bytes": 14848
+  },
+  "top_10_template_priorities.csv": {
+    "path": "reports/v4_0_question_mining/top_10_template_priorities.csv",
+    "sha256": "c75f6e41eac295989eb42804d9142c5cfce63130f833356e2ccc3cc45699c67a",
+    "bytes": 1842
+  },
+  "DATASET_INTEGRITY_REPORT.md": {
+    "path": "reports/v4_0_question_mining/DATASET_INTEGRITY_REPORT.md",
+    "sha256": "52816a506880308648b6234a4cdf1ec3da64e853a9976aa8a08f5f65ae3b8908",
+    "bytes": 3282
+  }
+}

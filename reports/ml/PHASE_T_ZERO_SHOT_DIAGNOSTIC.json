@@ -1,0 +1,464 @@
+{
+  "no_thinking_default_prompt": {
+    "description": "enable_thinking=False with original Phase Q8 prompt",
+    "total_samples": 10,
+    "json_valid_rate": 100.0,
+    "schema_valid_rate": 0.0,
+    "intent_accuracy": 0.0,
+    "avg_latency_sec": 6.51,
+    "avg_tokens_per_sec": 28.3,
+    "samples": [
+      {
+        "id": "bench_01_rev",
+        "category": "gross_revenue",
+        "latency_sec": 5.265,
+        "finish_reason": "stop",
+        "tokens": {
+          "completion_tokens": 152,
+          "prompt_tokens": 118,
+          "total_tokens": 270,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "tokens_per_sec": 28.9,
+        "reasoning_len": 0,
+        "json_valid": true,
+        "schema_valid": false,
+        "context_valid": false,
+        "intent_match": false,
+        "val_status": "INVALID_SCHEMA",
+        "raw_output_snippet": "{\n  \"query_type\": \"SELECT\",\n  \"table_name\": \"sales\",\n  \"columns\": [\n    \"revenue\"\n  ],\n  \"filters\": [\n    {\n      \"column\": \"store_id\",\n      \"operator\": \"=\",\n      \"value\": \"biz_107\"\n    },\n    {\n      \"column\": \"as_of_date\",\n      \"operator\": \"=\",\n      \"value\": \"2025-07-21\"\n    }\n  ],\n  \"aggregat"
+      },
+      {
+        "id": "bench_02_rev",
+        "category": "gross_revenue",
+        "latency_sec": 6.003,
+        "finish_reason": "stop",
+        "tokens": {
+          "completion_tokens": 173,
+          "prompt_tokens": 123,
+          "total_tokens": 296,
+          "prompt_tokens_details": {
+            "cached_tokens": 63
+          }
+        },
+        "tokens_per_sec": 28.8,
+        "reasoning_len": 0,
+        "json_valid": true,
+        "schema_valid": false,
+        "context_valid": false,
+        "intent_match": false,
+        "val_status": "INVALID_SCHEMA",
+        "raw_output_snippet": "{\n  \"query_type\": \"aggregation\",\n  \"table\": \"sales\",\n  \"aggregation_function\": \"SUM\",\n  \"aggregation_column\": \"revenue\",\n  \"filter_conditions\": [\n    {\n      \"column\": \"store_id\",\n      \"operator\": \"=\",\n      \"value\": \"biz_105\"\n    },\n    {\n      \"column\": \"transaction_date\",\n      \"operator\": \"BETW"
+      },
+      {
+        "id": "bench_03_canc",
+        "category": "cancellation_rate",
+        "latency_sec": 11.035,
+        "finish_reason": "stop",
+        "tokens": {
+          "completion_tokens": 323,
+          "prompt_tokens": 127,
+          "total_tokens": 450,
+          "prompt_tokens_details": {
+            "cached_tokens": 63
+          }
+        },
+        "tokens_per_sec": 29.3,
+        "reasoning_len": 0,
+        "json_valid": true,
+        "schema_valid": false,
+        "context_valid": false,
+        "intent_match": false,
+        "val_status": "INVALID_SCHEMA",
+        "raw_output_snippet": "{\n  \"query_type\": \"aggregation\",\n  \"table\": \"orders\",\n  \"filters\": [\n    {\n      \"column\": \"store_code\",\n      \"operator\": \"=\",\n      \"value\": \"biz_118\"\n    },\n    {\n      \"column\": \"order_status\",\n      \"operator\": \"=\",\n      \"value\": \"cancelled\"\n    },\n    {\n      \"column\": \"order_date\",\n      \"op"
+      },
+      {
+        "id": "bench_04_canc",
+        "category": "cancellation_rate",
+        "latency_sec": 9.033,
+        "finish_reason": "stop",
+        "tokens": {
+          "completion_tokens": 264,
+          "prompt_tokens": 126,
+          "total_tokens": 390,
+          "prompt_tokens_details": {
+            "cached_tokens": 63
+          }
+        },
+        "tokens_per_sec": 29.2,
+        "reasoning_len": 0,
+        "json_valid": true,
+        "schema_valid": false,
+        "context_valid": false,
+        "intent_match": false,
+        "val_status": "INVALID_SCHEMA",
+        "raw_output_snippet": "{\n  \"query_type\": \"aggregation\",\n  \"table\": \"orders\",\n  \"filters\": [\n    {\n      \"column\": \"store_id\",\n      \"operator\": \"=\",\n      \"value\": \"biz_122\"\n    },\n    {\n      \"column\": \"status\",\n      \"operator\": \"=\",\n      \"value\": \"cancelled\"\n    },\n    {\n      \"column\": \"order_date\",\n      \"operator\":"
+      },
+      {
+        "id": "bench_05_qty",
+        "category": "quantity_sold",
+        "latency_sec": 6.78,
+        "finish_reason": "stop",
+        "tokens": {
+          "completion_tokens": 196,
+          "prompt_tokens": 129,
+          "total_tokens": 325,
+          "prompt_tokens_details": {
+            "cached_tokens": 63
+          }
+        },
+        "tokens_per_sec": 28.9,
+        "reasoning_len": 0,
+        "json_valid": true,
+        "schema_valid": false,
+        "context_valid": false,
+        "intent_match": false,
+        "val_status": "INVALID_SCHEMA",
+        "raw_output_snippet": "{\n  \"query_type\": \"aggregation\",\n  \"table\": \"sales_transactions\",\n  \"filters\": [\n    {\n      \"column\": \"store_id\",\n      \"operator\": \"=\",\n      \"value\": \"biz_116\"\n    },\n    {\n      \"column\": \"transaction_date\",\n      \"operator\": \">=\",\n      \"value\": \"2025-03-01\"\n    },\n    {\n      \"column\": \"transa"
+      },
+      {
+        "id": "bench_06_qty",
+        "category": "quantity_sold",
+        "latency_sec": 5.305,
+        "finish_reason": "stop",
+        "tokens": {
+          "completion_tokens": 152,
+          "prompt_tokens": 118,
+          "total_tokens": 270,
+          "prompt_tokens_details": {
+            "cached_tokens": 63
+          }
+        },
+        "tokens_per_sec": 28.7,
+        "reasoning_len": 0,
+        "json_valid": true,
+        "schema_valid": false,
+        "context_valid": false,
+        "intent_match": false,
+        "val_status": "INVALID_SCHEMA",
+        "raw_output_snippet": "{\n  \"query_type\": \"SELECT\",\n  \"table_name\": \"sales\",\n  \"columns\": [\n    \"quantity_sold\"\n  ],\n  \"filters\": [\n    {\n      \"column\": \"store_code\",\n      \"operator\": \"=\",\n      \"value\": \"biz_102\"\n    },\n    {\n      \"column\": \"as_of_date\",\n      \"operator\": \"=\",\n      \"value\": \"2025-03-11\"\n    }\n  ],\n  \""
+      },
+      {
+        "id": "bench_07_rank",
+        "category": "ranking",
+        "latency_sec": 4.988,
+        "finish_reason": "stop",
+        "tokens": {
+          "completion_tokens": 142,
+          "prompt_tokens": 128,
+          "total_tokens": 270,
+          "prompt_tokens_details": {
+            "cached_tokens": 63
+          }
+        },
+        "tokens_per_sec": 28.5,
+        "reasoning_len": 0,
+        "json_valid": true,
+        "schema_valid": false,
+        "context_valid": false,
+        "intent_match": false,
+        "val_status": "INVALID_SCHEMA",
+        "raw_output_snippet": "{\n  \"query_type\": \"top_n\",\n  \"table\": \"sales\",\n  \"filters\": {\n    \"store_code\": \"biz_123\",\n    \"as_of_date\": \"2026-06-28\"\n  },\n  \"aggregation\": {\n    \"metric\": \"quantity_sold\",\n    \"operation\": \"sum\"\n  },\n  \"grouping\": {\n    \"field\": \"product_id\"\n  },\n  \"ordering\": {\n    \"field\": \"quantity_sold\",\n  "
+      },
+      {
+        "id": "bench_08_rank",
+        "category": "ranking",
+        "latency_sec": 4.665,
+        "finish_reason": "stop",
+        "tokens": {
+          "completion_tokens": 126,
+          "prompt_tokens": 129,
+          "total_tokens": 255,
+          "prompt_tokens_details": {
+            "cached_tokens": 63
+          }
+        },
+        "tokens_per_sec": 27.0,
+        "reasoning_len": 0,
+        "json_valid": true,
+        "schema_valid": false,
+        "context_valid": false,
+        "intent_match": false,
+        "val_status": "INVALID_SCHEMA",
+        "raw_output_snippet": "{\n  \"query_type\": \"top_n\",\n  \"entity\": \"customer\",\n  \"metric\": \"total_spent\",\n  \"filter\": {\n    \"store_id\": \"biz_125\",\n    \"date_range\": {\n      \"start_date\": \"2025-06-01\",\n      \"end_date\": \"2025-06-30\",\n      \"as_of_date\": \"2025-07-01\"\n    }\n  },\n  \"limit\": 3\n}"
+      },
+      {
+        "id": "bench_09_unans",
+        "category": "unanswerable",
+        "latency_sec": 3.562,
+        "finish_reason": "stop",
+        "tokens": {
+          "completion_tokens": 89,
+          "prompt_tokens": 120,
+          "total_tokens": 209,
+          "prompt_tokens_details": {
+            "cached_tokens": 63
+          }
+        },
+        "tokens_per_sec": 25.0,
+        "reasoning_len": 0,
+        "json_valid": true,
+        "schema_valid": false,
+        "context_valid": false,
+        "intent_match": false,
+        "val_status": "INVALID_SCHEMA",
+        "raw_output_snippet": "{\n  \"query_type\": \"forecast\",\n  \"entity\": \"store\",\n  \"entity_id\": \"biz_118\",\n  \"metric\": \"revenue\",\n  \"time_dimension\": \"date\",\n  \"target_date\": \"2025-05-02\",\n  \"as_of_date\": \"2025-05-01\"\n}"
+      },
+      {
+        "id": "bench_10_unans",
+        "category": "unanswerable",
+        "latency_sec": 8.425,
+        "finish_reason": "stop",
+        "tokens": {
+          "completion_tokens": 239,
+          "prompt_tokens": 119,
+          "total_tokens": 358,
+          "prompt_tokens_details": {
+            "cached_tokens": 63
+          }
+        },
+        "tokens_per_sec": 28.4,
+        "reasoning_len": 0,
+        "json_valid": true,
+        "schema_valid": false,
+        "context_valid": false,
+        "intent_match": false,
+        "val_status": "INVALID_SCHEMA",
+        "raw_output_snippet": "{\n  \"query_type\": \"SELECT_TOP\",\n  \"table_name\": \"sales_transactions\",\n  \"filter_conditions\": [\n    {\n      \"column\": \"store_code\",\n      \"operator\": \"=\",\n      \"value\": \"biz_121\"\n    },\n    {\n      \"column\": \"location\",\n      \"operator\": \"=\",\n      \"value\": \"Đà Nẵng\"\n    },\n    {\n      \"column\": \"as"
+      }
+    ]
+  },
+  "no_thinking_contract_prompt": {
+    "description": "enable_thinking=False with explicit schema field prompt",
+    "total_samples": 10,
+    "json_valid_rate": 100.0,
+    "schema_valid_rate": 0.0,
+    "intent_accuracy": 60.0,
+    "avg_latency_sec": 4.3,
+    "avg_tokens_per_sec": 28.4,
+    "samples": [
+      {
+        "id": "bench_01_rev",
+        "category": "gross_revenue",
+        "latency_sec": 4.627,
+        "finish_reason": "stop",
+        "tokens": {
+          "completion_tokens": 125,
+          "prompt_tokens": 263,
+          "total_tokens": 388,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "tokens_per_sec": 27.0,
+        "reasoning_len": 0,
+        "json_valid": true,
+        "schema_valid": false,
+        "context_valid": false,
+        "intent_match": true,
+        "val_status": "INVALID_SCHEMA",
+        "raw_output_snippet": "{\n  \"target_type\": \"single_value\",\n  \"intent\": \"METRIC_AGGREGATE\",\n  \"target_metric\": \"gross_revenue\",\n  \"business_id\": \"biz_107\",\n  \"time_window\": {\n    \"type\": \"RELATIVE_POINT\",\n    \"start_date\": \"2025-07-20\",\n    \"end_date\": \"2025-07-20\",\n    \"anchor_date\": \"2025-07-21\"\n  }\n}"
+      },
+      {
+        "id": "bench_02_rev",
+        "category": "gross_revenue",
+        "latency_sec": 4.371,
+        "finish_reason": "stop",
+        "tokens": {
+          "completion_tokens": 125,
+          "prompt_tokens": 268,
+          "total_tokens": 393,
+          "prompt_tokens_details": {
+            "cached_tokens": 208
+          }
+        },
+        "tokens_per_sec": 28.6,
+        "reasoning_len": 0,
+        "json_valid": true,
+        "schema_valid": false,
+        "context_valid": false,
+        "intent_match": true,
+        "val_status": "INVALID_SCHEMA",
+        "raw_output_snippet": "{\n  \"target_type\": \"single_value\",\n  \"intent\": \"METRIC_AGGREGATE\",\n  \"target_metric\": \"gross_revenue\",\n  \"business_id\": \"biz_105\",\n  \"time_window\": {\n    \"type\": \"MONTH_TO_DATE\",\n    \"start_date\": \"2025-05-01\",\n    \"end_date\": \"2025-05-31\",\n    \"anchor_date\": \"2025-06-01\"\n  }\n}"
+      },
+      {
+        "id": "bench_03_canc",
+        "category": "cancellation_rate",
+        "latency_sec": 4.339,
+        "finish_reason": "stop",
+        "tokens": {
+          "completion_tokens": 124,
+          "prompt_tokens": 272,
+          "total_tokens": 396,
+          "prompt_tokens_details": {
+            "cached_tokens": 208
+          }
+        },
+        "tokens_per_sec": 28.6,
+        "reasoning_len": 0,
+        "json_valid": true,
+        "schema_valid": false,
+        "context_valid": false,
+        "intent_match": false,
+        "val_status": "INVALID_SCHEMA",
+        "raw_output_snippet": "{\n  \"target_type\": \"single_value\",\n  \"intent\": \"PERIOD_COMPARISON\",\n  \"target_metric\": \"cancellation_rate\",\n  \"business_id\": \"biz_118\",\n  \"time_window\": {\n    \"type\": \"MONTH_TO_DATE\",\n    \"start_date\": \"2025-04-01\",\n    \"end_date\": \"2025-04-30\",\n    \"anchor_date\": \"2025-05-01\"\n  }\n}"
+      },
+      {
+        "id": "bench_04_canc",
+        "category": "cancellation_rate",
+        "latency_sec": 4.338,
+        "finish_reason": "stop",
+        "tokens": {
+          "completion_tokens": 124,
+          "prompt_tokens": 271,
+          "total_tokens": 395,
+          "prompt_tokens_details": {
+            "cached_tokens": 208
+          }
+        },
+        "tokens_per_sec": 28.6,
+        "reasoning_len": 0,
+        "json_valid": true,
+        "schema_valid": false,
+        "context_valid": false,
+        "intent_match": false,
+        "val_status": "INVALID_SCHEMA",
+        "raw_output_snippet": "{\n  \"target_type\": \"single_value\",\n  \"intent\": \"PERIOD_COMPARISON\",\n  \"target_metric\": \"cancellation_rate\",\n  \"business_id\": \"biz_122\",\n  \"time_window\": {\n    \"type\": \"MONTH_TO_DATE\",\n    \"start_date\": \"2026-03-01\",\n    \"end_date\": \"2026-03-31\",\n    \"anchor_date\": \"2026-03-31\"\n  }\n}"
+      },
+      {
+        "id": "bench_05_qty",
+        "category": "quantity_sold",
+        "latency_sec": 4.367,
+        "finish_reason": "stop",
+        "tokens": {
+          "completion_tokens": 124,
+          "prompt_tokens": 274,
+          "total_tokens": 398,
+          "prompt_tokens_details": {
+            "cached_tokens": 208
+          }
+        },
+        "tokens_per_sec": 28.4,
+        "reasoning_len": 0,
+        "json_valid": true,
+        "schema_valid": false,
+        "context_valid": false,
+        "intent_match": true,
+        "val_status": "INVALID_SCHEMA",
+        "raw_output_snippet": "{\n  \"target_type\": \"single_value\",\n  \"intent\": \"METRIC_AGGREGATE\",\n  \"target_metric\": \"quantity_sold\",\n  \"business_id\": \"biz_116\",\n  \"time_window\": {\n    \"type\": \"FIXED_RANGE\",\n    \"start_date\": \"2025-03-01\",\n    \"end_date\": \"2025-03-31\",\n    \"anchor_date\": \"2025-04-01\"\n  }\n}"
+      },
+      {
+        "id": "bench_06_qty",
+        "category": "quantity_sold",
+        "latency_sec": 4.408,
+        "finish_reason": "stop",
+        "tokens": {
+          "completion_tokens": 124,
+          "prompt_tokens": 263,
+          "total_tokens": 387,
+          "prompt_tokens_details": {
+            "cached_tokens": 208
+          }
+        },
+        "tokens_per_sec": 28.1,
+        "reasoning_len": 0,
+        "json_valid": true,
+        "schema_valid": false,
+        "context_valid": false,
+        "intent_match": true,
+        "val_status": "INVALID_SCHEMA",
+        "raw_output_snippet": "{\n  \"target_type\": \"single_value\",\n  \"intent\": \"METRIC_AGGREGATE\",\n  \"target_metric\": \"quantity_sold\",\n  \"business_id\": \"biz_102\",\n  \"time_window\": {\n    \"type\": \"RELATIVE_POINT\",\n    \"start_date\": \"2025-03-10\",\n    \"end_date\": \"2025-03-10\",\n    \"anchor_date\": \"2025-03-11\"\n  }\n}"
+      },
+      {
+        "id": "bench_07_rank",
+        "category": "ranking",
+        "latency_sec": 4.345,
+        "finish_reason": "stop",
+        "tokens": {
+          "completion_tokens": 123,
+          "prompt_tokens": 273,
+          "total_tokens": 396,
+          "prompt_tokens_details": {
+            "cached_tokens": 208
+          }
+        },
+        "tokens_per_sec": 28.3,
+        "reasoning_len": 0,
+        "json_valid": true,
+        "schema_valid": false,
+        "context_valid": false,
+        "intent_match": true,
+        "val_status": "INVALID_SCHEMA",
+        "raw_output_snippet": "{\n  \"target_type\": \"grouped_data\",\n  \"intent\": \"GROUP_BY_RANKING\",\n  \"target_metric\": \"quantity_sold\",\n  \"business_id\": \"biz_123\",\n  \"time_window\": {\n    \"type\": \"MONTH_TO_DATE\",\n    \"start_date\": \"2025-06-01\",\n    \"end_date\": \"2025-06-30\",\n    \"anchor_date\": \"2026-06-28\"\n  }\n}"
+      },
+      {
+        "id": "bench_08_rank",
+        "category": "ranking",
+        "latency_sec": 4.321,
+        "finish_reason": "stop",
+        "tokens": {
+          "completion_tokens": 124,
+          "prompt_tokens": 274,
+          "total_tokens": 398,
+          "prompt_tokens_details": {
+            "cached_tokens": 208
+          }
+        },
+        "tokens_per_sec": 28.7,
+        "reasoning_len": 0,
+        "json_valid": true,
+        "schema_valid": false,
+        "context_valid": false,
+        "intent_match": true,
+        "val_status": "INVALID_SCHEMA",
+        "raw_output_snippet": "{\n  \"target_type\": \"grouped_data\",\n  \"intent\": \"GROUP_BY_RANKING\",\n  \"target_metric\": \"spend_amount\",\n  \"business_id\": \"biz_125\",\n  \"time_window\": {\n    \"type\": \"MONTH_TO_DATE\",\n    \"start_date\": \"2025-06-01\",\n    \"end_date\": \"2025-06-30\",\n    \"anchor_date\": \"2025-07-01\"\n  }\n}"
+      },
+      {
+        "id": "bench_09_unans",
+        "category": "unanswerable",
+        "latency_sec": 3.676,
+        "finish_reason": "stop",
+        "tokens": {
+          "completion_tokens": 105,
+          "prompt_tokens": 265,
+          "total_tokens": 370,
+          "prompt_tokens_details": {
+            "cached_tokens": 208
+          }
+        },
+        "tokens_per_sec": 28.6,
+        "reasoning_len": 0,
+        "json_valid": true,
+        "schema_valid": false,
+        "context_valid": false,
+        "intent_match": false,
+        "val_status": "INVALID_SCHEMA",
+        "raw_output_snippet": "{\n  \"target_type\": \"single_value\",\n  \"intent\": \"METRIC_AGGREGATE\",\n  \"target_metric\": \"gross_revenue\",\n  \"business_id\": \"biz_118\",\n  \"time_window\": {\n    \"type\": \"RELATIVE_POINT\",\n    \"start_date\": null,\n    \"end_date\": null,\n    \"anchor_date\": \"2025-05-01\"\n  }\n}"
+      },
+      {
+        "id": "bench_10_unans",
+        "category": "unanswerable",
+        "latency_sec": 4.219,
+        "finish_reason": "stop",
+        "tokens": {
+          "completion_tokens": 122,
+          "prompt_tokens": 264,
+          "total_tokens": 386,
+          "prompt_tokens_details": {
+            "cached_tokens": 208
+          }
+        },
+        "tokens_per_sec": 28.9,
+        "reasoning_len": 0,
+        "json_valid": true,
+        "schema_valid": false,
+        "context_valid": false,
+        "intent_match": false,
+        "val_status": "INVALID_SCHEMA",
+        "raw_output_snippet": "{\n  \"target_type\": \"single_value\",\n  \"intent\": \"GROUP_BY_RANKING\",\n  \"target_metric\": \"quantity_sold\",\n  \"business_id\": \"biz_121\",\n  \"time_window\": {\n    \"type\": \"RELATIVE_POINT\",\n    \"start_date\": \"2025-04-18\",\n    \"end_date\": \"2025-04-18\",\n    \"anchor_date\": \"2025-04-18\"\n  }\n}"
+      }
+    ]
+  }
+}

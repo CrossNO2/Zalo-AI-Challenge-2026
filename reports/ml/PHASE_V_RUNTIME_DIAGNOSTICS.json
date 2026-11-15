@@ -1,0 +1,58 @@
+{
+  "phase": "V",
+  "project": "DataMate — Zalo AI Challenge",
+  "diagnostic_timestamp_iso8601": "2026-11-02T14:32:20+07:00",
+  "python_environment": {
+    "executable": "D:\\Github\\Zalo AI Challenge\\.venv_qwen35\\Scripts\\python.exe",
+    "version": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "pip_check_status": "No broken requirements found (Exit Code 0)"
+  },
+  "pytorch_cuda": {
+    "torch_version": "2.6.0+cu124",
+    "torch_cuda_version": "12.4",
+    "cuda_available": true,
+    "device_name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+    "compute_capability": [8, 6],
+    "ampere_sm86_supported": true
+  },
+  "transformers_runtime": {
+    "version": "5.22.1",
+    "is_torch_available": true,
+    "qwen3_5_architecture_recognized": true,
+    "qwen3_5_class_name": "Qwen3_5ForConditionalGeneration",
+    "auto_config_mapping_has_qwen3_5": true
+  },
+  "peft_runtime": {
+    "version": "0.21.2",
+    "lora_config_available": true,
+    "task_type_causal_lm_available": true,
+    "get_peft_model_available": true
+  },
+  "bitsandbytes_runtime": {
+    "version": "0.45.2",
+    "cuda_backend_available": true,
+    "linear4bit_importable": true,
+    "paged_adamw_8bit_available": true
+  },
+  "accelerate_runtime": {
+    "version": "1.4.0",
+    "dispatch_model_available": true,
+    "set_module_tensor_to_device_available": true
+  },
+  "tokenizers_runtime": {
+    "version": "0.23.3",
+    "engine": "CPython ABI3 Windows x64"
+  },
+  "safetensors_runtime": {
+    "version": "0.8.0",
+    "zero_copy_deserialization_available": true
+  },
+  "safety_attestation": {
+    "model_weights_downloaded": false,
+    "forward_backward_executed": false,
+    "optimizer_step_executed": false,
+    "dataset_modified": false,
+    "main_venv_touched": false
+  },
+  "final_verdict": "CORE_ENV_INSTALLED_RUNTIME_IMPORT_PASS"
+}

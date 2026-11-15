@@ -1,0 +1,24 @@
+{
+  "business_id": "dev_006",
+  "profiled_timestamp": "2026-11-03T21:23:51.424735",
+  "tables": {},
+  "primary_order_table": "pos.sqlite::don_hang",
+  "primary_item_detail_table": "pos.sqlite::chi_tiet_don",
+  "canonical_columns": {
+    "order_id": "MaHoaDon",
+    "date": "ThoiGianLap",
+    "revenue": "TongTienHang",
+    "status": "TinhTrang",
+    "item_name": "TenGoi",
+    "item_quantity": null,
+    "item_amount": null
+  },
+  "status_filters": {
+    "active_statuses": [],
+    "cancel_statuses": [
+      "cancelled"
+    ]
+  },
+  "summary_row_rules": [],
+  "deduplication_policy": "DROP_EXACT_DUPLICATES_IF_TECHNICAL_EXPORT_OVERLAP"
+}

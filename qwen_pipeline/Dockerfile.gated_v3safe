@@ -1,0 +1,4 @@
+﻿FROM datamate-gated-v2
+
+COPY qwen_pipeline/predict_hybrid.py /app/qwen_pipeline/predict_hybrid.py
+COPY qwen_pipeline/gate_config.json /app/qwen_pipeline/gate_config.json

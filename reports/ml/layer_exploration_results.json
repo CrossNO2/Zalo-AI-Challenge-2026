@@ -1,0 +1,46 @@
+[
+  {
+    "n_gpu_layers": 16,
+    "loaded_successfully": true,
+    "load_time_sec": 3.03,
+    "vram_used_mb": 2643,
+    "vram_free_mb": 3359,
+    "vram_peak_mb": 2645,
+    "system_ram_used_mb": 13690.0,
+    "oom_occurred": false,
+    "gen_tokens_sec": 13.86
+  },
+  {
+    "n_gpu_layers": 24,
+    "loaded_successfully": true,
+    "load_time_sec": 3.04,
+    "vram_used_mb": 3617,
+    "vram_free_mb": 2385,
+    "vram_peak_mb": 3619,
+    "system_ram_used_mb": 13711.6,
+    "oom_occurred": false,
+    "gen_tokens_sec": 18.8
+  },
+  {
+    "n_gpu_layers": 28,
+    "loaded_successfully": true,
+    "load_time_sec": 3.07,
+    "vram_used_mb": 4105,
+    "vram_free_mb": 1897,
+    "vram_peak_mb": 4107,
+    "system_ram_used_mb": 13709.1,
+    "oom_occurred": false,
+    "gen_tokens_sec": 22.31
+  },
+  {
+    "n_gpu_layers": 32,
+    "loaded_successfully": true,
+    "load_time_sec": 3.05,
+    "vram_used_mb": 4579,
+    "vram_free_mb": 1423,
+    "vram_peak_mb": 4581,
+    "system_ram_used_mb": 13761.7,
+    "oom_occurred": false,
+    "gen_tokens_sec": 27.59
+  }
+]

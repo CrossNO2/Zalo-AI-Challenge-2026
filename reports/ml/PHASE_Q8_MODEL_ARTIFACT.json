@@ -1,0 +1,48 @@
+{
+  "artifact_name": "Qwen3.5-4B-Q8_0.gguf",
+  "provenance": {
+    "huggingface_repo": "unsloth/Qwen3.5-4B-GGUF",
+    "commit_hash": "e87f176479d0855a907a41277aca2f8ee7a09523",
+    "source_url": "https://huggingface.co/unsloth/Qwen3.5-4B-GGUF/resolve/e87f176479d0855a907a41277aca2f8ee7a09523/Qwen3.5-4B-Q8_0.gguf",
+    "download_date": "2026-11-02",
+    "local_path": "models/qwen35_4b_q8/Qwen3.5-4B-Q8_0.gguf"
+  },
+  "file_integrity": {
+    "file_size_bytes": 4482403488,
+    "file_size_gib": 4.174567371606827,
+    "file_size_gb": 4.482403488,
+    "sha256": "10cc391b403021dd11c614679d2fd92f611c3681d29e29651b717316965d61e1",
+    "is_sharded": false,
+    "parts_count": 1
+  },
+  "model_architecture": {
+    "base_model": "Qwen/Qwen3.5-4B",
+    "parameter_count": "4B",
+    "quantization_type": "Q8_0",
+    "quantization_bits": 8,
+    "total_layers": 32,
+    "context_window_native": 32768,
+    "context_window_benchmark": 2048,
+    "architecture_features": [
+      "Gated DeltaNet linear attention",
+      "Full attention hybrid layers",
+      "SwiGLU feed-forward networks",
+      "RoPE positional embeddings"
+    ],
+    "multimodal_vision_projector": {
+      "required_for_text_inference": false,
+      "projector_in_repo": "mmproj-Qwen3.5-4B-f16.gguf",
+      "status": "NOT_REQUIRED (DataMate operates on pure textual business questions)"
+    }
+  },
+  "runtime_backend": {
+    "engine": "llama.cpp",
+    "version": "b12032",
+    "commit": "dde879bc4",
+    "binary_type": "Official Standalone Windows Release (cuda-12.4)",
+    "local_backend_dir": "tools/llama_cpp_b12032",
+    "venv_isolation": "STRICT_ISOLATION (0 packages installed or modified in project .venv)",
+    "cuda_support": "Verified (CUDA 12.4, Device 0: NVIDIA GeForce RTX 3050 6GB Laptop GPU)"
+  },
+  "verification_status": "VERIFIED"
+}

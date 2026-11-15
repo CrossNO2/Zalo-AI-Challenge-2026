@@ -1,0 +1,380 @@
+[
+  {
+    "id": "q_0594583b3d46",
+    "business_id": "dev_014",
+    "question": "Đến hết hôm nay, các hợp đồng trả góp còn lại bao nhiêu tiền chưa góp, tính cả kỳ chưa tới hạn?",
+    "as_of_date": "2025-10-18"
+  },
+  {
+    "id": "q_0b854610073b",
+    "business_id": "dev_014",
+    "question": "9/2025 cộng các khoản tiền thu máy cũ trừ vào đơn, hết nhiêu tiền z?",
+    "as_of_date": "2026-09-30"
+  },
+  {
+    "id": "q_0d23cc65cc7a",
+    "business_id": "dev_014",
+    "question": "So với cùng kỳ tháng trước, doanh thu từ đầu tháng này đến hết hôm nay tăng hay giảm bao nhiêu %?",
+    "as_of_date": "2025-11-08"
+  },
+  {
+    "id": "q_1019063a351e",
+    "business_id": "dev_014",
+    "question": "Tổng tiền thu máy cũ của khách 02/2026?",
+    "as_of_date": "2026-09-30"
+  },
+  {
+    "id": "q_101a2b744e56",
+    "business_id": "dev_014",
+    "question": "Hết hnay, khách Tạ Dũng Long góp tới hạn mấy kỳ rồi, tính luôn kỳ hạn hôm nay nha?",
+    "as_of_date": "2026-09-19"
+  },
+  {
+    "id": "q_16852a1ac5f7",
+    "business_id": "dev_014",
+    "question": "Den ngay 13/03/2026 co may khach tra gop con no ky gop qua han?",
+    "as_of_date": "2026-03-13"
+  },
+  {
+    "id": "q_220b5f8bc174",
+    "business_id": "dev_014",
+    "question": "ad oi th3/2026 tien ban shop mik cao hay thap hon thang trc do bnhiu %",
+    "as_of_date": "2026-09-30"
+  },
+  {
+    "id": "q_25af2ef67065",
+    "business_id": "dev_014",
+    "question": "Quý 3/2026 lượt bảo hành so với số máy bán đc chiếm bnhiu %?",
+    "as_of_date": "2026-09-30"
+  },
+  {
+    "id": "q_2710e38fa0d6",
+    "business_id": "dev_014",
+    "question": "Tháng 2/2026 mặt hàng Cốc sạc nhanh 25W Samsung thu về bao nhiêu tiền?",
+    "as_of_date": "2026-09-30"
+  },
+  {
+    "id": "q_2f8852d2a6bc",
+    "business_id": "dev_014",
+    "question": "Từ 1/1 đến hết hnay dthu năm nay đc bnhiu?",
+    "as_of_date": "2026-03-23"
+  },
+  {
+    "id": "q_31dad3219917",
+    "business_id": "dev_014",
+    "question": "Năm nay tính tới hôm nay bán được tổng cộng bao nhiêu tiền?",
+    "as_of_date": "2026-02-20"
+  },
+  {
+    "id": "q_32b653051a42",
+    "business_id": "dev_014",
+    "question": "Máy cũ 8/25 bán đc mấy chiếc vậy?",
+    "as_of_date": "2026-09-30"
+  },
+  {
+    "id": "q_338d0179f66d",
+    "business_id": "dev_014",
+    "question": "nè, hết ngày 8/2/2026 shop mik kó mí ngừi trả góp kòn kỳ quá hạn chưa đóng",
+    "as_of_date": "2026-02-08"
+  },
+  {
+    "id": "q_3751b6361499",
+    "business_id": "dev_014",
+    "question": "Trong tháng 5/2026, bao nhiêu đơn có tiền hàng đạt 340.000 đồng trở lên?",
+    "as_of_date": "2026-09-30"
+  },
+  {
+    "id": "q_3a9665052018",
+    "business_id": "dev_014",
+    "question": "Đơn có thu lại máy cũ 4-2026 chiếm mấy % tổng đơn?",
+    "as_of_date": "2026-09-30"
+  },
+  {
+    "id": "q_3ac94b30991c",
+    "business_id": "dev_014",
+    "question": "Th4/2026 máy mới chiếm mấy % tiền bán máy?",
+    "as_of_date": "2026-09-30"
+  },
+  {
+    "id": "q_3fb7bbc8ec8a",
+    "business_id": "dev_014",
+    "question": "Th8/2025 bán được bao nhiêu máy không tính phụ kiện?",
+    "as_of_date": "2026-09-30"
+  },
+  {
+    "id": "q_408c2137f088",
+    "business_id": "dev_014",
+    "question": "02/2026 mặt hàng nào lời nhiều nhất z?",
+    "as_of_date": "2026-09-30"
+  },
+  {
+    "id": "q_4162fa76a222",
+    "business_id": "dev_014",
+    "question": "iPhone 13 th này bán đc mấy chiếc rồi?",
+    "as_of_date": "2026-09-30"
+  },
+  {
+    "id": "q_435a38fb843b",
+    "business_id": "dev_014",
+    "question": "Đến hết hôm nay, khách Ông Hiếu Anh còn thiếu bao nhiêu tiền góp, tính cả kỳ chưa tới hạn?",
+    "as_of_date": "2026-03-13"
+  },
+  {
+    "id": "q_473593cb045c",
+    "business_id": "dev_014",
+    "question": "Quy 1/2026, 3 dong may nao ban duoc nhieu may nhat, xep tu nhieu den it?",
+    "as_of_date": "2026-09-30"
+  },
+  {
+    "id": "q_4b82c6814a0d",
+    "business_id": "dev_014",
+    "question": "Bỏ phụ kiện ra thì dthu máy mới th này chiếm bnhiu % tổng dthu máy?",
+    "as_of_date": "2026-09-30"
+  },
+  {
+    "id": "q_4c24acd737a8",
+    "business_id": "dev_014",
+    "question": "Đơn bán 02/2026, trừ tiền bớt với tiền máy cũ thu lại rồi, khách phải trả tổng cộng bao nhiêu vậy?",
+    "as_of_date": "2026-09-30"
+  },
+  {
+    "id": "q_4e1c4ca89508",
+    "business_id": "dev_014",
+    "question": "Dịp Tết Nguyên đán 2026 mặt hàng chi bán chạy nhất rứa?",
+    "as_of_date": "2026-09-30"
+  },
+  {
+    "id": "q_5176249df658",
+    "business_id": "dev_014",
+    "question": "Doanh thu trung bình trên một đơn tuần trước là bao nhiêu?",
+    "as_of_date": "2026-02-03"
+  },
+  {
+    "id": "q_51b4d4e4e063",
+    "business_id": "dev_014",
+    "question": "Hết ngày hôm nay, tổng số tiền góp khách chưa trả, kể cả các kỳ chưa tới hạn, là bao nhiêu?",
+    "as_of_date": "2025-09-30"
+  },
+  {
+    "id": "q_527c4e439966",
+    "business_id": "dev_014",
+    "question": "Tại ngày 02/09/2026 có bnhiu khách quá hạn góp z?",
+    "as_of_date": "2026-09-02"
+  },
+  {
+    "id": "q_5a9e0b8dce13",
+    "business_id": "dev_014",
+    "question": "Quý 1/2026 tiệm nhận bảo hành bnhiu lượt máy hả?",
+    "as_of_date": "2026-09-30"
+  },
+  {
+    "id": "q_5c0acaa8786b",
+    "business_id": "dev_014",
+    "question": "Đến hết hôm nay, khách Ngô Nam Ngân còn thiếu bao nhiêu tiền góp, tính cả kỳ chưa tới hạn?",
+    "as_of_date": "2026-08-01"
+  },
+  {
+    "id": "q_603c21ebef86",
+    "business_id": "dev_014",
+    "question": "Th này bnhiu % đh có thu máy cũ của khách z?",
+    "as_of_date": "2026-09-30"
+  },
+  {
+    "id": "q_6a138cfe1257",
+    "business_id": "dev_014",
+    "question": "Th8/2025 dthu tăng hay giãm mấy % so với tháng trước đó?",
+    "as_of_date": "2026-09-30"
+  },
+  {
+    "id": "q_6d42e3d7b79b",
+    "business_id": "dev_014",
+    "question": "Den het ngay 01/06/2026, khach con chua dong bao nhieu tien thuoc cac ky gop da qua han?",
+    "as_of_date": "2026-06-01"
+  },
+  {
+    "id": "q_733500e5c7a7",
+    "business_id": "dev_014",
+    "question": "Ngày 01/12/2025 Cáp Type-C sang Lightning 1m tăng giá từ 150.000đ lên 157.500đ. Số cái bán được trong 14 ngày kể từ ngày đó so với 14 ngày trước đó thay đổi bao nhiêu %?",
+    "as_of_date": "2026-09-30"
+  },
+  {
+    "id": "q_763243ad81fd",
+    "business_id": "dev_014",
+    "question": "thang 12/25 cac don ban ra tru tien bot va tien may cu thu lai thi khach phai tra tong cong bao nhieu",
+    "as_of_date": "2026-09-30"
+  },
+  {
+    "id": "q_7826ef06d11c",
+    "business_id": "dev_014",
+    "question": "Top 3 dòng máy bán nhiều máy nhất th1/2026, xếp từ cao xuống thấp giúp mình?",
+    "as_of_date": "2026-09-30"
+  },
+  {
+    "id": "q_78b9ca050ca1",
+    "business_id": "dev_014",
+    "question": "Th này khách phải trả tiệm tổng cộng bnhiu, xau khi trừ tiền bớt và tiền thu máy cũ?",
+    "as_of_date": "2026-09-30"
+  },
+  {
+    "id": "q_792e1070baaf",
+    "business_id": "dev_014",
+    "question": "T10/2025 máy Samsung chiếm bnhiu % tổng số máy bán ra?",
+    "as_of_date": "2026-09-30"
+  },
+  {
+    "id": "q_7c6452fd1c4b",
+    "business_id": "dev_014",
+    "question": "Tiem co bao nhieu khach o duong Nguyen Van Linh?",
+    "as_of_date": "2026-09-30"
+  },
+  {
+    "id": "q_7c8c12f20aa2",
+    "business_id": "dev_014",
+    "question": "Máy bán ra tháng 8/2025, tới hnay có bao nhiêu máy đã mang lại bảo hành rồi?",
+    "as_of_date": "2025-10-01"
+  },
+  {
+    "id": "q_7cba4252429f",
+    "business_id": "dev_014",
+    "question": "Trung bình mỗi đơn tuần trước mang về bao nhiêu doanh thu?",
+    "as_of_date": "2026-07-21"
+  },
+  {
+    "id": "q_86a32a09633a",
+    "business_id": "dev_014",
+    "question": "8-2025 cộng tiền thu máy cũ của khách được bnhiu?",
+    "as_of_date": "2026-09-30"
+  },
+  {
+    "id": "q_8e44f654589f",
+    "business_id": "dev_014",
+    "question": "Tới bữa ni khách Triệu Thu Trang tới hạn mấy kỳ góp rồi, tính cả kỳ hạn đúng bữa ni?",
+    "as_of_date": "2026-08-03"
+  },
+  {
+    "id": "q_8e50e264d157",
+    "business_id": "dev_014",
+    "question": "Th này ko tính phụ kiện, trung bình 1 máy đt bán đc bnhiu tiền?",
+    "as_of_date": "2026-09-30"
+  },
+  {
+    "id": "q_917d6af4418e",
+    "business_id": "dev_014",
+    "question": "e ơi check jùm, quý 2/2026 bên mik dòng máy nào kó nhìu lượt bảo hành nhứt á 🤔",
+    "as_of_date": "2026-09-30"
+  },
+  {
+    "id": "q_94f634ace6b1",
+    "business_id": "dev_014",
+    "question": "08/2025 tinh tien khach phai tra sau khi tru bot va tien may cu thu lai, binh quan mot don la may dong?",
+    "as_of_date": "2026-09-30"
+  },
+  {
+    "id": "q_9c2c85d9330d",
+    "business_id": "dev_014",
+    "question": "So với 17 ngày ngay trước Tết, doanh thu dịp Tết 2026 thay đổi bao nhiêu phần trăm?",
+    "as_of_date": "2026-09-30"
+  },
+  {
+    "id": "q_a883b37bc197",
+    "business_id": "dev_014",
+    "question": "Quý 4/2025 có mấy lượt khách đem máy tới bảo hành z?",
+    "as_of_date": "2026-09-30"
+  },
+  {
+    "id": "q_a8d7ce013c6d",
+    "business_id": "dev_014",
+    "question": "Hết ngày 26/11/2025 tiền chậm góp của khách trả góp tổng cộng bnhiu?",
+    "as_of_date": "2025-11-26"
+  },
+  {
+    "id": "q_b2eb16844a32",
+    "business_id": "dev_014",
+    "question": "Tính đến hôm nay, bao nhiêu máy bán tháng 7/2026 đã được mang tới bảo hành ít nhất một lần?",
+    "as_of_date": "2026-09-09"
+  },
+  {
+    "id": "q_b33016c0dd71",
+    "business_id": "dev_014",
+    "question": "Tính tới hôm nay, tiền góp quá hạn khách chưa trả là bao nhiêu?",
+    "as_of_date": "2025-12-15"
+  },
+  {
+    "id": "q_b6abccb6b3cb",
+    "business_id": "dev_014",
+    "question": "Th1/2026 Ốp lưng silicon iPhone bán roa tổng cộng bnhiu cái?",
+    "as_of_date": "2026-09-30"
+  },
+  {
+    "id": "q_b9aab5c81568",
+    "business_id": "dev_014",
+    "question": "Dthu th7, th8, th9/2026 lần lượt mỗi tháng bao nhiêu z?",
+    "as_of_date": "2026-09-30"
+  },
+  {
+    "id": "q_c4da058cd902",
+    "business_id": "dev_014",
+    "question": "Tháng 2/2026 trong nhóm máy mới, mặt hàng nào bán được nhiều máy nhất?",
+    "as_of_date": "2026-09-30"
+  },
+  {
+    "id": "q_d08785ea5577",
+    "business_id": "dev_014",
+    "question": "12-2025 tiem ban dien thoai, tinh ca may moi lan may cu, trung binh moi may gia bao nhieu vay?",
+    "as_of_date": "2026-09-30"
+  },
+  {
+    "id": "q_de76013dcb99",
+    "business_id": "dev_014",
+    "question": "Dthu dịp Tết âm lịch 2026 bnhiu z?",
+    "as_of_date": "2026-09-30"
+  },
+  {
+    "id": "q_e0ac213834f6",
+    "business_id": "dev_014",
+    "question": "Cho tôi hỏi 6-2026 trung bình mỗi đơn khách phải trả bao nhiêu?",
+    "as_of_date": "2026-09-30"
+  },
+  {
+    "id": "q_e2ad9e83d06a",
+    "business_id": "dev_014",
+    "question": "chị ơi, tih toi het ngay 27/9/2026 tong tien khach kòn nợ shop mik bnhiu đó ha chị",
+    "as_of_date": "2026-09-27"
+  },
+  {
+    "id": "q_e4fc0d18d409",
+    "business_id": "dev_014",
+    "question": "1-2026 bán được bao nhiêu chiếc Xiaomi Redmi Note 14?",
+    "as_of_date": "2026-09-30"
+  },
+  {
+    "id": "q_e734e6e62c7c",
+    "business_id": "dev_014",
+    "question": "Tới hôm nay, khoản trả góp của khách Lương Khoa Hoàng còn lại bao nhiêu tiền chưa góp, kể cả kỳ chưa tới hạn?",
+    "as_of_date": "2026-04-23"
+  },
+  {
+    "id": "q_f30748b72898",
+    "business_id": "dev_014",
+    "question": "8-2026 mỗi đơn khách phải trả trung bình bnhiu, đã trừ bớt và máy cũ thu lại?",
+    "as_of_date": "2026-09-30"
+  },
+  {
+    "id": "q_f37ffc2cfd0c",
+    "business_id": "dev_014",
+    "question": "Đến ngày 23/09/2026 tiền khách còn nợ chia theo tuổi nợ 0–7, 8–15 và trên 15 ngày, mỗi nhóm bnhiu?",
+    "as_of_date": "2026-09-23"
+  },
+  {
+    "id": "q_fd38dda74f47",
+    "business_id": "dev_014",
+    "question": "Tổng dthu T1/2026 đc bnhiu?",
+    "as_of_date": "2026-09-30"
+  },
+  {
+    "id": "q_ff9f21f3aa6c",
+    "business_id": "dev_014",
+    "question": "Chéc giùm tại ngày 02/06/2026 tiệm còn mấy khách có công nợ?",
+    "as_of_date": "2026-06-02"
+  }
+]

@@ -1,0 +1,25 @@
+{
+ "business_id": "dev_012",
+ "date_min": "2025-07-01",
+ "date_max": "2026-08-31",
+ "n_orders": 6078,
+ "n_lines": 6078,
+ "statuses": [
+  "unknown"
+ ],
+ "top_items": [],
+ "staff": [
+  "Đạt",
+  "Phúc",
+  "A.Phúc",
+  "a Phúc",
+  "a Đạt",
+  "a Đức",
+  "An",
+  "A.An",
+  "A.Đạt",
+  "A.Đức",
+  "a An",
+  "Đức"
+ ]
+}

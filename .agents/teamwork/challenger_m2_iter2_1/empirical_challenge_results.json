@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "total_samples": 191,
+  "train_samples": 142,
+  "val_samples": 49,
+  "execution_success_rate": 1.0,
+  "gold_match_rate": 1.0,
+  "json_parse_failures": 0,
+  "sql_field_mismatches": 0,
+  "type_field_mismatches": 0,
+  "execution_failures": 0,
+  "gold_match_failures": 0,
+  "store_leakage": [],
+  "types_distribution": {
+    "number": 151,
+    "string": 20,
+    "percent": 19,
+    "date": 1
+  },
+  "timing_stats_ms": {
+    "min": 0.22,
+    "avg": 1.74,
+    "max": 6.74
+  }
+}

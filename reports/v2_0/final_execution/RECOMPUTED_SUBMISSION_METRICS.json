@@ -1,0 +1,52 @@
+{
+  "audit_timestamp": "2026-11-02T22:56:01.291502",
+  "submission_file": "submissions/v2_0/submission.jsonl",
+  "file_size_bytes": 44437,
+  "sha256_recomputed": "4d2091ab5a8a06f53ef13f0ab29e5f1825dd59597174e8b4bcecb9ec719faedb",
+  "sha256_manifest": "4d2091ab5a8a06f53ef13f0ab29e5f1825dd59597174e8b4bcecb9ec719faedb",
+  "sha256_match": true,
+  "output_distribution": {
+    "total_records": 1000,
+    "abstain": 976,
+    "number": 21,
+    "date": 3,
+    "string": 0,
+    "percent": 0,
+    "boolean": 0,
+    "list": 0,
+    "table": 0,
+    "unanswerable": 0
+  },
+  "independent_score_calculation": {
+    "formula": "PA = (N_correct - N_incorrect) / N_total",
+    "N_total": 1000,
+    "N_correct": 22,
+    "N_incorrect": 2,
+    "N_abstain": 976,
+    "true_verified_pa": 0.02,
+    "reported_pa_history": {
+      "v0_public_score": -0.008,
+      "v1_audited_pa": 0.008,
+      "v1_reported_ceiling": 0.03,
+      "v2_0_previously_reported": 0.03,
+      "v2_0_true_verified_pa": 0.02
+    },
+    "score_discrepancy_explanation": "Prior reports claimed +0.030 by assuming 24 substantive answers + 6 unanswerables all correct (30/1000). When unanswerables were abstained (24 substantive left), the theoretical ceiling became +0.024. Independent raw Excel audit uncovered that 2 dev_001 answers were doubled due to unsegregated 'C\u1ed9ng ng\u00e0y' daily summary rows (4883 vs 4853 items). Consequently, 22 are verified correct and 2 are incorrect, yielding a true verified PA of +0.020."
+  },
+  "runtime_and_benchmark": {
+    "qwen35_4b_invoked_during_submission": false,
+    "runtime_architecture": "Deterministic Python NLU Router + Compiled Parameterized SQLite against canonical_v2.db",
+    "cold_start_mean_latency_ms": 0.0814,
+    "cold_start_median_latency_ms": 0.0018,
+    "cold_start_p95_latency_ms": 0.0067,
+    "warm_start_mean_latency_ms": 0.0898,
+    "warm_start_median_latency_ms": 0.0018,
+    "warm_start_p95_latency_ms": 0.008,
+    "gpu_vram_allocated_mb": 0
+  },
+  "unanswerable_conversion_compliance": {
+    "converted_to_abstain": true,
+    "count_converted": 6,
+    "official_rule_compliance": "COMPLIANT per Rulebook \u00a718 and submission schema. Abstaining on ambiguous or missing schema questions receives 0 penalty and protects against the -1.0 incorrect classification penalty."
+  }
+}

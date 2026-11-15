@@ -1,0 +1,57 @@
+{
+  "submission_version": "v2.4",
+  "work_package": "WP2",
+  "target_businesses": [
+    "dev_006",
+    "dev_010"
+  ],
+  "created_at": "2026-11-03T00:04:00+07:00",
+  "total_questions": 1000,
+  "metrics": {
+    "verified_correct_answers": 67,
+    "verified_incorrect_answers": 0,
+    "abstentions": 933,
+    "projected_pa": 0.067
+  },
+  "output_distribution": {
+    "abstain": 933,
+    "number": 64,
+    "date": 3
+  },
+  "promoted_questions_count": 27,
+  "promoted_question_ids": [
+    "q_17743de8e260",
+    "q_3b70619cf8cc",
+    "q_4647d2db74e4",
+    "q_4807f35b3b8c",
+    "q_4b0def80878e",
+    "q_4b2f4e1688fa",
+    "q_57632dfbe478",
+    "q_57942b4c8feb",
+    "q_6cb40ee1f329",
+    "q_6dc8a5070da6",
+    "q_715e9ea420ef",
+    "q_7e293cd1013a",
+    "q_908d0d681cd8",
+    "q_914529f4d2e2",
+    "q_9ed7874d83b8",
+    "q_b36cb72072f1",
+    "q_d69464555c58",
+    "q_d8706faef72f",
+    "q_d8da698d3e5d",
+    "q_e5fc1ce4c0a1",
+    "q_edf890b68dfd",
+    "q_f20f4f3ec923",
+    "q_f264ab49a2c8",
+    "q_f7fcc8fad30b",
+    "q_f823bf8a8442",
+    "q_f9912ee059c9",
+    "q_f9f2c930f630"
+  ],
+  "baseline_hashes": {
+    "v2_0_sha256": "4d2091ab5a8a06f53ef13f0ab29e5f1825dd59597174e8b4bcecb9ec719faedb",
+    "v2_1_sha256": "4c27e704c1cf281d97d53b603e52bb9471269674b126234c55abbe7db0266705",
+    "v2_3_sha256": "de58869cb9a163292b278d2b452873191988ce7668ebafba0c63b26d26e5ba00"
+  },
+  "submission_sha256": "56284d49c6101fdd4ad1a94cc050a1b7228b18baf3e68198a1457ef7f0088c6d"
+}

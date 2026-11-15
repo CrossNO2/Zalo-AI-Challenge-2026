@@ -1,0 +1,22 @@
+{
+  "business_id": "dev_004",
+  "profiled_timestamp": "2026-11-03T21:23:33.373061",
+  "tables": {},
+  "primary_order_table": null,
+  "primary_item_detail_table": "SoBanHang.xlsx::T01-2025",
+  "canonical_columns": {
+    "order_id": null,
+    "date": null,
+    "revenue": "Số lượng giao",
+    "status": null,
+    "item_name": "Unnamed: 1",
+    "item_quantity": null,
+    "item_amount": null
+  },
+  "status_filters": {
+    "active_statuses": [],
+    "cancel_statuses": []
+  },
+  "summary_row_rules": [],
+  "deduplication_policy": "DROP_EXACT_DUPLICATES_IF_TECHNICAL_EXPORT_OVERLAP"
+}

@@ -1,0 +1,126 @@
+{
+  "phase": "U-R3",
+  "project": "DataMate — Zalo AI Challenge",
+  "audit_timestamp_iso8601": "2026-11-02T14:21:00+07:00",
+  "target_environment": {
+    "os": "Windows 11 Home x64",
+    "cpu": "Intel Core i5-13450HX",
+    "system_ram_gb": 16.0,
+    "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU (6GB VRAM, sm_86 Ampere)",
+    "nvidia_driver_version": "596.08",
+    "python_version": "3.12.10",
+    "virtual_environment": ".venv_qwen35"
+  },
+  "core_smoke_packages": [
+    {
+      "package_name": "torch",
+      "exact_version": "2.6.0+cu124",
+      "release_source": "PyTorch Index (https://download.pytorch.org/whl/cu124)",
+      "python_compatibility": "cp312-cp312-win_amd64",
+      "dependency_constraints": "filelock, typing-extensions>=4.10.0, sympy==1.13.1, networkx, jinja2, fsspec",
+      "cuda_compatibility": "CUDA 12.4 runtime (Driver 596.08 supports CUDA <= 13.2; sm_86 Ampere supported)",
+      "status": "VERIFIED"
+    },
+    {
+      "package_name": "torchvision",
+      "exact_version": "0.21.0+cu124",
+      "release_source": "PyTorch Index (https://download.pytorch.org/whl/cu124)",
+      "python_compatibility": "cp312-cp312-win_amd64",
+      "dependency_constraints": "torch==2.6.0+cu124, numpy, pillow!=8.3.*,>=5.3.0",
+      "cuda_compatibility": "CUDA 12.4 runtime",
+      "status": "VERIFIED"
+    },
+    {
+      "package_name": "torchaudio",
+      "exact_version": "2.6.0+cu124",
+      "release_source": "PyTorch Index (https://download.pytorch.org/whl/cu124)",
+      "python_compatibility": "cp312-cp312-win_amd64",
+      "dependency_constraints": "torch==2.6.0+cu124",
+      "cuda_compatibility": "CUDA 12.4 runtime",
+      "status": "VERIFIED"
+    },
+    {
+      "package_name": "transformers",
+      "exact_version": "5.22.1",
+      "release_source": "PyPI (transformers-5.22.1-py3-none-any.whl)",
+      "python_compatibility": "Python >= 3.9",
+      "dependency_constraints": "huggingface-hub<3.0,>=1.31.0, tokenizers<0.24.0,>=0.23.1, safetensors>=0.8.0, numpy>=1.17, packaging>=20.0, pyyaml>=5.1, regex>=2025.10.22, typer, tqdm>=4.60; Runtime: torch>=2.6.0",
+      "cuda_compatibility": "PyTorch CUDA backend",
+      "status": "VERIFIED"
+    },
+    {
+      "package_name": "tokenizers",
+      "exact_version": "0.23.3",
+      "release_source": "PyPI (tokenizers-0.23.3-cp310-abi3-win_amd64.whl)",
+      "python_compatibility": "CPython ABI3 (cp310+ compatible with Python 3.12)",
+      "dependency_constraints": "huggingface-hub<3.0,>=0.16.4",
+      "cuda_compatibility": "CPU engine",
+      "status": "VERIFIED"
+    },
+    {
+      "package_name": "safetensors",
+      "exact_version": "0.8.0",
+      "release_source": "PyPI (safetensors-0.8.0-cp310-abi3-win_amd64.whl)",
+      "python_compatibility": "CPython ABI3 (cp310+ compatible with Python 3.12)",
+      "dependency_constraints": "Standard C ABI",
+      "cuda_compatibility": "Zero-copy tensor serialization",
+      "status": "VERIFIED"
+    },
+    {
+      "package_name": "huggingface-hub",
+      "exact_version": "2.4.0",
+      "release_source": "PyPI (huggingface_hub-2.4.0-py3-none-any.whl)",
+      "python_compatibility": "Python >= 3.8",
+      "dependency_constraints": "filelock>=3.10.0, fsspec>=2023.5.0, packaging>=20.9, pyyaml>=5.1, requests>=2.19.0, tqdm>=4.42.1, typing-extensions>=4.1.0",
+      "cuda_compatibility": "N/A",
+      "status": "VERIFIED"
+    },
+    {
+      "package_name": "peft",
+      "exact_version": "0.21.2",
+      "release_source": "PyPI (peft-0.21.2-py3-none-any.whl)",
+      "python_compatibility": "Python >= 3.9",
+      "dependency_constraints": "torch>=1.13.0, transformers, tqdm, accelerate>=0.21.0, safetensors, huggingface_hub>=0.25.0, numpy>=1.17, packaging>=20.0, psutil, pyyaml",
+      "cuda_compatibility": "LoRA parameter injection on CUDA tensors across 12 target modules",
+      "status": "REPORTED"
+    },
+    {
+      "package_name": "bitsandbytes",
+      "exact_version": "0.45.2",
+      "release_source": "PyPI (bitsandbytes-0.45.2-py3-none-win_amd64.whl)",
+      "python_compatibility": "Python 3.12 (Universal py3-none-win_amd64)",
+      "dependency_constraints": "torch<3,>=2.4, numpy>=1.17, packaging>=20.9",
+      "cuda_compatibility": "Bundled CUDA 12 binary (sm_86 Ampere supported). GPU runtime allocation and NF4 kernel execution pending smoke test.",
+      "status": "UNKNOWN"
+    },
+    {
+      "package_name": "accelerate",
+      "exact_version": "1.4.0",
+      "release_source": "PyPI (accelerate-1.4.0-py3-none-any.whl)",
+      "python_compatibility": "Python >= 3.9",
+      "dependency_constraints": "numpy>=1.17, packaging>=20.0, psutil, pyyaml, torch>=2.0.0, huggingface_hub>=0.21.0, safetensors>=0.4.3",
+      "cuda_compatibility": "4-bit device placement (device_map={\"\": 0}) and dispatch hooks",
+      "status": "VERIFIED"
+    }
+  ],
+  "decoupled_packages": [
+    {
+      "package_name": "trl",
+      "version": "0.15.2",
+      "exclusion_reason": "Not imported by tiny_smoke_test_qlora.py. Runtime compatibility with Transformers 5.22.1 unverified.",
+      "status": "EXCLUDED_FROM_CORE"
+    },
+    {
+      "package_name": "datasets",
+      "version": "3.3.0",
+      "exclusion_reason": "Not required for core smoke test execution. SFT data formatting handled directly.",
+      "status": "EXCLUDED_FROM_CORE"
+    }
+  ],
+  "resolver_summary": {
+    "dry_run_exit_code": 0,
+    "conflicts_count": 0,
+    "environment_mutation": false,
+    "lock_verdict": "MINIMAL_CORE_LOCK_READY"
+  }
+}

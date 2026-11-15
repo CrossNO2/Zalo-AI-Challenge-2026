@@ -1,0 +1,137 @@
+{
+  "base_n": 331,
+  "modes": {
+    "none": {
+      "folds": [
+        {
+          "fold": 0,
+          "kept": 65,
+          "veto": 0,
+          "net": 57,
+          "pa": 0.057
+        },
+        {
+          "fold": 1,
+          "kept": 77,
+          "veto": 0,
+          "net": 49,
+          "pa": 0.049
+        },
+        {
+          "fold": 2,
+          "kept": 57,
+          "veto": 0,
+          "net": 53,
+          "pa": 0.053
+        },
+        {
+          "fold": 3,
+          "kept": 57,
+          "veto": 0,
+          "net": 29,
+          "pa": 0.029
+        },
+        {
+          "fold": 4,
+          "kept": 75,
+          "veto": 0,
+          "net": 63,
+          "pa": 0.063
+        }
+      ],
+      "mean": 0.0502,
+      "kept": 331,
+      "vetoed": 0,
+      "keep_precision": 0.879154078549849,
+      "veto_precision": 0
+    },
+    "strict": {
+      "folds": [
+        {
+          "fold": 0,
+          "kept": 52,
+          "veto": 13,
+          "net": 46,
+          "pa": 0.046
+        },
+        {
+          "fold": 1,
+          "kept": 65,
+          "veto": 12,
+          "net": 37,
+          "pa": 0.037
+        },
+        {
+          "fold": 2,
+          "kept": 50,
+          "veto": 7,
+          "net": 48,
+          "pa": 0.048
+        },
+        {
+          "fold": 3,
+          "kept": 36,
+          "veto": 21,
+          "net": 10,
+          "pa": 0.01
+        },
+        {
+          "fold": 4,
+          "kept": 60,
+          "veto": 15,
+          "net": 48,
+          "pa": 0.048
+        }
+      ],
+      "mean": 0.0378,
+      "kept": 263,
+      "vetoed": 68,
+      "keep_precision": 0.8593155893536122,
+      "veto_precision": 0.9558823529411765
+    },
+    "soft": {
+      "folds": [
+        {
+          "fold": 0,
+          "kept": 61,
+          "veto": 4,
+          "net": 55,
+          "pa": 0.055
+        },
+        {
+          "fold": 1,
+          "kept": 73,
+          "veto": 4,
+          "net": 45,
+          "pa": 0.045
+        },
+        {
+          "fold": 2,
+          "kept": 55,
+          "veto": 2,
+          "net": 53,
+          "pa": 0.053
+        },
+        {
+          "fold": 3,
+          "kept": 50,
+          "veto": 7,
+          "net": 24,
+          "pa": 0.024
+        },
+        {
+          "fold": 4,
+          "kept": 72,
+          "veto": 3,
+          "net": 60,
+          "pa": 0.06
+        }
+      ],
+      "mean": 0.0474,
+      "kept": 311,
+      "vetoed": 20,
+      "keep_precision": 0.8810289389067524,
+      "veto_precision": 0.85
+    }
+  }
+}

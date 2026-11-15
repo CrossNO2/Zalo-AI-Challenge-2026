@@ -1,0 +1,200 @@
+{
+  "metadata": {
+    "timestamp": "2026-11-02T12:54:22.562673",
+    "total_golden_samples": 516,
+    "total_defective_identified": 73,
+    "phase_l_m_defective": 67,
+    "phase_m_latent_defective": 6,
+    "clean_seed_count": 443,
+    "repaired_count": 8,
+    "clean_plus_repaired_count": 451,
+    "quarantined_count": 65
+  },
+  "reconciliation_arithmetic": {
+    "equation": "516 Total = 443 Strict Clean + 8 Repaired + 65 Quarantined",
+    "original_total": 516,
+    "phase_l_m_reported_defective": 67,
+    "phase_m5_latent_defective": 6,
+    "total_defective": 73,
+    "strict_clean_seed": 443,
+    "discrepancy_explanation": "Prior reports mentioned 444 because s_q_e69a268b201f (order count with 'bao nhiu don' threshold) had not yet been deducted from the 449 set. Exactly 6 latent defects exist in the 449 set (5 shift revenue + 1 order threshold), giving 449 - 6 = 443 strictly clean samples."
+  },
+  "distributions": {
+    "original_516": {
+      "count": 516,
+      "intents": {
+        "METRIC_AGGREGATE": 368,
+        "GROUP_BY_RANKING": 33,
+        "CUMULATIVE_STATUS": 22,
+        "UNANSWERABLE": 70,
+        "PERIOD_COMPARISON": 23
+      },
+      "target_types": {
+        "number": 310,
+        "percent": 103,
+        "string": 10,
+        "unanswerable": 70,
+        "list": 23
+      },
+      "businesses": {
+        "biz_120": 14,
+        "biz_105": 23,
+        "biz_112": 21,
+        "biz_117": 15,
+        "biz_114": 8,
+        "biz_111": 13,
+        "biz_128": 21,
+        "biz_130": 25,
+        "biz_124": 18,
+        "biz_125": 8,
+        "biz_121": 30,
+        "biz_116": 18,
+        "biz_118": 24,
+        "biz_127": 19,
+        "biz_122": 22,
+        "biz_106": 23,
+        "biz_129": 16,
+        "biz_109": 13,
+        "biz_123": 15,
+        "biz_110": 11,
+        "biz_108": 24,
+        "biz_126": 8,
+        "biz_107": 7,
+        "biz_115": 21,
+        "biz_102": 26,
+        "biz_103": 27,
+        "biz_119": 19,
+        "biz_104": 15,
+        "biz_101": 5,
+        "biz_113": 7
+      }
+    },
+    "strict_clean_443": {
+      "count": 443,
+      "intents": {
+        "METRIC_AGGREGATE": 313,
+        "GROUP_BY_RANKING": 29,
+        "CUMULATIVE_STATUS": 8,
+        "UNANSWERABLE": 70,
+        "PERIOD_COMPARISON": 23
+      },
+      "target_types": {
+        "number": 241,
+        "percent": 103,
+        "string": 10,
+        "unanswerable": 70,
+        "list": 19
+      },
+      "businesses": {
+        "biz_120": 11,
+        "biz_105": 18,
+        "biz_112": 18,
+        "biz_117": 11,
+        "biz_114": 8,
+        "biz_128": 15,
+        "biz_130": 24,
+        "biz_124": 9,
+        "biz_125": 8,
+        "biz_121": 26,
+        "biz_116": 18,
+        "biz_118": 22,
+        "biz_127": 18,
+        "biz_122": 19,
+        "biz_106": 18,
+        "biz_129": 15,
+        "biz_110": 11,
+        "biz_126": 8,
+        "biz_107": 7,
+        "biz_115": 21,
+        "biz_108": 19,
+        "biz_103": 27,
+        "biz_119": 15,
+        "biz_123": 9,
+        "biz_102": 24,
+        "biz_104": 15,
+        "biz_111": 9,
+        "biz_101": 5,
+        "biz_113": 7,
+        "biz_109": 8
+      }
+    },
+    "clean_plus_repaired_451": {
+      "count": 451,
+      "intents": {
+        "METRIC_AGGREGATE": 317,
+        "GROUP_BY_RANKING": 33,
+        "CUMULATIVE_STATUS": 8,
+        "UNANSWERABLE": 70,
+        "PERIOD_COMPARISON": 23
+      },
+      "target_types": {
+        "number": 245,
+        "percent": 103,
+        "string": 10,
+        "unanswerable": 70,
+        "list": 23
+      },
+      "businesses": {
+        "biz_120": 13,
+        "biz_105": 18,
+        "biz_112": 18,
+        "biz_117": 11,
+        "biz_114": 8,
+        "biz_128": 16,
+        "biz_130": 24,
+        "biz_124": 9,
+        "biz_125": 8,
+        "biz_121": 26,
+        "biz_116": 18,
+        "biz_118": 22,
+        "biz_127": 19,
+        "biz_122": 19,
+        "biz_106": 18,
+        "biz_129": 15,
+        "biz_110": 11,
+        "biz_126": 8,
+        "biz_107": 7,
+        "biz_115": 21,
+        "biz_108": 19,
+        "biz_103": 27,
+        "biz_119": 16,
+        "biz_123": 10,
+        "biz_102": 26,
+        "biz_104": 15,
+        "biz_111": 9,
+        "biz_101": 5,
+        "biz_113": 7,
+        "biz_109": 8
+      }
+    },
+    "quarantined_65": {
+      "count": 65,
+      "intents": {
+        "CUMULATIVE_STATUS": 14,
+        "METRIC_AGGREGATE": 51
+      },
+      "target_types": {
+        "number": 65
+      },
+      "businesses": {
+        "biz_111": 4,
+        "biz_112": 3,
+        "biz_109": 5,
+        "biz_123": 5,
+        "biz_108": 5,
+        "biz_124": 9,
+        "biz_105": 5,
+        "biz_117": 4,
+        "biz_106": 5,
+        "biz_128": 5,
+        "biz_119": 3,
+        "biz_120": 1,
+        "biz_122": 3,
+        "biz_121": 4,
+        "biz_118": 2,
+        "biz_129": 1,
+        "biz_130": 1
+      }
+    }
+  }
+}

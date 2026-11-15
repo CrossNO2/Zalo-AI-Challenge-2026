@@ -1,0 +1,332 @@
+[
+ {
+  "sid": "biz_101",
+  "split": "train",
+  "pairs": 0,
+  "best": null
+ },
+ {
+  "sid": "biz_102",
+  "split": "train",
+  "pairs": 0,
+  "best": null
+ },
+ {
+  "sid": "biz_103",
+  "split": "train",
+  "pairs": 0,
+  "best": null
+ },
+ {
+  "sid": "biz_104",
+  "split": "train",
+  "pairs": 0,
+  "best": null
+ },
+ {
+  "sid": "biz_105",
+  "split": "train",
+  "pairs": 8,
+  "best": {
+   "detail": "SoBanHang_2026.xlsx|Thang 03 2026|Trị giá",
+   "header": "SoBanHang_2026.xlsx|Thang 04 2026|Trị giá",
+   "dedup": false,
+   "n": 6,
+   "exact": 0.0
+  }
+ },
+ {
+  "sid": "biz_106",
+  "split": "train",
+  "pairs": 32,
+  "best": {
+   "detail": "DanhSachHoaDonChiTiet_1.xlsx|Sheet1|Thành tiền",
+   "header": "DanhSachHoaDon.xlsx|Sheet1|Tổng tiền hàng",
+   "dedup": true,
+   "n": 60892,
+   "exact": 1.0
+  }
+ },
+ {
+  "sid": "biz_107",
+  "split": "train",
+  "pairs": 0,
+  "best": null
+ },
+ {
+  "sid": "biz_108",
+  "split": "train",
+  "pairs": 8,
+  "best": {
+   "detail": "DanhSachHoaDonChiTiet.xlsx|Sheet1|Thành tiền",
+   "header": "DanhSachHoaDon.xlsx|Sheet1|Tổng tiền hàng",
+   "dedup": false,
+   "n": 31501,
+   "exact": 1.0
+  }
+ },
+ {
+  "sid": "biz_109",
+  "split": "train",
+  "pairs": 20,
+  "best": {
+   "detail": "DanhSachHoaDonChiTiet.xlsx|Sheet1|Thành tiền",
+   "header": "DuLieuBanHang.xlsx|DanhSachHoaDon|Tổng tiền hàng",
+   "dedup": false,
+   "n": 33065,
+   "exact": 1.0
+  }
+ },
+ {
+  "sid": "biz_110",
+  "split": "train",
+  "pairs": 0,
+  "best": null
+ },
+ {
+  "sid": "biz_111",
+  "split": "train",
+  "pairs": 4,
+  "best": {
+   "detail": "chi_tiet_don.csv||T.Tiền",
+   "header": "thanh_toan.csv||Tiền",
+   "dedup": false,
+   "n": 65113,
+   "exact": 0.8934
+  }
+ },
+ {
+  "sid": "biz_112",
+  "split": "train",
+  "pairs": 0,
+  "best": null
+ },
+ {
+  "sid": "biz_113",
+  "split": "train",
+  "pairs": 0,
+  "best": null
+ },
+ {
+  "sid": "biz_114",
+  "split": "train",
+  "pairs": 0,
+  "best": null
+ },
+ {
+  "sid": "biz_115",
+  "split": "train",
+  "pairs": 0,
+  "best": null
+ },
+ {
+  "sid": "biz_116",
+  "split": "train",
+  "pairs": 0,
+  "best": null
+ },
+ {
+  "sid": "biz_117",
+  "split": "train",
+  "pairs": 0,
+  "best": null
+ },
+ {
+  "sid": "biz_118",
+  "split": "train",
+  "pairs": 0,
+  "best": null
+ },
+ {
+  "sid": "biz_119",
+  "split": "train",
+  "pairs": 152,
+  "best": {
+   "detail": "DanhSachHoaDonChiTiet.xlsx|Sheet1|Thành tiền",
+   "header": "DanhSachHoaDon.xlsx|T01-2025|Tổng tiền hàng",
+   "dedup": true,
+   "n": 2069,
+   "exact": 1.0
+  }
+ },
+ {
+  "sid": "biz_120",
+  "split": "train",
+  "pairs": 72,
+  "best": {
+   "detail": "DanhSachHoaDonChiTiet.xlsx|Sheet1|Thành tiền",
+   "header": "DanhSachHoaDon.xlsx|05.2026|Tổng tiền hàng",
+   "dedup": false,
+   "n": 3054,
+   "exact": 1.0
+  }
+ },
+ {
+  "sid": "biz_121",
+  "split": "train",
+  "pairs": 0,
+  "best": null
+ },
+ {
+  "sid": "biz_122",
+  "split": "train",
+  "pairs": 0,
+  "best": null
+ },
+ {
+  "sid": "biz_123",
+  "split": "train",
+  "pairs": 8,
+  "best": {
+   "detail": "pos.sqlite|don_hang|TongTienHang",
+   "header": "pos.sqlite|tra_hang|TienHoanTra",
+   "dedup": false,
+   "n": 273,
+   "exact": 0.304
+  }
+ },
+ {
+  "sid": "biz_124",
+  "split": "train",
+  "pairs": 0,
+  "best": null
+ },
+ {
+  "sid": "biz_125",
+  "split": "train",
+  "pairs": 0,
+  "best": null
+ },
+ {
+  "sid": "biz_126",
+  "split": "train",
+  "pairs": 0,
+  "best": null
+ },
+ {
+  "sid": "biz_127",
+  "split": "train",
+  "pairs": 0,
+  "best": null
+ },
+ {
+  "sid": "biz_128",
+  "split": "train",
+  "pairs": 144,
+  "best": {
+   "detail": "DanhSachHoaDonChiTiet.xlsx|Sheet1|Thành tiền",
+   "header": "DanhSachHoaDon.xlsx|08.2026|Tổng tiền hàng",
+   "dedup": true,
+   "n": 1690,
+   "exact": 1.0
+  }
+ },
+ {
+  "sid": "biz_129",
+  "split": "train",
+  "pairs": 0,
+  "best": null
+ },
+ {
+  "sid": "biz_130",
+  "split": "train",
+  "pairs": 0,
+  "best": null
+ },
+ {
+  "sid": "dev_001",
+  "split": "public",
+  "pairs": 0,
+  "best": null
+ },
+ {
+  "sid": "dev_002",
+  "split": "public",
+  "pairs": 0,
+  "best": null
+ },
+ {
+  "sid": "dev_003",
+  "split": "public",
+  "pairs": 0,
+  "best": null
+ },
+ {
+  "sid": "dev_004",
+  "split": "public",
+  "pairs": 0,
+  "best": null
+ },
+ {
+  "sid": "dev_005",
+  "split": "public",
+  "pairs": 0,
+  "best": null
+ },
+ {
+  "sid": "dev_006",
+  "split": "public",
+  "pairs": 8,
+  "best": {
+   "detail": "pos.sqlite|don_hang|TongTienHang",
+   "header": "pos.sqlite|tra_hang|TienHoanTra",
+   "dedup": false,
+   "n": 352,
+   "exact": 0.179
+  }
+ },
+ {
+  "sid": "dev_007",
+  "split": "public",
+  "pairs": 0,
+  "best": null
+ },
+ {
+  "sid": "dev_008",
+  "split": "public",
+  "pairs": 36,
+  "best": {
+   "detail": "ChiTietHoaDon_1.xlsx|Sheet1|Thành tiền",
+   "header": "ChiTietHoaDon_2.xlsx|Sheet1|Thành tiền",
+   "dedup": false,
+   "n": 7,
+   "exact": 0.0
+  }
+ },
+ {
+  "sid": "dev_009",
+  "split": "public",
+  "pairs": 0,
+  "best": null
+ },
+ {
+  "sid": "dev_010",
+  "split": "public",
+  "pairs": 0,
+  "best": null
+ },
+ {
+  "sid": "dev_011",
+  "split": "public",
+  "pairs": 0,
+  "best": null
+ },
+ {
+  "sid": "dev_012",
+  "split": "public",
+  "pairs": 0,
+  "best": null
+ },
+ {
+  "sid": "dev_013",
+  "split": "public",
+  "pairs": 0,
+  "best": null
+ },
+ {
+  "sid": "dev_014",
+  "split": "public",
+  "pairs": 0,
+  "best": null
+ }
+]

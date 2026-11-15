@@ -1,0 +1,174 @@
+{
+  "audit_timestamp": "2026-11-02T11:35:30.926004",
+  "ground_truth_summary": {
+    "golden_dataset_approved": {
+      "file": "data/ml/golden_dataset_approved.jsonl",
+      "exists": true,
+      "total_samples": 516,
+      "sha256": "2b06137a4d36530765c0666254e2f5be95622472007531ecb3723bf17e05edd3",
+      "intents": {
+        "METRIC_AGGREGATE": 368,
+        "GROUP_BY_RANKING": 33,
+        "CUMULATIVE_STATUS": 22,
+        "UNANSWERABLE": 70,
+        "PERIOD_COMPARISON": 23
+      },
+      "target_types": {
+        "number": 310,
+        "percent": 103,
+        "string": 10,
+        "unanswerable": 70,
+        "list": 23
+      },
+      "unique_businesses": 30,
+      "business_prefix": "biz_101 to biz_130 (30 businesses)"
+    },
+    "train_set": {
+      "file": "data/ml/train.jsonl",
+      "total_samples": 411,
+      "sha256": "f9c817ef5e9b3ca8008a527a7f501db9b45bfb55b149767ac0d40fefe30e50b8",
+      "intents": {
+        "METRIC_AGGREGATE": 294,
+        "UNANSWERABLE": 56,
+        "CUMULATIVE_STATUS": 17,
+        "GROUP_BY_RANKING": 26,
+        "PERIOD_COMPARISON": 18
+      },
+      "target_types": {
+        "number": 243,
+        "unanswerable": 56,
+        "percent": 86,
+        "list": 20,
+        "string": 6
+      }
+    },
+    "validation_set": {
+      "file": "data/ml/validation.jsonl",
+      "total_samples": 105,
+      "sha256": "c9336c2be6c9330bc49a6a4ad276bd4f6e9cf572dcc8a0719fa1966cbd2463b3",
+      "intents": {
+        "GROUP_BY_RANKING": 7,
+        "METRIC_AGGREGATE": 74,
+        "PERIOD_COMPARISON": 5,
+        "UNANSWERABLE": 14,
+        "CUMULATIVE_STATUS": 5
+      },
+      "target_types": {
+        "list": 3,
+        "number": 67,
+        "percent": 17,
+        "string": 4,
+        "unanswerable": 14
+      }
+    },
+    "train_sft": {
+      "file": "data/ml/train_sft.jsonl",
+      "total_samples": 411,
+      "sha256": "9d5c8f107aa2fa11eb0d9c00cf9f5c7e900911abadf47190477dc3ca04e03203"
+    },
+    "validation_sft": {
+      "file": "data/ml/validation_sft.jsonl",
+      "total_samples": 105,
+      "sha256": "2cc521851f36f68431c1fc8ad49b5014d8d9ed8974ec64b5ca30fc9ace7c5dcf"
+    },
+    "unresolved_samples": {
+      "file": "data/ml/unresolved_samples.jsonl",
+      "exists": false,
+      "count_on_disk": 0,
+      "theoretical_unresolved_count": 2484,
+      "explanation": "golden_pipeline.py tracks unresolved_count=2484 in memory but never executed file writing for unresolved samples."
+    }
+  },
+  "leakage_verification": {
+    "train_val_question_id_overlap": 0,
+    "public_test_leakage": 0
+  },
+  "business_id_reconciliation": {
+    "train_data_businesses": {
+      "format": "biz_XXX",
+      "count": 30,
+      "range": "biz_101 to biz_130",
+      "distribution": {
+        "biz_128": 118,
+        "biz_124": 118,
+        "biz_120": 118,
+        "biz_105": 119,
+        "biz_112": 118,
+        "biz_119": 118,
+        "biz_117": 118,
+        "biz_109": 118,
+        "biz_121": 118,
+        "biz_106": 119,
+        "biz_114": 40,
+        "biz_104": 119,
+        "biz_118": 118,
+        "biz_111": 118,
+        "biz_130": 118,
+        "biz_103": 119,
+        "biz_127": 118,
+        "biz_125": 40,
+        "biz_115": 118,
+        "biz_116": 118,
+        "biz_108": 119,
+        "biz_113": 40,
+        "biz_110": 40,
+        "biz_122": 118,
+        "biz_129": 118,
+        "biz_102": 119,
+        "biz_123": 118,
+        "biz_101": 40,
+        "biz_126": 40,
+        "biz_107": 40
+      }
+    },
+    "public_test_businesses": {
+      "format": "dev_XXX",
+      "count": 14,
+      "range": "dev_001 to dev_014",
+      "distribution": {
+        "dev_002": 41,
+        "dev_004": 96,
+        "dev_013": 57,
+        "dev_007": 60,
+        "dev_003": 129,
+        "dev_008": 99,
+        "dev_005": 87,
+        "dev_001": 87,
+        "dev_012": 50,
+        "dev_009": 21,
+        "dev_006": 111,
+        "dev_014": 63,
+        "dev_010": 59,
+        "dev_011": 40
+      }
+    },
+    "hallucinated_businesses_in_handover": {
+      "format": "CH001 to CH020",
+      "count_in_actual_dataset": 0,
+      "status": "UNGROUNDED_FABRICATION"
+    }
+  },
+  "intent_reconciliation": {
+    "schema_enum": [
+      "METRIC_AGGREGATE",
+      "GROUP_BY_RANKING",
+      "GROUP_BY_BREAKDOWN",
+      "PERIOD_COMPARISON",
+      "CUMULATIVE_STATUS",
+      "DETAIL_LOOKUP",
+      "UNANSWERABLE"
+    ],
+    "actual_golden_distribution": {
+      "METRIC_AGGREGATE": 368,
+      "GROUP_BY_RANKING": 33,
+      "CUMULATIVE_STATUS": 22,
+      "UNANSWERABLE": 70,
+      "PERIOD_COMPARISON": 23
+    },
+    "discrepancies": {
+      "PERIOD_TOTAL": "NOT in schema. In PROJECT_HANDOVER_SUMMARY.md it was hallucinated as 125 samples. In reality, these are METRIC_AGGREGATE.",
+      "METRIC_AGGREGATE": "Actual is 368 (71.32%). Omitted from Handover report table entirely.",
+      "CUMULATIVE_STATUS": "Actual is 22 (4.26%). Handover reported 246 (47.67%)."
+    }
+  }
+}

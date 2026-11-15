@@ -1,0 +1,14 @@
+{
+  "phase": "PHASE_U",
+  "audit_status": "UNEXECUTED_DUE_TO_DEPENDENCY_CONFLICT",
+  "environment": ".venv_qwen35",
+  "reason": "Installation halted due to conflicting huggingface-hub requirements between tokenizers==0.21.0 and transformers commit f90e93c4f83974f634860e246cdfd2c68666d605",
+  "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU (6GB VRAM)",
+  "planned_target_modules": [
+    "q_proj", "k_proj", "v_proj", "o_proj",
+    "gate_proj", "up_proj", "down_proj",
+    "in_proj_qkv", "in_proj_z", "in_proj_b", "in_proj_a", "out_proj"
+  ],
+  "actual_runtime_attached_modules_count": 0,
+  "actual_runtime_trainable_parameters": 0
+}

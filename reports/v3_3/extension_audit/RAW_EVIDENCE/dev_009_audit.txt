@@ -1,0 +1,8 @@
+dev_009 Raw File: D:\Github\Zalo AI Challenge\public_test\public_test\data\dev_009\danh_sach_hoa_don.csv
+Total Raw Rows: 23338
+Exact Duplicate Rows: 308
+Summary Rows: 540
+Cancelled/Return Rows: 1059
+Clean Valid Invoices: 21431
+Revenue Column: Giá trị hàng (canonical)
+TongTien Column: Present but includes post-discount order adjustments

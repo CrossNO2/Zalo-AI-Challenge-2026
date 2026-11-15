@@ -1,0 +1,32 @@
+{
+  "submission_version": "v3.3",
+  "timestamp": "2026-11-03T14:25:35.981726",
+  "file_path": "D:\\Github\\Zalo AI Challenge\\submissions\\v3_3\\submission.jsonl",
+  "sha256": "59de94dc88cce81cd8848015af163225784009aac68ca0407e0250c6541669fd",
+  "total_records": 1000,
+  "total_answered": 95,
+  "total_abstained": 905,
+  "baseline_v3_1_sha256": "9f872af5a27842e2677c107544163e2a9e531c2f4c2c7cc9c9c81e45a458c42a",
+  "baseline_v3_2_sha256": "9f872af5a27842e2677c107544163e2a9e531c2f4c2c7cc9c9c81e45a458c42a",
+  "four_cell_diff_vs_v3_2": {
+    "answer_to_same_answer": 85,
+    "answer_to_different_answer": 3,
+    "answer_to_abstain": 0,
+    "abstain_to_answer": 7,
+    "abstain_to_abstain": 905
+  },
+  "change_breakdown": {
+    "group_a_dev009_modified": 3,
+    "group_b_restored_added": 7,
+    "other_approved_changes": 0,
+    "unchanged": 990
+  },
+  "verification_gates": {
+    "task_a_train_backtest": "PASSED (100% precision, 0 false positives)",
+    "task_b_isolation_experiments": "PASSED (Candidate A and B validated)",
+    "task_c_extension_audit": "PASSED (All 11 businesses reconciled)",
+    "task_d_unanswerable_safety": "PASSED (Zero unanswerable risks)",
+    "regression_test_suite": "PASSED (5/5 tests passed)"
+  },
+  "final_status": "READY_FOR_OWNER_REVIEW"
+}

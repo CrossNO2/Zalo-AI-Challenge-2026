@@ -1,0 +1,125 @@
+{
+  "phase": "PHASE_00_REPOSITORY_DISCOVERY_AND_DATA_QUALITY_PROFILING",
+  "timestamp": "2026-11-02T22:10:13.871788",
+  "verdict": "PASS",
+  "change_control": {
+    "raw_data_modified": false,
+    "submissions_modified": false,
+    "rulebooks_modified": false,
+    "dependencies_installed": false,
+    "models_downloaded": false,
+    "hash_invariance_verified": true,
+    "mismatches": []
+  },
+  "inventory_metrics": {
+    "total_data_files": 209,
+    "public_test_files": 80,
+    "train_files": 129,
+    "total_tables_sheets": 502,
+    "public_test_tables_sheets": 163,
+    "train_tables_sheets": 339,
+    "total_raw_rows": 5325569,
+    "public_test_raw_rows": 1327970,
+    "train_raw_rows": 3997599,
+    "sqlite_inference_db_tables": 170,
+    "sqlite_inference_db_rows": 1630096,
+    "train_questions": 3000,
+    "train_answers": 3000,
+    "public_test_questions": 1000,
+    "audited_submissions": [
+      "v0",
+      "v1",
+      "v1_1",
+      "v1_2"
+    ]
+  },
+  "readiness_audit": {
+    "id_correspondence": "100% (3,000 / 3,000)",
+    "train_evaluation_leakage": "0 (ZERO RISK)",
+    "structured_query_plan_samples": 516,
+    "training_data_readiness": "READY"
+  },
+  "critical_data_quality_issues": [
+    {
+      "id": "ISSUE-01",
+      "severity": "P0",
+      "scope": [
+        "dev_009",
+        "biz_110"
+      ],
+      "title": "Daily Summary Row Forward-Fill Ingestion Defect",
+      "impact": "Double-counts sales revenue by ~2x",
+      "remediation": "Mandatory filter [Đối tác] NOT LIKE 'Tổng ngày%'"
+    },
+    {
+      "id": "ISSUE-02",
+      "severity": "P0",
+      "scope": [
+        "dev_004",
+        "biz_105",
+        "biz_117"
+      ],
+      "title": "Blank Continuation Rows & '90k' Currency String Shorthand",
+      "impact": "Drops multi-line order details; crashes numeric summation",
+      "remediation": "Scoped order-block forward-fill & regex currency parser"
+    },
+    {
+      "id": "ISSUE-03",
+      "severity": "P0",
+      "scope": [
+        "dev_012",
+        "dev_014"
+      ],
+      "title": "Specialized Domain Logic (Vehicle Repair & Phone Trade-ins)",
+      "impact": "Fails specialized metrics (oil tasks, warranty vs paid, installments)",
+      "remediation": "Domain-specific rule interpreters"
+    },
+    {
+      "id": "ISSUE-04",
+      "severity": "P1",
+      "scope": [
+        "dev_002",
+        "dev_005"
+      ],
+      "title": "Monthly Partitioned Excel Files (17-24 files per store)",
+      "impact": "Incomplete yearly aggregations if unmerged",
+      "remediation": "Automated UNION ALL master tables"
+    },
+    {
+      "id": "ISSUE-05",
+      "severity": "P1",
+      "scope": [
+        "dev_002",
+        "dev_005",
+        "biz_122"
+      ],
+      "title": "Multi-Unit Products Requiring Conversion",
+      "impact": "Incorrect unit sales and stock balances",
+      "remediation": "Mandatory DanhSachQuyDoi base-unit translation"
+    }
+  ],
+  "epistemic_classification": {
+    "verified": [
+      "Exact row, column, and sheet counts across all 44 stores",
+      "All cryptographic checksums of raw archives and historical submissions",
+      "Zero evaluation data leakage between train and public test sets",
+      "Root cause of dev_009 double-counting and 100% resolution mechanism",
+      "Absence of pos.sqlite in train.zip for biz_101 (ghost file confirmed)"
+    ],
+    "inferred": [
+      "Store business archetypes and domain classifications from READMEs and schemas",
+      "Entity grain across unstructured Excel worksheets (line item vs header)",
+      "Probable public test leaderboard score of V1.1 (+0.030)"
+    ],
+    "unknown": [
+      "Official ground truth answers for the 1,000 public test questions (held private by portal)",
+      "Exact distribution of questions between SLM vs LLM tracks on private test set"
+    ]
+  },
+  "recommended_next_phases": [
+    "Phase 1: Canonical Database Construction (Clean, typed, unified schemas with validated order-block forward fill and summary exclusion)",
+    "Phase 2: Semantic Intent & Schema Router Training (Fine-tuning SLM Qwen3.5-4B on StructuredQueryPlan golden dataset)",
+    "Phase 3: Deterministic Query Execution & Verification Engine",
+    "Phase 4: Comprehensive Benchmark & V2.0 High-Accuracy Submission Generation"
+  ]
+}

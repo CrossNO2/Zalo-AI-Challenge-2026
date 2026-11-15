@@ -1,0 +1,96 @@
+{
+  "hardware_environment": {
+    "device_name": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "compute_capability": "8.6 (Ampere)",
+    "nominal_vram_mb": 6144,
+    "system_vram_baseline_used_mb": 143,
+    "available_cold_vram_mb": 6001,
+    "practical_usable_vram_under_windows_mb": 5161,
+    "physical_ram_mb": 16384,
+    "os": "Windows 11 Home 64-bit",
+    "cuda_driver_version": "572.70",
+    "cuda_toolkit_runtime": "12.4"
+  },
+  "training_vram_breakdown_mb": {
+    "base_model_weights_nf4_4bit": {
+      "allocated_mb": 2400,
+      "method": "4.0B parameters * 0.5 bytes (NF4) + double quant scale factors & fp16 embeddings",
+      "status": "ESTIMATED"
+    },
+    "lora_parameters": {
+      "allocated_mb": 32,
+      "method": "16.8M trainable parameters (rank=16, 7 modules, 32 layers) * 2 bytes (FP16)",
+      "status": "ESTIMATED"
+    },
+    "optimizer_state_paged_adamw_8bit": {
+      "allocated_mb": 34,
+      "method": "16.8M parameters * 2 states * 1 byte (8-bit) with CPU paging fallback",
+      "status": "ESTIMATED"
+    },
+    "gradients": {
+      "allocated_mb": 34,
+      "method": "16.8M parameters * 2 bytes (FP16 gradient buffers)",
+      "status": "ESTIMATED"
+    },
+    "activations_with_gradient_checkpointing": {
+      "allocated_mb": 600,
+      "method": "batch_size=1, max_seq_len=1024, gradient checkpointing enabled (non-reentrant)",
+      "status": "ESTIMATED"
+    },
+    "cuda_runtime_and_context_overhead": {
+      "allocated_mb": 550,
+      "method": "PyTorch CUDA driver context and allocator workspace reservation on Windows",
+      "status": "ESTIMATED"
+    },
+    "total_estimated_peak_vram_mb": 3650
+  },
+  "headroom_analysis": {
+    "peak_vram_mb": 3650,
+    "nominal_headroom_mb": 2494,
+    "nominal_headroom_percent": 40.59,
+    "cold_start_available_mb": 6001,
+    "cold_start_headroom_mb": 2351,
+    "cold_start_headroom_percent": 39.18,
+    "practical_usable_vram_mb": 5161,
+    "practical_headroom_mb": 1511,
+    "practical_headroom_percent": 29.28,
+    "risk_assessment": "LOW_RISK_FEASIBLE"
+  },
+  "system_ram_breakdown_mb": {
+    "base_os_and_background_apps": {
+      "baseline_mb": 7500,
+      "status": "MEASURED"
+    },
+    "python_process_and_model_loading_buffers": {
+      "allocated_mb": 3500,
+      "status": "ESTIMATED"
+    },
+    "dataset_in_memory": {
+      "allocated_mb": 50,
+      "status": "ESTIMATED"
+    },
+    "paged_optimizer_ram_headroom": {
+      "allocated_mb": 1000,
+      "status": "ESTIMATED"
+    },
+    "total_estimated_system_ram_peak_mb": 12050,
+    "available_system_ram_headroom_mb": 4334,
+    "system_ram_risk_assessment": "MANAGEABLE (Background applications such as heavy browser tabs should be closed before launching training to prevent paging)"
+  },
+  "smoke_test_proposal": {
+    "objective": "Validate forward pass, backward pass, optimizer step, and VRAM stability on local GPU before full training",
+    "dataset_size_samples": 4,
+    "max_steps": 2,
+    "batch_size": 1,
+    "seq_len": 512,
+    "gradient_accumulation_steps": 1,
+    "optimizer": "paged_adamw_8bit",
+    "gradient_checkpointing": true,
+    "hard_resource_limits": {
+      "max_vram_mb": 5000,
+      "abort_on_vram_percent": 90,
+      "timeout_seconds": 180
+    },
+    "execution_status": "STOPPED_AWAITING_OWNER_APPROVAL"
+  }
+}

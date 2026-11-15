@@ -1,0 +1,10 @@
+dev_007 Raw CSV: D:\Github\Zalo AI Challenge\public_test\public_test\data\dev_007\chi_tiet_hoa_don.csv
+Total Rows: 121067
+Duplicates: 1381
+Mã bill ORD clean rows: 120451
+Tiến độ counts:
+Tiến độ
+Xong           117800
+Đã hủy đơn       2350
+Đã trả hàng       246
+Đang xử lý         55

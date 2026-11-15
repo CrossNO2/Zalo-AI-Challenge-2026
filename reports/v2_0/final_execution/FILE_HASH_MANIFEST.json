@@ -1,0 +1,146 @@
+{
+  "public_test.zip": {
+    "size_bytes": 64149714,
+    "sha256": "46fb50f926ed1510b9f099a53918f45e304b256680452c93e74401b4a5442c52",
+    "status": "FROZEN_BASELINE",
+    "last_modified": "2026-11-01T10:31:49.587071"
+  },
+  "train.zip": {
+    "size_bytes": 128118095,
+    "sha256": "c1adbc654a301c30e4cf20b55d301381025f49db1162d88322b552d7472fea01",
+    "status": "FROZEN_BASELINE",
+    "last_modified": "2026-11-01T10:31:56.110120"
+  },
+  "colab_submission_pack.zip": {
+    "size_bytes": 48081856,
+    "sha256": "fc55a70d6d294e60f2e17836fe4e35d9c0a0e3d6af8557ef0e577699b30b94ff",
+    "status": "FROZEN_BASELINE",
+    "last_modified": "2026-11-01T23:21:31.326000"
+  },
+  "Zalo AI Challenge 2026.docx": {
+    "size_bytes": 300535,
+    "sha256": "61ceca5f2a46d1cd4d8d36e2a1c95fd69f60415252b75e586a6f986fee4a3230",
+    "status": "FROZEN_BASELINE",
+    "last_modified": "2026-11-01T10:29:22.415331"
+  },
+  "public_test/public_test/calendar.csv": {
+    "size_bytes": 44048,
+    "sha256": "c2579905e8b4eb152a4833b05f1f72de3e3d2c517b5d610d7664aeeb2d6a75b3",
+    "status": "FROZEN_BASELINE",
+    "last_modified": "2026-11-01T16:06:19.105148"
+  },
+  "public_test/public_test/questions.jsonl": {
+    "size_bytes": 163342,
+    "sha256": "b33ae585ed5d4acdacbd6a2873d442e3a5673a8238b6e932827f40c48c158832",
+    "status": "FROZEN_BASELINE",
+    "last_modified": "2026-11-01T16:06:19.119668"
+  },
+  "public_test/public_test/rulebook.md": {
+    "size_bytes": 23816,
+    "sha256": "959ebb63b709fad68f7e8a339cde955c96b6e9af2e48141db3ad5a2429510e10",
+    "status": "FROZEN_BASELINE",
+    "last_modified": "2026-11-01T16:06:19.126187"
+  },
+  "train/train/calendar.csv": {
+    "size_bytes": 44048,
+    "sha256": "c2579905e8b4eb152a4833b05f1f72de3e3d2c517b5d610d7664aeeb2d6a75b3",
+    "status": "FROZEN_BASELINE",
+    "last_modified": "2026-11-01T23:22:03.459851"
+  },
+  "train/train/questions.jsonl": {
+    "size_bytes": 504081,
+    "sha256": "b258ebd978a6d51b3b0b431b26926f958e56522beeb7da2984fea8333e21cec1",
+    "status": "FROZEN_BASELINE",
+    "last_modified": "2026-11-01T23:22:03.476479"
+  },
+  "train/train/answers.jsonl": {
+    "size_bytes": 244269,
+    "sha256": "0b5fe9d13edf5fae306bda9cafaf699c06b639846c8e1d9e41c39a86d1160b3d",
+    "status": "FROZEN_BASELINE",
+    "last_modified": "2026-11-01T23:22:03.469931"
+  },
+  "train/train/rulebook.md": {
+    "size_bytes": 18515,
+    "sha256": "740267bccba29df70f745bc39968bbec5b3e62dada2c858c45314f3ec723d113",
+    "status": "FROZEN_BASELINE",
+    "last_modified": "2026-11-01T23:22:03.480494"
+  },
+  "colab_submission_pack/public_test_inference.db": {
+    "size_bytes": 217919488,
+    "sha256": "bcda4cc06651c0b1fea1d0822f1c593f2562e84d950a87375626ef5b7dbb8ba1",
+    "status": "FROZEN_BASELINE",
+    "last_modified": "2026-11-01T23:21:49.997646"
+  },
+  "submissions/v0/submission.jsonl": {
+    "size_bytes": 45420,
+    "sha256": "f258da965b559919d8184b06ad25c00480c437702ac8d3f877cf01e78a9ae9bd",
+    "status": "FROZEN_BASELINE",
+    "last_modified": "2026-11-02T15:08:33.513685"
+  },
+  "submissions/v0/manifest.json": {
+    "size_bytes": 813,
+    "sha256": "0e09910e3a4b46a64957881b85c53e6ccde008e5d0d0c0720b40ac373ecd81b4",
+    "status": "FROZEN_BASELINE",
+    "last_modified": "2026-11-02T15:08:42.325022"
+  },
+  "submissions/v1/submission.jsonl": {
+    "size_bytes": 44566,
+    "sha256": "390ded5e94206fa5b5d0eac56aaf5ea5d0e510fe3950db3ff44f6b200cbd849a",
+    "status": "FROZEN_BASELINE",
+    "last_modified": "2026-11-02T15:48:29.280236"
+  },
+  "submissions/v1/manifest.json": {
+    "size_bytes": 571,
+    "sha256": "5099428a2ff682acb81e948ef6e72d6869a0ba89190057f0125ebe45f836b20c",
+    "status": "FROZEN_BASELINE",
+    "last_modified": "2026-11-02T15:48:29.296808"
+  },
+  "submissions/v1_1/submission.jsonl": {
+    "size_bytes": 44563,
+    "sha256": "5a850ca7ca7c93f8f8d7248d513f44a555a5844a3626cdbcf45857d4226e13cf",
+    "status": "FROZEN_BASELINE",
+    "last_modified": "2026-11-02T16:10:50.076928"
+  },
+  "submissions/v1_1/manifest.json": {
+    "size_bytes": 893,
+    "sha256": "f0de6af67ac8b68e05664a095bb857f848cfbe3114979a891de3524aaa60f18f",
+    "status": "FROZEN_BASELINE",
+    "last_modified": "2026-11-02T16:10:50.085451"
+  },
+  "submissions/v1_2/submission.jsonl": {
+    "size_bytes": 44437,
+    "sha256": "4d2091ab5a8a06f53ef13f0ab29e5f1825dd59597174e8b4bcecb9ec719faedb",
+    "status": "FROZEN_BASELINE",
+    "last_modified": "2026-11-02T20:21:34.597898"
+  },
+  "submissions/v1_2/manifest.json": {
+    "size_bytes": 440,
+    "sha256": "7f468e83014eefbd6fa68661f600a2ad2e68797b219dd68c43de399938eabf40",
+    "status": "FROZEN_BASELINE",
+    "last_modified": "2026-11-02T20:21:34.613199"
+  },
+  "data/ml/golden_dataset_approved.jsonl": {
+    "size_bytes": 536483,
+    "sha256": "2b06137a4d36530765c0666254e2f5be95622472007531ecb3723bf17e05edd3",
+    "status": "FROZEN_BASELINE",
+    "last_modified": "2026-11-02T11:06:34.442436"
+  },
+  "data/ml/train.jsonl": {
+    "size_bytes": 427441,
+    "sha256": "f9c817ef5e9b3ca8008a527a7f501db9b45bfb55b149767ac0d40fefe30e50b8",
+    "status": "FROZEN_BASELINE",
+    "last_modified": "2026-11-02T11:11:51.616162"
+  },
+  "data/ml/processed/v1/train_sft.jsonl": {
+    "size_bytes": 456622,
+    "sha256": "603b13beaefb268e56495b147c64771aa3d3e6fa6f05d12f52fa7f7349a1b4af",
+    "status": "FROZEN_BASELINE",
+    "last_modified": "2026-11-02T12:56:23.652660"
+  },
+  "data/ml/processed/v1/validation_sft.jsonl": {
+    "size_bytes": 115778,
+    "sha256": "81b24b60685f3444f623770bf20ff60754775f40394438af188972b53b12a3cc",
+    "status": "FROZEN_BASELINE",
+    "last_modified": "2026-11-02T12:56:23.653655"
+  }
+}

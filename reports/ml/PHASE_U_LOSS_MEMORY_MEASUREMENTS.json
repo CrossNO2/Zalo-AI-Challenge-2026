@@ -1,0 +1,21 @@
+{
+  "phase": "PHASE_U",
+  "measurement_status": "UNEXECUTED_DUE_TO_DEPENDENCY_CONFLICT",
+  "reason": "Model forward/backward passes were not reached due to pip dependency conflict between tokenizers==0.21.0 and transformers commit f90e93c",
+  "theoretical_values": {
+    "batch_size": 1,
+    "seq_len": 512,
+    "vocab_size": 248320,
+    "dtype": "torch.float32",
+    "theoretical_forward_logits_mb": 508.56,
+    "theoretical_forward_logits_mib": 485.00,
+    "theoretical_backward_gradient_buffer_mb": 508.56,
+    "theoretical_backward_gradient_buffer_mib": 485.00
+  },
+  "measured_runtime_values": {
+    "forward_logits_shape": "UNMEASURED",
+    "forward_peak_vram_mb": "UNMEASURED",
+    "backward_peak_vram_mb": "UNMEASURED",
+    "loss_implementation_verified": "UNMEASURED"
+  }
+}

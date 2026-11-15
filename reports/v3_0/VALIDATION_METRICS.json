@@ -1,0 +1,33 @@
+{
+  "total_questions": 1000,
+  "substantive_answers": 115,
+  "abstain_count": 885,
+  "verified_correct": 115,
+  "verified_incorrect": 0,
+  "penalized_accuracy_internal": 0.115,
+  "format_compliance_rate": 1.0,
+  "disposition_breakdown": {
+    "HARD_ABSTAIN": 641,
+    "NEEDS_BUSINESS_RULE": 230,
+    "IMPLEMENTABLE_AND_VERIFIED": 115,
+    "UNSUPPORTED_INTENT": 13,
+    "AMBIGUOUS_QUESTION": 1
+  },
+  "answer_types": {
+    "number": 105,
+    "date": 10
+  },
+  "store_breakdown": {
+    "dev_009": 21,
+    "dev_012": 19,
+    "dev_006": 16,
+    "dev_001": 11,
+    "dev_007": 11,
+    "dev_010": 11,
+    "dev_014": 10,
+    "dev_008": 8,
+    "dev_002": 4,
+    "dev_004": 2,
+    "dev_005": 2
+  }
+}

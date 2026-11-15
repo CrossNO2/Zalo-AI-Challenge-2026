@@ -1,0 +1,156 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "StructuredQueryPlan",
+  "description": "Deterministic semantic query plan representation for DataMate V2.0",
+  "type": "object",
+  "required": [
+    "question_id",
+    "store_id",
+    "intent",
+    "query_type",
+    "confidence"
+  ],
+  "properties": {
+    "question_id": {
+      "type": "string"
+    },
+    "store_id": {
+      "type": "string",
+      "enum": [
+        "dev_001",
+        "dev_002",
+        "dev_003",
+        "dev_004",
+        "dev_005",
+        "dev_006",
+        "dev_007",
+        "dev_008",
+        "dev_009",
+        "dev_010",
+        "dev_011",
+        "dev_012",
+        "dev_013",
+        "dev_014",
+        "unknown"
+      ]
+    },
+    "target_table": {
+      "type": "string"
+    },
+    "intent": {
+      "type": "string",
+      "enum": [
+        "revenue_aggregate",
+        "order_count",
+        "customer_count",
+        "top_k",
+        "date_lookup",
+        "unanswerable",
+        "abstain",
+        "custom"
+      ]
+    },
+    "query_type": {
+      "type": "string",
+      "enum": [
+        "number",
+        "date",
+        "string",
+        "percentage",
+        "list",
+        "unanswerable",
+        "abstain"
+      ]
+    },
+    "metric": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "dimensions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "filters": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "field",
+          "operator",
+          "value"
+        ],
+        "properties": {
+          "field": {
+            "type": "string"
+          },
+          "operator": {
+            "type": "string",
+            "enum": [
+              "=",
+              "!=",
+              ">",
+              "<",
+              ">=",
+              "<=",
+              "BETWEEN",
+              "LIKE",
+              "IN",
+              "NOT IN",
+              "IS NULL",
+              "IS NOT NULL"
+            ]
+          },
+          "value": {}
+        }
+      }
+    },
+    "sort": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "field": {
+          "type": "string"
+        },
+        "direction": {
+          "type": "string",
+          "enum": [
+            "ASC",
+            "DESC"
+          ]
+        }
+      }
+    },
+    "limit": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "confidence": {
+      "type": "number",
+      "minimum": 0.0,
+      "maximum": 1.0
+    },
+    "abstain": {
+      "type": "boolean"
+    },
+    "abstain_reason": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "raw_sql": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  }
+}

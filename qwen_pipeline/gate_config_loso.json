@@ -1,0 +1,6547 @@
+{
+  "source": "scratch/final_train_scored.jsonl",
+  "threshold": 0.6,
+  "min_n": 15,
+  "groups": [
+    {
+      "key": "3M_LIST|list",
+      "n": 22,
+      "correct": 22,
+      "wilson": 0.8513404742740388
+    },
+    {
+      "key": "AOV|number",
+      "n": 167,
+      "correct": 167,
+      "wilson": 0.9775136734846781
+    },
+    {
+      "key": "CANCEL_COUNT|number",
+      "n": 100,
+      "correct": 100,
+      "wilson": 0.963005192523998
+    },
+    {
+      "key": "CATEGORY_PCT|percent",
+      "n": 84,
+      "correct": 84,
+      "wilson": 0.9562667346678565
+    },
+    {
+      "key": "CATEGORY_REVENUE|number",
+      "n": 50,
+      "correct": 50,
+      "wilson": 0.9286499658256813
+    },
+    {
+      "key": "CUST_GROUP_PCT|percent",
+      "n": 19,
+      "correct": 19,
+      "wilson": 0.8318156346315495
+    },
+    {
+      "key": "CUST_GROUP_REVENUE|number",
+      "n": 23,
+      "correct": 23,
+      "wilson": 0.8568788745827373
+    },
+    {
+      "key": "CUST_REPEAT_COUNT|number",
+      "n": 17,
+      "correct": 17,
+      "wilson": 0.8156763396284354
+    },
+    {
+      "key": "CUST_REPEAT_PCT|percent",
+      "n": 15,
+      "correct": 15,
+      "wilson": 0.7961107336956521
+    },
+    {
+      "key": "DAYS_ABOVE|number",
+      "n": 20,
+      "correct": 20,
+      "wilson": 0.8388698745050667
+    },
+    {
+      "key": "DEBT_CUST_COUNT|number",
+      "n": 17,
+      "correct": 17,
+      "wilson": 0.8156763396284354
+    },
+    {
+      "key": "DEBT_CUST_FLOW|list",
+      "n": 20,
+      "correct": 20,
+      "wilson": 0.8388698745050667
+    },
+    {
+      "key": "DEBT_REPAID_TOTAL|number",
+      "n": 34,
+      "correct": 34,
+      "wilson": 0.8984820937803899
+    },
+    {
+      "key": "DEBT_TOP_TABLE|table",
+      "n": 19,
+      "correct": 19,
+      "wilson": 0.8318156346315495
+    },
+    {
+      "key": "DELIVERY_COUNT|number",
+      "n": 16,
+      "correct": 16,
+      "wilson": 0.8063865817272801
+    },
+    {
+      "key": "IMPORT_AVG_PRICE|number",
+      "n": 59,
+      "correct": 59,
+      "wilson": 0.9388685202159079
+    },
+    {
+      "key": "IMPORT_TOTAL|number",
+      "n": 40,
+      "correct": 40,
+      "wilson": 0.9123754607496077
+    },
+    {
+      "key": "ITEMS_ABOVE|number",
+      "n": 18,
+      "correct": 18,
+      "wilson": 0.8241154494176252
+    },
+    {
+      "key": "ITEM_QTY|number",
+      "n": 139,
+      "correct": 139,
+      "wilson": 0.9731058739190823
+    },
+    {
+      "key": "ITEM_REVENUE|number",
+      "n": 105,
+      "correct": 105,
+      "wilson": 0.9647046717431569
+    },
+    {
+      "key": "LIST|list",
+      "n": 58,
+      "correct": 58,
+      "wilson": 0.9378800031047062
+    },
+    {
+      "key": "ORDERS_ABOVE|number",
+      "n": 26,
+      "correct": 26,
+      "wilson": 0.8712669561953783
+    },
+    {
+      "key": "ORDER_COUNT|number",
+      "n": 165,
+      "correct": 165,
+      "wilson": 0.9772473134582945
+    },
+    {
+      "key": "PAY_CHAN_LIST|list",
+      "n": 23,
+      "correct": 23,
+      "wilson": 0.8568788745827373
+    },
+    {
+      "key": "PAY_CHAN_PCT|percent",
+      "n": 16,
+      "correct": 16,
+      "wilson": 0.8063865817272801
+    },
+    {
+      "key": "PEAK_DAY|date",
+      "n": 124,
+      "correct": 124,
+      "wilson": 0.9699503135129721
+    },
+    {
+      "key": "PEAK_MONTH|date",
+      "n": 16,
+      "correct": 16,
+      "wilson": 0.8063865817272801
+    },
+    {
+      "key": "PERCENT|percent",
+      "n": 139,
+      "correct": 139,
+      "wilson": 0.9731058739190823
+    },
+    {
+      "key": "PERIOD_COMPARE_PCT|percent",
+      "n": 176,
+      "correct": 176,
+      "wilson": 0.9786389800802483
+    },
+    {
+      "key": "PHARMA_ACT_REVENUE|number",
+      "n": 45,
+      "correct": 45,
+      "wilson": 0.9213457380593593
+    },
+    {
+      "key": "PHARMA_RX_PCT|percent",
+      "n": 21,
+      "correct": 21,
+      "wilson": 0.8453561767357979
+    },
+    {
+      "key": "PHARMA_RX_REVENUE|number",
+      "n": 25,
+      "correct": 25,
+      "wilson": 0.8668035060468212
+    },
+    {
+      "key": "PRICE_CHANGE_EFFECT|percent",
+      "n": 84,
+      "correct": 84,
+      "wilson": 0.9562667346678565
+    },
+    {
+      "key": "REVENUE|number",
+      "n": 506,
+      "correct": 506,
+      "wilson": 0.9924651107324314
+    },
+    {
+      "key": "REVENUE|number|store_has_cancel=1",
+      "n": 506,
+      "correct": 506,
+      "wilson": 0.9924651107324314
+    },
+    {
+      "key": "SHIFT_COMPARE_PCT|percent",
+      "n": 24,
+      "correct": 24,
+      "wilson": 0.8620194241710247
+    },
+    {
+      "key": "SHIFT_ORDER_COUNT|number",
+      "n": 15,
+      "correct": 15,
+      "wilson": 0.7961107336956521
+    },
+    {
+      "key": "SHIFT_REVENUE|number",
+      "n": 38,
+      "correct": 38,
+      "wilson": 0.90818706741616
+    },
+    {
+      "key": "SIZE_QTY|number",
+      "n": 46,
+      "correct": 46,
+      "wilson": 0.9229238226702192
+    },
+    {
+      "key": "STOCK_PACK_SPLIT|list",
+      "n": 17,
+      "correct": 17,
+      "wilson": 0.8156763396284354
+    },
+    {
+      "key": "STOCK_QTY|number",
+      "n": 37,
+      "correct": 37,
+      "wilson": 0.9059390425448562
+    },
+    {
+      "key": "TOP_CUSTOMER|list",
+      "n": 46,
+      "correct": 46,
+      "wilson": 0.9229238226702192
+    },
+    {
+      "key": "TOP_CUSTOMER|string",
+      "n": 38,
+      "correct": 38,
+      "wilson": 0.90818706741616
+    },
+    {
+      "key": "TOP_ITEM|string",
+      "n": 29,
+      "correct": 29,
+      "wilson": 0.8830264055344442
+    },
+    {
+      "key": "TREND_BOOL|boolean",
+      "n": 23,
+      "correct": 23,
+      "wilson": 0.8568788745827373
+    },
+    {
+      "key": "UNANSWERABLE|unanswerable",
+      "n": 70,
+      "correct": 70,
+      "wilson": 0.9479751251327164
+    },
+    {
+      "key": "UNIT_GENERAL_QTY|number",
+      "n": 21,
+      "correct": 21,
+      "wilson": 0.8453561767357979
+    },
+    {
+      "key": "UNIT_SELL_PRICE|number",
+      "n": 63,
+      "correct": 63,
+      "wilson": 0.9425268096514744
+    },
+    {
+      "key": "UNSOLD_ITEMS|number",
+      "n": 34,
+      "correct": 34,
+      "wilson": 0.8984820937803899
+    }
+  ],
+  "cv_v2": {
+    "0.55": {
+      "folds": [
+        {
+          "fold": 0,
+          "answered": 491,
+          "net": 491,
+          "pa": 0.491
+        },
+        {
+          "fold": 1,
+          "answered": 587,
+          "net": 587,
+          "pa": 0.587
+        },
+        {
+          "fold": 2,
+          "answered": 540,
+          "net": 540,
+          "pa": 0.54
+        },
+        {
+          "fold": 3,
+          "answered": 546,
+          "net": 546,
+          "pa": 0.546
+        },
+        {
+          "fold": 4,
+          "answered": 536,
+          "net": 536,
+          "pa": 0.536
+        }
+      ],
+      "mean": 0.54,
+      "std": 0.030535225559998727
+    },
+    "0.6": {
+      "folds": [
+        {
+          "fold": 0,
+          "answered": 491,
+          "net": 491,
+          "pa": 0.491
+        },
+        {
+          "fold": 1,
+          "answered": 587,
+          "net": 587,
+          "pa": 0.587
+        },
+        {
+          "fold": 2,
+          "answered": 540,
+          "net": 540,
+          "pa": 0.54
+        },
+        {
+          "fold": 3,
+          "answered": 546,
+          "net": 546,
+          "pa": 0.546
+        },
+        {
+          "fold": 4,
+          "answered": 536,
+          "net": 536,
+          "pa": 0.536
+        }
+      ],
+      "mean": 0.54,
+      "std": 0.030535225559998727
+    },
+    "0.65": {
+      "folds": [
+        {
+          "fold": 0,
+          "answered": 491,
+          "net": 491,
+          "pa": 0.491
+        },
+        {
+          "fold": 1,
+          "answered": 587,
+          "net": 587,
+          "pa": 0.587
+        },
+        {
+          "fold": 2,
+          "answered": 540,
+          "net": 540,
+          "pa": 0.54
+        },
+        {
+          "fold": 3,
+          "answered": 546,
+          "net": 546,
+          "pa": 0.546
+        },
+        {
+          "fold": 4,
+          "answered": 536,
+          "net": 536,
+          "pa": 0.536
+        }
+      ],
+      "mean": 0.54,
+      "std": 0.030535225559998727
+    },
+    "0.7": {
+      "folds": [
+        {
+          "fold": 0,
+          "answered": 491,
+          "net": 491,
+          "pa": 0.491
+        },
+        {
+          "fold": 1,
+          "answered": 587,
+          "net": 587,
+          "pa": 0.587
+        },
+        {
+          "fold": 2,
+          "answered": 540,
+          "net": 540,
+          "pa": 0.54
+        },
+        {
+          "fold": 3,
+          "answered": 546,
+          "net": 546,
+          "pa": 0.546
+        },
+        {
+          "fold": 4,
+          "answered": 536,
+          "net": 536,
+          "pa": 0.536
+        }
+      ],
+      "mean": 0.54,
+      "std": 0.030535225559998727
+    }
+  },
+  "cv_v1": {
+    "0": {
+      "answered": 491,
+      "net": 491,
+      "pa": 0.491
+    },
+    "1": {
+      "answered": 587,
+      "net": 587,
+      "pa": 0.587
+    },
+    "2": {
+      "answered": 540,
+      "net": 540,
+      "pa": 0.54
+    },
+    "3": {
+      "answered": 546,
+      "net": 546,
+      "pa": 0.546
+    },
+    "4": {
+      "answered": 536,
+      "net": 536,
+      "pa": 0.536
+    }
+  },
+  "min_store_n": 5,
+  "min_store_precision": 0.6,
+  "min_loso_n": 15,
+  "min_loso_precision": 0.6,
+  "metric_store_precision": {
+    "3M_LIST|biz_103": {
+      "metric": "3M_LIST",
+      "store": "biz_103",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "3M_LIST|biz_105": {
+      "metric": "3M_LIST",
+      "store": "biz_105",
+      "n": 5,
+      "correct": 5,
+      "precision": 1.0,
+      "wilson": 0.5655
+    },
+    "3M_LIST|biz_106": {
+      "metric": "3M_LIST",
+      "store": "biz_106",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "3M_LIST|biz_109": {
+      "metric": "3M_LIST",
+      "store": "biz_109",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "3M_LIST|biz_112": {
+      "metric": "3M_LIST",
+      "store": "biz_112",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "3M_LIST|biz_117": {
+      "metric": "3M_LIST",
+      "store": "biz_117",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "3M_LIST|biz_118": {
+      "metric": "3M_LIST",
+      "store": "biz_118",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "3M_LIST|biz_121": {
+      "metric": "3M_LIST",
+      "store": "biz_121",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "3M_LIST|biz_122": {
+      "metric": "3M_LIST",
+      "store": "biz_122",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "3M_LIST|biz_123": {
+      "metric": "3M_LIST",
+      "store": "biz_123",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "3M_LIST|biz_124": {
+      "metric": "3M_LIST",
+      "store": "biz_124",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "3M_LIST|biz_130": {
+      "metric": "3M_LIST",
+      "store": "biz_130",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "AOV|biz_102": {
+      "metric": "AOV",
+      "store": "biz_102",
+      "n": 13,
+      "correct": 13,
+      "precision": 1.0,
+      "wilson": 0.7719
+    },
+    "AOV|biz_103": {
+      "metric": "AOV",
+      "store": "biz_103",
+      "n": 6,
+      "correct": 6,
+      "precision": 1.0,
+      "wilson": 0.6097
+    },
+    "AOV|biz_104": {
+      "metric": "AOV",
+      "store": "biz_104",
+      "n": 10,
+      "correct": 10,
+      "precision": 1.0,
+      "wilson": 0.7225
+    },
+    "AOV|biz_105": {
+      "metric": "AOV",
+      "store": "biz_105",
+      "n": 7,
+      "correct": 7,
+      "precision": 1.0,
+      "wilson": 0.6457
+    },
+    "AOV|biz_106": {
+      "metric": "AOV",
+      "store": "biz_106",
+      "n": 5,
+      "correct": 5,
+      "precision": 1.0,
+      "wilson": 0.5655
+    },
+    "AOV|biz_108": {
+      "metric": "AOV",
+      "store": "biz_108",
+      "n": 9,
+      "correct": 9,
+      "precision": 1.0,
+      "wilson": 0.7008
+    },
+    "AOV|biz_109": {
+      "metric": "AOV",
+      "store": "biz_109",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "AOV|biz_111": {
+      "metric": "AOV",
+      "store": "biz_111",
+      "n": 8,
+      "correct": 8,
+      "precision": 1.0,
+      "wilson": 0.6756
+    },
+    "AOV|biz_112": {
+      "metric": "AOV",
+      "store": "biz_112",
+      "n": 10,
+      "correct": 10,
+      "precision": 1.0,
+      "wilson": 0.7225
+    },
+    "AOV|biz_115": {
+      "metric": "AOV",
+      "store": "biz_115",
+      "n": 9,
+      "correct": 9,
+      "precision": 1.0,
+      "wilson": 0.7008
+    },
+    "AOV|biz_116": {
+      "metric": "AOV",
+      "store": "biz_116",
+      "n": 7,
+      "correct": 7,
+      "precision": 1.0,
+      "wilson": 0.6457
+    },
+    "AOV|biz_117": {
+      "metric": "AOV",
+      "store": "biz_117",
+      "n": 7,
+      "correct": 7,
+      "precision": 1.0,
+      "wilson": 0.6457
+    },
+    "AOV|biz_118": {
+      "metric": "AOV",
+      "store": "biz_118",
+      "n": 6,
+      "correct": 6,
+      "precision": 1.0,
+      "wilson": 0.6097
+    },
+    "AOV|biz_119": {
+      "metric": "AOV",
+      "store": "biz_119",
+      "n": 8,
+      "correct": 8,
+      "precision": 1.0,
+      "wilson": 0.6756
+    },
+    "AOV|biz_120": {
+      "metric": "AOV",
+      "store": "biz_120",
+      "n": 6,
+      "correct": 6,
+      "precision": 1.0,
+      "wilson": 0.6097
+    },
+    "AOV|biz_121": {
+      "metric": "AOV",
+      "store": "biz_121",
+      "n": 6,
+      "correct": 6,
+      "precision": 1.0,
+      "wilson": 0.6097
+    },
+    "AOV|biz_122": {
+      "metric": "AOV",
+      "store": "biz_122",
+      "n": 4,
+      "correct": 4,
+      "precision": 1.0,
+      "wilson": 0.5101
+    },
+    "AOV|biz_123": {
+      "metric": "AOV",
+      "store": "biz_123",
+      "n": 4,
+      "correct": 4,
+      "precision": 1.0,
+      "wilson": 0.5101
+    },
+    "AOV|biz_124": {
+      "metric": "AOV",
+      "store": "biz_124",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "AOV|biz_127": {
+      "metric": "AOV",
+      "store": "biz_127",
+      "n": 11,
+      "correct": 11,
+      "precision": 1.0,
+      "wilson": 0.7412
+    },
+    "AOV|biz_128": {
+      "metric": "AOV",
+      "store": "biz_128",
+      "n": 6,
+      "correct": 6,
+      "precision": 1.0,
+      "wilson": 0.6097
+    },
+    "AOV|biz_129": {
+      "metric": "AOV",
+      "store": "biz_129",
+      "n": 8,
+      "correct": 8,
+      "precision": 1.0,
+      "wilson": 0.6756
+    },
+    "AOV|biz_130": {
+      "metric": "AOV",
+      "store": "biz_130",
+      "n": 11,
+      "correct": 11,
+      "precision": 1.0,
+      "wilson": 0.7412
+    },
+    "CANCEL_COUNT|biz_102": {
+      "metric": "CANCEL_COUNT",
+      "store": "biz_102",
+      "n": 12,
+      "correct": 12,
+      "precision": 1.0,
+      "wilson": 0.7575
+    },
+    "CANCEL_COUNT|biz_103": {
+      "metric": "CANCEL_COUNT",
+      "store": "biz_103",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "CANCEL_COUNT|biz_104": {
+      "metric": "CANCEL_COUNT",
+      "store": "biz_104",
+      "n": 8,
+      "correct": 8,
+      "precision": 1.0,
+      "wilson": 0.6756
+    },
+    "CANCEL_COUNT|biz_105": {
+      "metric": "CANCEL_COUNT",
+      "store": "biz_105",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "CANCEL_COUNT|biz_108": {
+      "metric": "CANCEL_COUNT",
+      "store": "biz_108",
+      "n": 7,
+      "correct": 7,
+      "precision": 1.0,
+      "wilson": 0.6457
+    },
+    "CANCEL_COUNT|biz_109": {
+      "metric": "CANCEL_COUNT",
+      "store": "biz_109",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "CANCEL_COUNT|biz_111": {
+      "metric": "CANCEL_COUNT",
+      "store": "biz_111",
+      "n": 6,
+      "correct": 6,
+      "precision": 1.0,
+      "wilson": 0.6097
+    },
+    "CANCEL_COUNT|biz_115": {
+      "metric": "CANCEL_COUNT",
+      "store": "biz_115",
+      "n": 10,
+      "correct": 10,
+      "precision": 1.0,
+      "wilson": 0.7225
+    },
+    "CANCEL_COUNT|biz_116": {
+      "metric": "CANCEL_COUNT",
+      "store": "biz_116",
+      "n": 10,
+      "correct": 10,
+      "precision": 1.0,
+      "wilson": 0.7225
+    },
+    "CANCEL_COUNT|biz_117": {
+      "metric": "CANCEL_COUNT",
+      "store": "biz_117",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "CANCEL_COUNT|biz_119": {
+      "metric": "CANCEL_COUNT",
+      "store": "biz_119",
+      "n": 4,
+      "correct": 4,
+      "precision": 1.0,
+      "wilson": 0.5101
+    },
+    "CANCEL_COUNT|biz_120": {
+      "metric": "CANCEL_COUNT",
+      "store": "biz_120",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "CANCEL_COUNT|biz_121": {
+      "metric": "CANCEL_COUNT",
+      "store": "biz_121",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "CANCEL_COUNT|biz_123": {
+      "metric": "CANCEL_COUNT",
+      "store": "biz_123",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "CANCEL_COUNT|biz_127": {
+      "metric": "CANCEL_COUNT",
+      "store": "biz_127",
+      "n": 9,
+      "correct": 9,
+      "precision": 1.0,
+      "wilson": 0.7008
+    },
+    "CANCEL_COUNT|biz_128": {
+      "metric": "CANCEL_COUNT",
+      "store": "biz_128",
+      "n": 8,
+      "correct": 8,
+      "precision": 1.0,
+      "wilson": 0.6756
+    },
+    "CANCEL_COUNT|biz_129": {
+      "metric": "CANCEL_COUNT",
+      "store": "biz_129",
+      "n": 13,
+      "correct": 13,
+      "precision": 1.0,
+      "wilson": 0.7719
+    },
+    "CANCEL_COUNT|biz_130": {
+      "metric": "CANCEL_COUNT",
+      "store": "biz_130",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "CATEGORY_PCT|biz_106": {
+      "metric": "CATEGORY_PCT",
+      "store": "biz_106",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "CATEGORY_PCT|biz_108": {
+      "metric": "CATEGORY_PCT",
+      "store": "biz_108",
+      "n": 6,
+      "correct": 6,
+      "precision": 1.0,
+      "wilson": 0.6097
+    },
+    "CATEGORY_PCT|biz_109": {
+      "metric": "CATEGORY_PCT",
+      "store": "biz_109",
+      "n": 5,
+      "correct": 5,
+      "precision": 1.0,
+      "wilson": 0.5655
+    },
+    "CATEGORY_PCT|biz_111": {
+      "metric": "CATEGORY_PCT",
+      "store": "biz_111",
+      "n": 6,
+      "correct": 6,
+      "precision": 1.0,
+      "wilson": 0.6097
+    },
+    "CATEGORY_PCT|biz_112": {
+      "metric": "CATEGORY_PCT",
+      "store": "biz_112",
+      "n": 6,
+      "correct": 6,
+      "precision": 1.0,
+      "wilson": 0.6097
+    },
+    "CATEGORY_PCT|biz_115": {
+      "metric": "CATEGORY_PCT",
+      "store": "biz_115",
+      "n": 7,
+      "correct": 7,
+      "precision": 1.0,
+      "wilson": 0.6457
+    },
+    "CATEGORY_PCT|biz_116": {
+      "metric": "CATEGORY_PCT",
+      "store": "biz_116",
+      "n": 7,
+      "correct": 7,
+      "precision": 1.0,
+      "wilson": 0.6457
+    },
+    "CATEGORY_PCT|biz_118": {
+      "metric": "CATEGORY_PCT",
+      "store": "biz_118",
+      "n": 6,
+      "correct": 6,
+      "precision": 1.0,
+      "wilson": 0.6097
+    },
+    "CATEGORY_PCT|biz_119": {
+      "metric": "CATEGORY_PCT",
+      "store": "biz_119",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "CATEGORY_PCT|biz_120": {
+      "metric": "CATEGORY_PCT",
+      "store": "biz_120",
+      "n": 4,
+      "correct": 4,
+      "precision": 1.0,
+      "wilson": 0.5101
+    },
+    "CATEGORY_PCT|biz_121": {
+      "metric": "CATEGORY_PCT",
+      "store": "biz_121",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "CATEGORY_PCT|biz_122": {
+      "metric": "CATEGORY_PCT",
+      "store": "biz_122",
+      "n": 4,
+      "correct": 4,
+      "precision": 1.0,
+      "wilson": 0.5101
+    },
+    "CATEGORY_PCT|biz_123": {
+      "metric": "CATEGORY_PCT",
+      "store": "biz_123",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "CATEGORY_PCT|biz_124": {
+      "metric": "CATEGORY_PCT",
+      "store": "biz_124",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "CATEGORY_PCT|biz_127": {
+      "metric": "CATEGORY_PCT",
+      "store": "biz_127",
+      "n": 4,
+      "correct": 4,
+      "precision": 1.0,
+      "wilson": 0.5101
+    },
+    "CATEGORY_PCT|biz_128": {
+      "metric": "CATEGORY_PCT",
+      "store": "biz_128",
+      "n": 4,
+      "correct": 4,
+      "precision": 1.0,
+      "wilson": 0.5101
+    },
+    "CATEGORY_PCT|biz_129": {
+      "metric": "CATEGORY_PCT",
+      "store": "biz_129",
+      "n": 8,
+      "correct": 8,
+      "precision": 1.0,
+      "wilson": 0.6756
+    },
+    "CATEGORY_PCT|biz_130": {
+      "metric": "CATEGORY_PCT",
+      "store": "biz_130",
+      "n": 5,
+      "correct": 5,
+      "precision": 1.0,
+      "wilson": 0.5655
+    },
+    "CATEGORY_REVENUE|biz_106": {
+      "metric": "CATEGORY_REVENUE",
+      "store": "biz_106",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "CATEGORY_REVENUE|biz_108": {
+      "metric": "CATEGORY_REVENUE",
+      "store": "biz_108",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "CATEGORY_REVENUE|biz_109": {
+      "metric": "CATEGORY_REVENUE",
+      "store": "biz_109",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "CATEGORY_REVENUE|biz_111": {
+      "metric": "CATEGORY_REVENUE",
+      "store": "biz_111",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "CATEGORY_REVENUE|biz_112": {
+      "metric": "CATEGORY_REVENUE",
+      "store": "biz_112",
+      "n": 7,
+      "correct": 7,
+      "precision": 1.0,
+      "wilson": 0.6457
+    },
+    "CATEGORY_REVENUE|biz_115": {
+      "metric": "CATEGORY_REVENUE",
+      "store": "biz_115",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "CATEGORY_REVENUE|biz_116": {
+      "metric": "CATEGORY_REVENUE",
+      "store": "biz_116",
+      "n": 4,
+      "correct": 4,
+      "precision": 1.0,
+      "wilson": 0.5101
+    },
+    "CATEGORY_REVENUE|biz_118": {
+      "metric": "CATEGORY_REVENUE",
+      "store": "biz_118",
+      "n": 5,
+      "correct": 5,
+      "precision": 1.0,
+      "wilson": 0.5655
+    },
+    "CATEGORY_REVENUE|biz_119": {
+      "metric": "CATEGORY_REVENUE",
+      "store": "biz_119",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "CATEGORY_REVENUE|biz_120": {
+      "metric": "CATEGORY_REVENUE",
+      "store": "biz_120",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "CATEGORY_REVENUE|biz_121": {
+      "metric": "CATEGORY_REVENUE",
+      "store": "biz_121",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "CATEGORY_REVENUE|biz_122": {
+      "metric": "CATEGORY_REVENUE",
+      "store": "biz_122",
+      "n": 6,
+      "correct": 6,
+      "precision": 1.0,
+      "wilson": 0.6097
+    },
+    "CATEGORY_REVENUE|biz_123": {
+      "metric": "CATEGORY_REVENUE",
+      "store": "biz_123",
+      "n": 4,
+      "correct": 4,
+      "precision": 1.0,
+      "wilson": 0.5101
+    },
+    "CATEGORY_REVENUE|biz_124": {
+      "metric": "CATEGORY_REVENUE",
+      "store": "biz_124",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "CATEGORY_REVENUE|biz_127": {
+      "metric": "CATEGORY_REVENUE",
+      "store": "biz_127",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "CATEGORY_REVENUE|biz_128": {
+      "metric": "CATEGORY_REVENUE",
+      "store": "biz_128",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "CATEGORY_REVENUE|biz_129": {
+      "metric": "CATEGORY_REVENUE",
+      "store": "biz_129",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "CATEGORY_REVENUE|biz_130": {
+      "metric": "CATEGORY_REVENUE",
+      "store": "biz_130",
+      "n": 5,
+      "correct": 5,
+      "precision": 1.0,
+      "wilson": 0.5655
+    },
+    "CUST_GROUP_PCT|biz_108": {
+      "metric": "CUST_GROUP_PCT",
+      "store": "biz_108",
+      "n": 4,
+      "correct": 4,
+      "precision": 1.0,
+      "wilson": 0.5101
+    },
+    "CUST_GROUP_PCT|biz_111": {
+      "metric": "CUST_GROUP_PCT",
+      "store": "biz_111",
+      "n": 4,
+      "correct": 4,
+      "precision": 1.0,
+      "wilson": 0.5101
+    },
+    "CUST_GROUP_PCT|biz_123": {
+      "metric": "CUST_GROUP_PCT",
+      "store": "biz_123",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "CUST_GROUP_PCT|biz_124": {
+      "metric": "CUST_GROUP_PCT",
+      "store": "biz_124",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "CUST_GROUP_PCT|biz_128": {
+      "metric": "CUST_GROUP_PCT",
+      "store": "biz_128",
+      "n": 4,
+      "correct": 4,
+      "precision": 1.0,
+      "wilson": 0.5101
+    },
+    "CUST_GROUP_PCT|biz_129": {
+      "metric": "CUST_GROUP_PCT",
+      "store": "biz_129",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "CUST_GROUP_REVENUE|biz_108": {
+      "metric": "CUST_GROUP_REVENUE",
+      "store": "biz_108",
+      "n": 6,
+      "correct": 6,
+      "precision": 1.0,
+      "wilson": 0.6097
+    },
+    "CUST_GROUP_REVENUE|biz_109": {
+      "metric": "CUST_GROUP_REVENUE",
+      "store": "biz_109",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "CUST_GROUP_REVENUE|biz_111": {
+      "metric": "CUST_GROUP_REVENUE",
+      "store": "biz_111",
+      "n": 5,
+      "correct": 5,
+      "precision": 1.0,
+      "wilson": 0.5655
+    },
+    "CUST_GROUP_REVENUE|biz_123": {
+      "metric": "CUST_GROUP_REVENUE",
+      "store": "biz_123",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "CUST_GROUP_REVENUE|biz_124": {
+      "metric": "CUST_GROUP_REVENUE",
+      "store": "biz_124",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "CUST_GROUP_REVENUE|biz_128": {
+      "metric": "CUST_GROUP_REVENUE",
+      "store": "biz_128",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "CUST_GROUP_REVENUE|biz_129": {
+      "metric": "CUST_GROUP_REVENUE",
+      "store": "biz_129",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "CUST_REPEAT_COUNT|biz_103": {
+      "metric": "CUST_REPEAT_COUNT",
+      "store": "biz_103",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "CUST_REPEAT_COUNT|biz_106": {
+      "metric": "CUST_REPEAT_COUNT",
+      "store": "biz_106",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "CUST_REPEAT_COUNT|biz_109": {
+      "metric": "CUST_REPEAT_COUNT",
+      "store": "biz_109",
+      "n": 5,
+      "correct": 5,
+      "precision": 1.0,
+      "wilson": 0.5655
+    },
+    "CUST_REPEAT_COUNT|biz_117": {
+      "metric": "CUST_REPEAT_COUNT",
+      "store": "biz_117",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "CUST_REPEAT_COUNT|biz_118": {
+      "metric": "CUST_REPEAT_COUNT",
+      "store": "biz_118",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "CUST_REPEAT_COUNT|biz_121": {
+      "metric": "CUST_REPEAT_COUNT",
+      "store": "biz_121",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "CUST_REPEAT_COUNT|biz_123": {
+      "metric": "CUST_REPEAT_COUNT",
+      "store": "biz_123",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "CUST_REPEAT_PCT|biz_103": {
+      "metric": "CUST_REPEAT_PCT",
+      "store": "biz_103",
+      "n": 5,
+      "correct": 5,
+      "precision": 1.0,
+      "wilson": 0.5655
+    },
+    "CUST_REPEAT_PCT|biz_109": {
+      "metric": "CUST_REPEAT_PCT",
+      "store": "biz_109",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "CUST_REPEAT_PCT|biz_117": {
+      "metric": "CUST_REPEAT_PCT",
+      "store": "biz_117",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "CUST_REPEAT_PCT|biz_118": {
+      "metric": "CUST_REPEAT_PCT",
+      "store": "biz_118",
+      "n": 4,
+      "correct": 4,
+      "precision": 1.0,
+      "wilson": 0.5101
+    },
+    "CUST_REPEAT_PCT|biz_121": {
+      "metric": "CUST_REPEAT_PCT",
+      "store": "biz_121",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "CUST_REPEAT_PCT|biz_123": {
+      "metric": "CUST_REPEAT_PCT",
+      "store": "biz_123",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "CUST_REPEAT_PCT|biz_124": {
+      "metric": "CUST_REPEAT_PCT",
+      "store": "biz_124",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "DAYS_ABOVE|biz_103": {
+      "metric": "DAYS_ABOVE",
+      "store": "biz_103",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "DAYS_ABOVE|biz_105": {
+      "metric": "DAYS_ABOVE",
+      "store": "biz_105",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "DAYS_ABOVE|biz_112": {
+      "metric": "DAYS_ABOVE",
+      "store": "biz_112",
+      "n": 4,
+      "correct": 4,
+      "precision": 1.0,
+      "wilson": 0.5101
+    },
+    "DAYS_ABOVE|biz_118": {
+      "metric": "DAYS_ABOVE",
+      "store": "biz_118",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "DAYS_ABOVE|biz_121": {
+      "metric": "DAYS_ABOVE",
+      "store": "biz_121",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "DAYS_ABOVE|biz_122": {
+      "metric": "DAYS_ABOVE",
+      "store": "biz_122",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "DAYS_ABOVE|biz_124": {
+      "metric": "DAYS_ABOVE",
+      "store": "biz_124",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "DAYS_ABOVE|biz_130": {
+      "metric": "DAYS_ABOVE",
+      "store": "biz_130",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "DEBT_AGING_LIST|biz_106": {
+      "metric": "DEBT_AGING_LIST",
+      "store": "biz_106",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "DEBT_AGING_LIST|biz_109": {
+      "metric": "DEBT_AGING_LIST",
+      "store": "biz_109",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "DEBT_AGING_LIST|biz_123": {
+      "metric": "DEBT_AGING_LIST",
+      "store": "biz_123",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "DEBT_AGING_LIST|biz_124": {
+      "metric": "DEBT_AGING_LIST",
+      "store": "biz_124",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "DEBT_CUST_COUNT|biz_106": {
+      "metric": "DEBT_CUST_COUNT",
+      "store": "biz_106",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "DEBT_CUST_COUNT|biz_109": {
+      "metric": "DEBT_CUST_COUNT",
+      "store": "biz_109",
+      "n": 5,
+      "correct": 5,
+      "precision": 1.0,
+      "wilson": 0.5655
+    },
+    "DEBT_CUST_COUNT|biz_111": {
+      "metric": "DEBT_CUST_COUNT",
+      "store": "biz_111",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "DEBT_CUST_COUNT|biz_123": {
+      "metric": "DEBT_CUST_COUNT",
+      "store": "biz_123",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "DEBT_CUST_COUNT|biz_124": {
+      "metric": "DEBT_CUST_COUNT",
+      "store": "biz_124",
+      "n": 6,
+      "correct": 6,
+      "precision": 1.0,
+      "wilson": 0.6097
+    },
+    "DEBT_CUST_FLOW|biz_106": {
+      "metric": "DEBT_CUST_FLOW",
+      "store": "biz_106",
+      "n": 5,
+      "correct": 5,
+      "precision": 1.0,
+      "wilson": 0.5655
+    },
+    "DEBT_CUST_FLOW|biz_109": {
+      "metric": "DEBT_CUST_FLOW",
+      "store": "biz_109",
+      "n": 7,
+      "correct": 7,
+      "precision": 1.0,
+      "wilson": 0.6457
+    },
+    "DEBT_CUST_FLOW|biz_123": {
+      "metric": "DEBT_CUST_FLOW",
+      "store": "biz_123",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "DEBT_CUST_FLOW|biz_124": {
+      "metric": "DEBT_CUST_FLOW",
+      "store": "biz_124",
+      "n": 5,
+      "correct": 5,
+      "precision": 1.0,
+      "wilson": 0.5655
+    },
+    "DEBT_OVER_N_DAYS|biz_106": {
+      "metric": "DEBT_OVER_N_DAYS",
+      "store": "biz_106",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "DEBT_OVER_N_DAYS|biz_123": {
+      "metric": "DEBT_OVER_N_DAYS",
+      "store": "biz_123",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "DEBT_OVER_N_DAYS|biz_124": {
+      "metric": "DEBT_OVER_N_DAYS",
+      "store": "biz_124",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "DEBT_REPAID_TOTAL|biz_106": {
+      "metric": "DEBT_REPAID_TOTAL",
+      "store": "biz_106",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "DEBT_REPAID_TOTAL|biz_109": {
+      "metric": "DEBT_REPAID_TOTAL",
+      "store": "biz_109",
+      "n": 7,
+      "correct": 7,
+      "precision": 1.0,
+      "wilson": 0.6457
+    },
+    "DEBT_REPAID_TOTAL|biz_111": {
+      "metric": "DEBT_REPAID_TOTAL",
+      "store": "biz_111",
+      "n": 5,
+      "correct": 5,
+      "precision": 1.0,
+      "wilson": 0.5655
+    },
+    "DEBT_REPAID_TOTAL|biz_123": {
+      "metric": "DEBT_REPAID_TOTAL",
+      "store": "biz_123",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "DEBT_REPAID_TOTAL|biz_124": {
+      "metric": "DEBT_REPAID_TOTAL",
+      "store": "biz_124",
+      "n": 4,
+      "correct": 4,
+      "precision": 1.0,
+      "wilson": 0.5101
+    },
+    "DEBT_REPAID_TOTAL|biz_127": {
+      "metric": "DEBT_REPAID_TOTAL",
+      "store": "biz_127",
+      "n": 6,
+      "correct": 6,
+      "precision": 1.0,
+      "wilson": 0.6097
+    },
+    "DEBT_REPAID_TOTAL|biz_129": {
+      "metric": "DEBT_REPAID_TOTAL",
+      "store": "biz_129",
+      "n": 7,
+      "correct": 7,
+      "precision": 1.0,
+      "wilson": 0.6457
+    },
+    "DEBT_TOP_TABLE|biz_106": {
+      "metric": "DEBT_TOP_TABLE",
+      "store": "biz_106",
+      "n": 5,
+      "correct": 5,
+      "precision": 1.0,
+      "wilson": 0.5655
+    },
+    "DEBT_TOP_TABLE|biz_109": {
+      "metric": "DEBT_TOP_TABLE",
+      "store": "biz_109",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "DEBT_TOP_TABLE|biz_111": {
+      "metric": "DEBT_TOP_TABLE",
+      "store": "biz_111",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "DEBT_TOP_TABLE|biz_123": {
+      "metric": "DEBT_TOP_TABLE",
+      "store": "biz_123",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "DEBT_TOP_TABLE|biz_124": {
+      "metric": "DEBT_TOP_TABLE",
+      "store": "biz_124",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "DEBT_TOP_TABLE|biz_127": {
+      "metric": "DEBT_TOP_TABLE",
+      "store": "biz_127",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "DEBT_TOP_TABLE|biz_129": {
+      "metric": "DEBT_TOP_TABLE",
+      "store": "biz_129",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "DEBT_TOTAL|biz_106": {
+      "metric": "DEBT_TOTAL",
+      "store": "biz_106",
+      "n": 5,
+      "correct": 5,
+      "precision": 1.0,
+      "wilson": 0.5655
+    },
+    "DEBT_TOTAL|biz_111": {
+      "metric": "DEBT_TOTAL",
+      "store": "biz_111",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "DEBT_TOTAL|biz_123": {
+      "metric": "DEBT_TOTAL",
+      "store": "biz_123",
+      "n": 4,
+      "correct": 4,
+      "precision": 1.0,
+      "wilson": 0.5101
+    },
+    "DEBT_TOTAL|biz_124": {
+      "metric": "DEBT_TOTAL",
+      "store": "biz_124",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "DEBT_TOTAL|biz_127": {
+      "metric": "DEBT_TOTAL",
+      "store": "biz_127",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "DEBT_TOTAL|biz_129": {
+      "metric": "DEBT_TOTAL",
+      "store": "biz_129",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "DELIVERY_COUNT|biz_117": {
+      "metric": "DELIVERY_COUNT",
+      "store": "biz_117",
+      "n": 9,
+      "correct": 9,
+      "precision": 1.0,
+      "wilson": 0.7008
+    },
+    "DELIVERY_COUNT|biz_118": {
+      "metric": "DELIVERY_COUNT",
+      "store": "biz_118",
+      "n": 7,
+      "correct": 7,
+      "precision": 1.0,
+      "wilson": 0.6457
+    },
+    "EXPIRING_ITEMS_COUNT|biz_123": {
+      "metric": "EXPIRING_ITEMS_COUNT",
+      "store": "biz_123",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "EXPIRING_ITEMS_LIST|biz_123": {
+      "metric": "EXPIRING_ITEMS_LIST",
+      "store": "biz_123",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "EXPIRING_ITEMS_LIST|biz_124": {
+      "metric": "EXPIRING_ITEMS_LIST",
+      "store": "biz_124",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "EXPIRING_LOTS_COUNT|biz_124": {
+      "metric": "EXPIRING_LOTS_COUNT",
+      "store": "biz_124",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "EXPIRING_LOTS_VALUE|biz_123": {
+      "metric": "EXPIRING_LOTS_VALUE",
+      "store": "biz_123",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "GROSS_PROFIT|biz_106": {
+      "metric": "GROSS_PROFIT",
+      "store": "biz_106",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "GROSS_PROFIT|biz_109": {
+      "metric": "GROSS_PROFIT",
+      "store": "biz_109",
+      "n": 5,
+      "correct": 5,
+      "precision": 1.0,
+      "wilson": 0.5655
+    },
+    "GROUP_AOV|biz_109": {
+      "metric": "GROUP_AOV",
+      "store": "biz_109",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "GROUP_AOV|biz_124": {
+      "metric": "GROUP_AOV",
+      "store": "biz_124",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "IMPORT_AVG_PRICE|biz_105": {
+      "metric": "IMPORT_AVG_PRICE",
+      "store": "biz_105",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "IMPORT_AVG_PRICE|biz_106": {
+      "metric": "IMPORT_AVG_PRICE",
+      "store": "biz_106",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "IMPORT_AVG_PRICE|biz_108": {
+      "metric": "IMPORT_AVG_PRICE",
+      "store": "biz_108",
+      "n": 4,
+      "correct": 4,
+      "precision": 1.0,
+      "wilson": 0.5101
+    },
+    "IMPORT_AVG_PRICE|biz_109": {
+      "metric": "IMPORT_AVG_PRICE",
+      "store": "biz_109",
+      "n": 8,
+      "correct": 8,
+      "precision": 1.0,
+      "wilson": 0.6756
+    },
+    "IMPORT_AVG_PRICE|biz_117": {
+      "metric": "IMPORT_AVG_PRICE",
+      "store": "biz_117",
+      "n": 6,
+      "correct": 6,
+      "precision": 1.0,
+      "wilson": 0.6097
+    },
+    "IMPORT_AVG_PRICE|biz_119": {
+      "metric": "IMPORT_AVG_PRICE",
+      "store": "biz_119",
+      "n": 10,
+      "correct": 10,
+      "precision": 1.0,
+      "wilson": 0.7225
+    },
+    "IMPORT_AVG_PRICE|biz_120": {
+      "metric": "IMPORT_AVG_PRICE",
+      "store": "biz_120",
+      "n": 10,
+      "correct": 10,
+      "precision": 1.0,
+      "wilson": 0.7225
+    },
+    "IMPORT_AVG_PRICE|biz_123": {
+      "metric": "IMPORT_AVG_PRICE",
+      "store": "biz_123",
+      "n": 6,
+      "correct": 6,
+      "precision": 1.0,
+      "wilson": 0.6097
+    },
+    "IMPORT_AVG_PRICE|biz_124": {
+      "metric": "IMPORT_AVG_PRICE",
+      "store": "biz_124",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "IMPORT_AVG_PRICE|biz_128": {
+      "metric": "IMPORT_AVG_PRICE",
+      "store": "biz_128",
+      "n": 8,
+      "correct": 8,
+      "precision": 1.0,
+      "wilson": 0.6756
+    },
+    "IMPORT_MINUS_SOLD|biz_106": {
+      "metric": "IMPORT_MINUS_SOLD",
+      "store": "biz_106",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "IMPORT_MINUS_SOLD|biz_123": {
+      "metric": "IMPORT_MINUS_SOLD",
+      "store": "biz_123",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "IMPORT_MINUS_SOLD|biz_124": {
+      "metric": "IMPORT_MINUS_SOLD",
+      "store": "biz_124",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "IMPORT_TOTAL|biz_105": {
+      "metric": "IMPORT_TOTAL",
+      "store": "biz_105",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "IMPORT_TOTAL|biz_106": {
+      "metric": "IMPORT_TOTAL",
+      "store": "biz_106",
+      "n": 4,
+      "correct": 4,
+      "precision": 1.0,
+      "wilson": 0.5101
+    },
+    "IMPORT_TOTAL|biz_108": {
+      "metric": "IMPORT_TOTAL",
+      "store": "biz_108",
+      "n": 6,
+      "correct": 6,
+      "precision": 1.0,
+      "wilson": 0.6097
+    },
+    "IMPORT_TOTAL|biz_117": {
+      "metric": "IMPORT_TOTAL",
+      "store": "biz_117",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "IMPORT_TOTAL|biz_119": {
+      "metric": "IMPORT_TOTAL",
+      "store": "biz_119",
+      "n": 5,
+      "correct": 5,
+      "precision": 1.0,
+      "wilson": 0.5655
+    },
+    "IMPORT_TOTAL|biz_120": {
+      "metric": "IMPORT_TOTAL",
+      "store": "biz_120",
+      "n": 7,
+      "correct": 7,
+      "precision": 1.0,
+      "wilson": 0.6457
+    },
+    "IMPORT_TOTAL|biz_123": {
+      "metric": "IMPORT_TOTAL",
+      "store": "biz_123",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "IMPORT_TOTAL|biz_124": {
+      "metric": "IMPORT_TOTAL",
+      "store": "biz_124",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "IMPORT_TOTAL|biz_128": {
+      "metric": "IMPORT_TOTAL",
+      "store": "biz_128",
+      "n": 6,
+      "correct": 6,
+      "precision": 1.0,
+      "wilson": 0.6097
+    },
+    "ITEMS_ABOVE|biz_106": {
+      "metric": "ITEMS_ABOVE",
+      "store": "biz_106",
+      "n": 4,
+      "correct": 4,
+      "precision": 1.0,
+      "wilson": 0.5101
+    },
+    "ITEMS_ABOVE|biz_109": {
+      "metric": "ITEMS_ABOVE",
+      "store": "biz_109",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "ITEMS_ABOVE|biz_112": {
+      "metric": "ITEMS_ABOVE",
+      "store": "biz_112",
+      "n": 4,
+      "correct": 4,
+      "precision": 1.0,
+      "wilson": 0.5101
+    },
+    "ITEMS_ABOVE|biz_118": {
+      "metric": "ITEMS_ABOVE",
+      "store": "biz_118",
+      "n": 5,
+      "correct": 5,
+      "precision": 1.0,
+      "wilson": 0.5655
+    },
+    "ITEMS_ABOVE|biz_130": {
+      "metric": "ITEMS_ABOVE",
+      "store": "biz_130",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "ITEM_QTY|biz_101": {
+      "metric": "ITEM_QTY",
+      "store": "biz_101",
+      "n": 5,
+      "correct": 5,
+      "precision": 1.0,
+      "wilson": 0.5655
+    },
+    "ITEM_QTY|biz_102": {
+      "metric": "ITEM_QTY",
+      "store": "biz_102",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "ITEM_QTY|biz_103": {
+      "metric": "ITEM_QTY",
+      "store": "biz_103",
+      "n": 5,
+      "correct": 5,
+      "precision": 1.0,
+      "wilson": 0.5655
+    },
+    "ITEM_QTY|biz_104": {
+      "metric": "ITEM_QTY",
+      "store": "biz_104",
+      "n": 7,
+      "correct": 7,
+      "precision": 1.0,
+      "wilson": 0.6457
+    },
+    "ITEM_QTY|biz_105": {
+      "metric": "ITEM_QTY",
+      "store": "biz_105",
+      "n": 6,
+      "correct": 6,
+      "precision": 1.0,
+      "wilson": 0.6097
+    },
+    "ITEM_QTY|biz_106": {
+      "metric": "ITEM_QTY",
+      "store": "biz_106",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "ITEM_QTY|biz_107": {
+      "metric": "ITEM_QTY",
+      "store": "biz_107",
+      "n": 9,
+      "correct": 9,
+      "precision": 1.0,
+      "wilson": 0.7008
+    },
+    "ITEM_QTY|biz_108": {
+      "metric": "ITEM_QTY",
+      "store": "biz_108",
+      "n": 5,
+      "correct": 5,
+      "precision": 1.0,
+      "wilson": 0.5655
+    },
+    "ITEM_QTY|biz_109": {
+      "metric": "ITEM_QTY",
+      "store": "biz_109",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "ITEM_QTY|biz_111": {
+      "metric": "ITEM_QTY",
+      "store": "biz_111",
+      "n": 8,
+      "correct": 8,
+      "precision": 1.0,
+      "wilson": 0.6756
+    },
+    "ITEM_QTY|biz_112": {
+      "metric": "ITEM_QTY",
+      "store": "biz_112",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "ITEM_QTY|biz_113": {
+      "metric": "ITEM_QTY",
+      "store": "biz_113",
+      "n": 8,
+      "correct": 8,
+      "precision": 1.0,
+      "wilson": 0.6756
+    },
+    "ITEM_QTY|biz_114": {
+      "metric": "ITEM_QTY",
+      "store": "biz_114",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "ITEM_QTY|biz_115": {
+      "metric": "ITEM_QTY",
+      "store": "biz_115",
+      "n": 11,
+      "correct": 11,
+      "precision": 1.0,
+      "wilson": 0.7412
+    },
+    "ITEM_QTY|biz_116": {
+      "metric": "ITEM_QTY",
+      "store": "biz_116",
+      "n": 6,
+      "correct": 6,
+      "precision": 1.0,
+      "wilson": 0.6097
+    },
+    "ITEM_QTY|biz_117": {
+      "metric": "ITEM_QTY",
+      "store": "biz_117",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "ITEM_QTY|biz_118": {
+      "metric": "ITEM_QTY",
+      "store": "biz_118",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "ITEM_QTY|biz_119": {
+      "metric": "ITEM_QTY",
+      "store": "biz_119",
+      "n": 5,
+      "correct": 5,
+      "precision": 1.0,
+      "wilson": 0.5655
+    },
+    "ITEM_QTY|biz_120": {
+      "metric": "ITEM_QTY",
+      "store": "biz_120",
+      "n": 4,
+      "correct": 4,
+      "precision": 1.0,
+      "wilson": 0.5101
+    },
+    "ITEM_QTY|biz_121": {
+      "metric": "ITEM_QTY",
+      "store": "biz_121",
+      "n": 6,
+      "correct": 6,
+      "precision": 1.0,
+      "wilson": 0.6097
+    },
+    "ITEM_QTY|biz_122": {
+      "metric": "ITEM_QTY",
+      "store": "biz_122",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "ITEM_QTY|biz_123": {
+      "metric": "ITEM_QTY",
+      "store": "biz_123",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "ITEM_QTY|biz_124": {
+      "metric": "ITEM_QTY",
+      "store": "biz_124",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "ITEM_QTY|biz_125": {
+      "metric": "ITEM_QTY",
+      "store": "biz_125",
+      "n": 9,
+      "correct": 9,
+      "precision": 1.0,
+      "wilson": 0.7008
+    },
+    "ITEM_QTY|biz_126": {
+      "metric": "ITEM_QTY",
+      "store": "biz_126",
+      "n": 4,
+      "correct": 4,
+      "precision": 1.0,
+      "wilson": 0.5101
+    },
+    "ITEM_QTY|biz_127": {
+      "metric": "ITEM_QTY",
+      "store": "biz_127",
+      "n": 5,
+      "correct": 5,
+      "precision": 1.0,
+      "wilson": 0.5655
+    },
+    "ITEM_QTY|biz_128": {
+      "metric": "ITEM_QTY",
+      "store": "biz_128",
+      "n": 6,
+      "correct": 6,
+      "precision": 1.0,
+      "wilson": 0.6097
+    },
+    "ITEM_QTY|biz_129": {
+      "metric": "ITEM_QTY",
+      "store": "biz_129",
+      "n": 4,
+      "correct": 4,
+      "precision": 1.0,
+      "wilson": 0.5101
+    },
+    "ITEM_QTY|biz_130": {
+      "metric": "ITEM_QTY",
+      "store": "biz_130",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "ITEM_REVENUE|biz_101": {
+      "metric": "ITEM_REVENUE",
+      "store": "biz_101",
+      "n": 4,
+      "correct": 4,
+      "precision": 1.0,
+      "wilson": 0.5101
+    },
+    "ITEM_REVENUE|biz_102": {
+      "metric": "ITEM_REVENUE",
+      "store": "biz_102",
+      "n": 5,
+      "correct": 5,
+      "precision": 1.0,
+      "wilson": 0.5655
+    },
+    "ITEM_REVENUE|biz_103": {
+      "metric": "ITEM_REVENUE",
+      "store": "biz_103",
+      "n": 6,
+      "correct": 6,
+      "precision": 1.0,
+      "wilson": 0.6097
+    },
+    "ITEM_REVENUE|biz_104": {
+      "metric": "ITEM_REVENUE",
+      "store": "biz_104",
+      "n": 11,
+      "correct": 11,
+      "precision": 1.0,
+      "wilson": 0.7412
+    },
+    "ITEM_REVENUE|biz_105": {
+      "metric": "ITEM_REVENUE",
+      "store": "biz_105",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "ITEM_REVENUE|biz_106": {
+      "metric": "ITEM_REVENUE",
+      "store": "biz_106",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "ITEM_REVENUE|biz_107": {
+      "metric": "ITEM_REVENUE",
+      "store": "biz_107",
+      "n": 5,
+      "correct": 5,
+      "precision": 1.0,
+      "wilson": 0.5655
+    },
+    "ITEM_REVENUE|biz_108": {
+      "metric": "ITEM_REVENUE",
+      "store": "biz_108",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "ITEM_REVENUE|biz_109": {
+      "metric": "ITEM_REVENUE",
+      "store": "biz_109",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "ITEM_REVENUE|biz_111": {
+      "metric": "ITEM_REVENUE",
+      "store": "biz_111",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "ITEM_REVENUE|biz_112": {
+      "metric": "ITEM_REVENUE",
+      "store": "biz_112",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "ITEM_REVENUE|biz_113": {
+      "metric": "ITEM_REVENUE",
+      "store": "biz_113",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "ITEM_REVENUE|biz_114": {
+      "metric": "ITEM_REVENUE",
+      "store": "biz_114",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "ITEM_REVENUE|biz_115": {
+      "metric": "ITEM_REVENUE",
+      "store": "biz_115",
+      "n": 6,
+      "correct": 6,
+      "precision": 1.0,
+      "wilson": 0.6097
+    },
+    "ITEM_REVENUE|biz_116": {
+      "metric": "ITEM_REVENUE",
+      "store": "biz_116",
+      "n": 8,
+      "correct": 8,
+      "precision": 1.0,
+      "wilson": 0.6756
+    },
+    "ITEM_REVENUE|biz_117": {
+      "metric": "ITEM_REVENUE",
+      "store": "biz_117",
+      "n": 6,
+      "correct": 6,
+      "precision": 1.0,
+      "wilson": 0.6097
+    },
+    "ITEM_REVENUE|biz_118": {
+      "metric": "ITEM_REVENUE",
+      "store": "biz_118",
+      "n": 5,
+      "correct": 5,
+      "precision": 1.0,
+      "wilson": 0.5655
+    },
+    "ITEM_REVENUE|biz_119": {
+      "metric": "ITEM_REVENUE",
+      "store": "biz_119",
+      "n": 6,
+      "correct": 6,
+      "precision": 1.0,
+      "wilson": 0.6097
+    },
+    "ITEM_REVENUE|biz_121": {
+      "metric": "ITEM_REVENUE",
+      "store": "biz_121",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "ITEM_REVENUE|biz_122": {
+      "metric": "ITEM_REVENUE",
+      "store": "biz_122",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "ITEM_REVENUE|biz_125": {
+      "metric": "ITEM_REVENUE",
+      "store": "biz_125",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "ITEM_REVENUE|biz_126": {
+      "metric": "ITEM_REVENUE",
+      "store": "biz_126",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "ITEM_REVENUE|biz_127": {
+      "metric": "ITEM_REVENUE",
+      "store": "biz_127",
+      "n": 7,
+      "correct": 7,
+      "precision": 1.0,
+      "wilson": 0.6457
+    },
+    "ITEM_REVENUE|biz_128": {
+      "metric": "ITEM_REVENUE",
+      "store": "biz_128",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "ITEM_REVENUE|biz_129": {
+      "metric": "ITEM_REVENUE",
+      "store": "biz_129",
+      "n": 7,
+      "correct": 7,
+      "precision": 1.0,
+      "wilson": 0.6457
+    },
+    "ITEM_REVENUE|biz_130": {
+      "metric": "ITEM_REVENUE",
+      "store": "biz_130",
+      "n": 5,
+      "correct": 5,
+      "precision": 1.0,
+      "wilson": 0.5655
+    },
+    "LIST|biz_102": {
+      "metric": "LIST",
+      "store": "biz_102",
+      "n": 5,
+      "correct": 5,
+      "precision": 1.0,
+      "wilson": 0.5655
+    },
+    "LIST|biz_103": {
+      "metric": "LIST",
+      "store": "biz_103",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "LIST|biz_104": {
+      "metric": "LIST",
+      "store": "biz_104",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "LIST|biz_105": {
+      "metric": "LIST",
+      "store": "biz_105",
+      "n": 5,
+      "correct": 5,
+      "precision": 1.0,
+      "wilson": 0.5655
+    },
+    "LIST|biz_106": {
+      "metric": "LIST",
+      "store": "biz_106",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "LIST|biz_108": {
+      "metric": "LIST",
+      "store": "biz_108",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "LIST|biz_111": {
+      "metric": "LIST",
+      "store": "biz_111",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "LIST|biz_112": {
+      "metric": "LIST",
+      "store": "biz_112",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "LIST|biz_115": {
+      "metric": "LIST",
+      "store": "biz_115",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "LIST|biz_116": {
+      "metric": "LIST",
+      "store": "biz_116",
+      "n": 5,
+      "correct": 5,
+      "precision": 1.0,
+      "wilson": 0.5655
+    },
+    "LIST|biz_117": {
+      "metric": "LIST",
+      "store": "biz_117",
+      "n": 4,
+      "correct": 4,
+      "precision": 1.0,
+      "wilson": 0.5101
+    },
+    "LIST|biz_118": {
+      "metric": "LIST",
+      "store": "biz_118",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "LIST|biz_119": {
+      "metric": "LIST",
+      "store": "biz_119",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "LIST|biz_120": {
+      "metric": "LIST",
+      "store": "biz_120",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "LIST|biz_121": {
+      "metric": "LIST",
+      "store": "biz_121",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "LIST|biz_122": {
+      "metric": "LIST",
+      "store": "biz_122",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "LIST|biz_123": {
+      "metric": "LIST",
+      "store": "biz_123",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "LIST|biz_124": {
+      "metric": "LIST",
+      "store": "biz_124",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "LIST|biz_127": {
+      "metric": "LIST",
+      "store": "biz_127",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "LIST|biz_128": {
+      "metric": "LIST",
+      "store": "biz_128",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "LIST|biz_129": {
+      "metric": "LIST",
+      "store": "biz_129",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "LIST|biz_130": {
+      "metric": "LIST",
+      "store": "biz_130",
+      "n": 5,
+      "correct": 5,
+      "precision": 1.0,
+      "wilson": 0.5655
+    },
+    "LOT_NEAREST_EXPIRY|biz_123": {
+      "metric": "LOT_NEAREST_EXPIRY",
+      "store": "biz_123",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "LOT_NEAREST_EXPIRY|biz_124": {
+      "metric": "LOT_NEAREST_EXPIRY",
+      "store": "biz_124",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "NET_PROFIT|biz_124": {
+      "metric": "NET_PROFIT",
+      "store": "biz_124",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "ORDERS_ABOVE|biz_103": {
+      "metric": "ORDERS_ABOVE",
+      "store": "biz_103",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "ORDERS_ABOVE|biz_105": {
+      "metric": "ORDERS_ABOVE",
+      "store": "biz_105",
+      "n": 4,
+      "correct": 4,
+      "precision": 1.0,
+      "wilson": 0.5101
+    },
+    "ORDERS_ABOVE|biz_106": {
+      "metric": "ORDERS_ABOVE",
+      "store": "biz_106",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "ORDERS_ABOVE|biz_109": {
+      "metric": "ORDERS_ABOVE",
+      "store": "biz_109",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "ORDERS_ABOVE|biz_112": {
+      "metric": "ORDERS_ABOVE",
+      "store": "biz_112",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "ORDERS_ABOVE|biz_117": {
+      "metric": "ORDERS_ABOVE",
+      "store": "biz_117",
+      "n": 6,
+      "correct": 6,
+      "precision": 1.0,
+      "wilson": 0.6097
+    },
+    "ORDERS_ABOVE|biz_121": {
+      "metric": "ORDERS_ABOVE",
+      "store": "biz_121",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "ORDERS_ABOVE|biz_123": {
+      "metric": "ORDERS_ABOVE",
+      "store": "biz_123",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "ORDERS_ABOVE|biz_124": {
+      "metric": "ORDERS_ABOVE",
+      "store": "biz_124",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "ORDERS_ABOVE|biz_130": {
+      "metric": "ORDERS_ABOVE",
+      "store": "biz_130",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "ORDER_COUNT|biz_101": {
+      "metric": "ORDER_COUNT",
+      "store": "biz_101",
+      "n": 8,
+      "correct": 8,
+      "precision": 1.0,
+      "wilson": 0.6756
+    },
+    "ORDER_COUNT|biz_102": {
+      "metric": "ORDER_COUNT",
+      "store": "biz_102",
+      "n": 14,
+      "correct": 14,
+      "precision": 1.0,
+      "wilson": 0.7847
+    },
+    "ORDER_COUNT|biz_103": {
+      "metric": "ORDER_COUNT",
+      "store": "biz_103",
+      "n": 8,
+      "correct": 8,
+      "precision": 1.0,
+      "wilson": 0.6756
+    },
+    "ORDER_COUNT|biz_104": {
+      "metric": "ORDER_COUNT",
+      "store": "biz_104",
+      "n": 13,
+      "correct": 13,
+      "precision": 1.0,
+      "wilson": 0.7719
+    },
+    "ORDER_COUNT|biz_105": {
+      "metric": "ORDER_COUNT",
+      "store": "biz_105",
+      "n": 4,
+      "correct": 4,
+      "precision": 1.0,
+      "wilson": 0.5101
+    },
+    "ORDER_COUNT|biz_106": {
+      "metric": "ORDER_COUNT",
+      "store": "biz_106",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "ORDER_COUNT|biz_108": {
+      "metric": "ORDER_COUNT",
+      "store": "biz_108",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "ORDER_COUNT|biz_109": {
+      "metric": "ORDER_COUNT",
+      "store": "biz_109",
+      "n": 6,
+      "correct": 6,
+      "precision": 1.0,
+      "wilson": 0.6097
+    },
+    "ORDER_COUNT|biz_110": {
+      "metric": "ORDER_COUNT",
+      "store": "biz_110",
+      "n": 11,
+      "correct": 11,
+      "precision": 1.0,
+      "wilson": 0.7412
+    },
+    "ORDER_COUNT|biz_111": {
+      "metric": "ORDER_COUNT",
+      "store": "biz_111",
+      "n": 9,
+      "correct": 9,
+      "precision": 1.0,
+      "wilson": 0.7008
+    },
+    "ORDER_COUNT|biz_112": {
+      "metric": "ORDER_COUNT",
+      "store": "biz_112",
+      "n": 6,
+      "correct": 6,
+      "precision": 1.0,
+      "wilson": 0.6097
+    },
+    "ORDER_COUNT|biz_114": {
+      "metric": "ORDER_COUNT",
+      "store": "biz_114",
+      "n": 8,
+      "correct": 8,
+      "precision": 1.0,
+      "wilson": 0.6756
+    },
+    "ORDER_COUNT|biz_115": {
+      "metric": "ORDER_COUNT",
+      "store": "biz_115",
+      "n": 9,
+      "correct": 9,
+      "precision": 1.0,
+      "wilson": 0.7008
+    },
+    "ORDER_COUNT|biz_116": {
+      "metric": "ORDER_COUNT",
+      "store": "biz_116",
+      "n": 11,
+      "correct": 11,
+      "precision": 1.0,
+      "wilson": 0.7412
+    },
+    "ORDER_COUNT|biz_118": {
+      "metric": "ORDER_COUNT",
+      "store": "biz_118",
+      "n": 4,
+      "correct": 4,
+      "precision": 1.0,
+      "wilson": 0.5101
+    },
+    "ORDER_COUNT|biz_119": {
+      "metric": "ORDER_COUNT",
+      "store": "biz_119",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "ORDER_COUNT|biz_120": {
+      "metric": "ORDER_COUNT",
+      "store": "biz_120",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "ORDER_COUNT|biz_121": {
+      "metric": "ORDER_COUNT",
+      "store": "biz_121",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "ORDER_COUNT|biz_122": {
+      "metric": "ORDER_COUNT",
+      "store": "biz_122",
+      "n": 5,
+      "correct": 5,
+      "precision": 1.0,
+      "wilson": 0.5655
+    },
+    "ORDER_COUNT|biz_123": {
+      "metric": "ORDER_COUNT",
+      "store": "biz_123",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "ORDER_COUNT|biz_124": {
+      "metric": "ORDER_COUNT",
+      "store": "biz_124",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "ORDER_COUNT|biz_125": {
+      "metric": "ORDER_COUNT",
+      "store": "biz_125",
+      "n": 4,
+      "correct": 4,
+      "precision": 1.0,
+      "wilson": 0.5101
+    },
+    "ORDER_COUNT|biz_127": {
+      "metric": "ORDER_COUNT",
+      "store": "biz_127",
+      "n": 5,
+      "correct": 5,
+      "precision": 1.0,
+      "wilson": 0.5655
+    },
+    "ORDER_COUNT|biz_128": {
+      "metric": "ORDER_COUNT",
+      "store": "biz_128",
+      "n": 10,
+      "correct": 10,
+      "precision": 1.0,
+      "wilson": 0.7225
+    },
+    "ORDER_COUNT|biz_129": {
+      "metric": "ORDER_COUNT",
+      "store": "biz_129",
+      "n": 7,
+      "correct": 7,
+      "precision": 1.0,
+      "wilson": 0.6457
+    },
+    "ORDER_COUNT|biz_130": {
+      "metric": "ORDER_COUNT",
+      "store": "biz_130",
+      "n": 10,
+      "correct": 10,
+      "precision": 1.0,
+      "wilson": 0.7225
+    },
+    "OUT_OF_STOCK_COUNT|biz_120": {
+      "metric": "OUT_OF_STOCK_COUNT",
+      "store": "biz_120",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "PAY_CHAN_LIST|biz_108": {
+      "metric": "PAY_CHAN_LIST",
+      "store": "biz_108",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "PAY_CHAN_LIST|biz_109": {
+      "metric": "PAY_CHAN_LIST",
+      "store": "biz_109",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "PAY_CHAN_LIST|biz_111": {
+      "metric": "PAY_CHAN_LIST",
+      "store": "biz_111",
+      "n": 5,
+      "correct": 5,
+      "precision": 1.0,
+      "wilson": 0.5655
+    },
+    "PAY_CHAN_LIST|biz_120": {
+      "metric": "PAY_CHAN_LIST",
+      "store": "biz_120",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "PAY_CHAN_LIST|biz_123": {
+      "metric": "PAY_CHAN_LIST",
+      "store": "biz_123",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "PAY_CHAN_LIST|biz_127": {
+      "metric": "PAY_CHAN_LIST",
+      "store": "biz_127",
+      "n": 7,
+      "correct": 7,
+      "precision": 1.0,
+      "wilson": 0.6457
+    },
+    "PAY_CHAN_LIST|biz_129": {
+      "metric": "PAY_CHAN_LIST",
+      "store": "biz_129",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "PAY_CHAN_PCT|biz_106": {
+      "metric": "PAY_CHAN_PCT",
+      "store": "biz_106",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "PAY_CHAN_PCT|biz_108": {
+      "metric": "PAY_CHAN_PCT",
+      "store": "biz_108",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "PAY_CHAN_PCT|biz_109": {
+      "metric": "PAY_CHAN_PCT",
+      "store": "biz_109",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "PAY_CHAN_PCT|biz_111": {
+      "metric": "PAY_CHAN_PCT",
+      "store": "biz_111",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "PAY_CHAN_PCT|biz_120": {
+      "metric": "PAY_CHAN_PCT",
+      "store": "biz_120",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "PAY_CHAN_PCT|biz_123": {
+      "metric": "PAY_CHAN_PCT",
+      "store": "biz_123",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "PAY_CHAN_PCT|biz_127": {
+      "metric": "PAY_CHAN_PCT",
+      "store": "biz_127",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "PAY_CHAN_PCT|biz_129": {
+      "metric": "PAY_CHAN_PCT",
+      "store": "biz_129",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "PAY_CHAN_REVENUE|biz_106": {
+      "metric": "PAY_CHAN_REVENUE",
+      "store": "biz_106",
+      "n": 5,
+      "correct": 5,
+      "precision": 1.0,
+      "wilson": 0.5655
+    },
+    "PAY_CHAN_REVENUE|biz_108": {
+      "metric": "PAY_CHAN_REVENUE",
+      "store": "biz_108",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "PAY_CHAN_REVENUE|biz_109": {
+      "metric": "PAY_CHAN_REVENUE",
+      "store": "biz_109",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "PAY_CHAN_REVENUE|biz_111": {
+      "metric": "PAY_CHAN_REVENUE",
+      "store": "biz_111",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "PAY_CHAN_REVENUE|biz_127": {
+      "metric": "PAY_CHAN_REVENUE",
+      "store": "biz_127",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "PAY_CHAN_REVENUE|biz_129": {
+      "metric": "PAY_CHAN_REVENUE",
+      "store": "biz_129",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "PEAK_DAY|biz_101": {
+      "metric": "PEAK_DAY",
+      "store": "biz_101",
+      "n": 4,
+      "correct": 4,
+      "precision": 1.0,
+      "wilson": 0.5101
+    },
+    "PEAK_DAY|biz_102": {
+      "metric": "PEAK_DAY",
+      "store": "biz_102",
+      "n": 5,
+      "correct": 5,
+      "precision": 1.0,
+      "wilson": 0.5655
+    },
+    "PEAK_DAY|biz_103": {
+      "metric": "PEAK_DAY",
+      "store": "biz_103",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "PEAK_DAY|biz_104": {
+      "metric": "PEAK_DAY",
+      "store": "biz_104",
+      "n": 5,
+      "correct": 5,
+      "precision": 1.0,
+      "wilson": 0.5655
+    },
+    "PEAK_DAY|biz_105": {
+      "metric": "PEAK_DAY",
+      "store": "biz_105",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "PEAK_DAY|biz_107": {
+      "metric": "PEAK_DAY",
+      "store": "biz_107",
+      "n": 4,
+      "correct": 4,
+      "precision": 1.0,
+      "wilson": 0.5101
+    },
+    "PEAK_DAY|biz_108": {
+      "metric": "PEAK_DAY",
+      "store": "biz_108",
+      "n": 6,
+      "correct": 6,
+      "precision": 1.0,
+      "wilson": 0.6097
+    },
+    "PEAK_DAY|biz_109": {
+      "metric": "PEAK_DAY",
+      "store": "biz_109",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "PEAK_DAY|biz_110": {
+      "metric": "PEAK_DAY",
+      "store": "biz_110",
+      "n": 5,
+      "correct": 5,
+      "precision": 1.0,
+      "wilson": 0.5655
+    },
+    "PEAK_DAY|biz_111": {
+      "metric": "PEAK_DAY",
+      "store": "biz_111",
+      "n": 6,
+      "correct": 6,
+      "precision": 1.0,
+      "wilson": 0.6097
+    },
+    "PEAK_DAY|biz_112": {
+      "metric": "PEAK_DAY",
+      "store": "biz_112",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "PEAK_DAY|biz_113": {
+      "metric": "PEAK_DAY",
+      "store": "biz_113",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "PEAK_DAY|biz_114": {
+      "metric": "PEAK_DAY",
+      "store": "biz_114",
+      "n": 6,
+      "correct": 6,
+      "precision": 1.0,
+      "wilson": 0.6097
+    },
+    "PEAK_DAY|biz_115": {
+      "metric": "PEAK_DAY",
+      "store": "biz_115",
+      "n": 9,
+      "correct": 9,
+      "precision": 1.0,
+      "wilson": 0.7008
+    },
+    "PEAK_DAY|biz_116": {
+      "metric": "PEAK_DAY",
+      "store": "biz_116",
+      "n": 6,
+      "correct": 6,
+      "precision": 1.0,
+      "wilson": 0.6097
+    },
+    "PEAK_DAY|biz_117": {
+      "metric": "PEAK_DAY",
+      "store": "biz_117",
+      "n": 6,
+      "correct": 6,
+      "precision": 1.0,
+      "wilson": 0.6097
+    },
+    "PEAK_DAY|biz_118": {
+      "metric": "PEAK_DAY",
+      "store": "biz_118",
+      "n": 4,
+      "correct": 4,
+      "precision": 1.0,
+      "wilson": 0.5101
+    },
+    "PEAK_DAY|biz_119": {
+      "metric": "PEAK_DAY",
+      "store": "biz_119",
+      "n": 5,
+      "correct": 5,
+      "precision": 1.0,
+      "wilson": 0.5655
+    },
+    "PEAK_DAY|biz_120": {
+      "metric": "PEAK_DAY",
+      "store": "biz_120",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "PEAK_DAY|biz_121": {
+      "metric": "PEAK_DAY",
+      "store": "biz_121",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "PEAK_DAY|biz_122": {
+      "metric": "PEAK_DAY",
+      "store": "biz_122",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "PEAK_DAY|biz_123": {
+      "metric": "PEAK_DAY",
+      "store": "biz_123",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "PEAK_DAY|biz_124": {
+      "metric": "PEAK_DAY",
+      "store": "biz_124",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "PEAK_DAY|biz_125": {
+      "metric": "PEAK_DAY",
+      "store": "biz_125",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "PEAK_DAY|biz_126": {
+      "metric": "PEAK_DAY",
+      "store": "biz_126",
+      "n": 6,
+      "correct": 6,
+      "precision": 1.0,
+      "wilson": 0.6097
+    },
+    "PEAK_DAY|biz_127": {
+      "metric": "PEAK_DAY",
+      "store": "biz_127",
+      "n": 4,
+      "correct": 4,
+      "precision": 1.0,
+      "wilson": 0.5101
+    },
+    "PEAK_DAY|biz_128": {
+      "metric": "PEAK_DAY",
+      "store": "biz_128",
+      "n": 4,
+      "correct": 4,
+      "precision": 1.0,
+      "wilson": 0.5101
+    },
+    "PEAK_DAY|biz_129": {
+      "metric": "PEAK_DAY",
+      "store": "biz_129",
+      "n": 9,
+      "correct": 9,
+      "precision": 1.0,
+      "wilson": 0.7008
+    },
+    "PEAK_DAY|biz_130": {
+      "metric": "PEAK_DAY",
+      "store": "biz_130",
+      "n": 4,
+      "correct": 4,
+      "precision": 1.0,
+      "wilson": 0.5101
+    },
+    "PEAK_MONTH|biz_103": {
+      "metric": "PEAK_MONTH",
+      "store": "biz_103",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "PEAK_MONTH|biz_106": {
+      "metric": "PEAK_MONTH",
+      "store": "biz_106",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "PEAK_MONTH|biz_109": {
+      "metric": "PEAK_MONTH",
+      "store": "biz_109",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "PEAK_MONTH|biz_118": {
+      "metric": "PEAK_MONTH",
+      "store": "biz_118",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "PEAK_MONTH|biz_121": {
+      "metric": "PEAK_MONTH",
+      "store": "biz_121",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "PEAK_MONTH|biz_122": {
+      "metric": "PEAK_MONTH",
+      "store": "biz_122",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "PEAK_MONTH|biz_124": {
+      "metric": "PEAK_MONTH",
+      "store": "biz_124",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "PEAK_MONTH|biz_130": {
+      "metric": "PEAK_MONTH",
+      "store": "biz_130",
+      "n": 4,
+      "correct": 4,
+      "precision": 1.0,
+      "wilson": 0.5101
+    },
+    "PERCENT|biz_102": {
+      "metric": "PERCENT",
+      "store": "biz_102",
+      "n": 8,
+      "correct": 8,
+      "precision": 1.0,
+      "wilson": 0.6756
+    },
+    "PERCENT|biz_103": {
+      "metric": "PERCENT",
+      "store": "biz_103",
+      "n": 5,
+      "correct": 5,
+      "precision": 1.0,
+      "wilson": 0.5655
+    },
+    "PERCENT|biz_104": {
+      "metric": "PERCENT",
+      "store": "biz_104",
+      "n": 10,
+      "correct": 10,
+      "precision": 1.0,
+      "wilson": 0.7225
+    },
+    "PERCENT|biz_105": {
+      "metric": "PERCENT",
+      "store": "biz_105",
+      "n": 7,
+      "correct": 7,
+      "precision": 1.0,
+      "wilson": 0.6457
+    },
+    "PERCENT|biz_106": {
+      "metric": "PERCENT",
+      "store": "biz_106",
+      "n": 4,
+      "correct": 4,
+      "precision": 1.0,
+      "wilson": 0.5101
+    },
+    "PERCENT|biz_108": {
+      "metric": "PERCENT",
+      "store": "biz_108",
+      "n": 6,
+      "correct": 6,
+      "precision": 1.0,
+      "wilson": 0.6097
+    },
+    "PERCENT|biz_111": {
+      "metric": "PERCENT",
+      "store": "biz_111",
+      "n": 6,
+      "correct": 6,
+      "precision": 1.0,
+      "wilson": 0.6097
+    },
+    "PERCENT|biz_112": {
+      "metric": "PERCENT",
+      "store": "biz_112",
+      "n": 4,
+      "correct": 4,
+      "precision": 1.0,
+      "wilson": 0.5101
+    },
+    "PERCENT|biz_115": {
+      "metric": "PERCENT",
+      "store": "biz_115",
+      "n": 8,
+      "correct": 8,
+      "precision": 1.0,
+      "wilson": 0.6756
+    },
+    "PERCENT|biz_116": {
+      "metric": "PERCENT",
+      "store": "biz_116",
+      "n": 6,
+      "correct": 6,
+      "precision": 1.0,
+      "wilson": 0.6097
+    },
+    "PERCENT|biz_117": {
+      "metric": "PERCENT",
+      "store": "biz_117",
+      "n": 6,
+      "correct": 6,
+      "precision": 1.0,
+      "wilson": 0.6097
+    },
+    "PERCENT|biz_118": {
+      "metric": "PERCENT",
+      "store": "biz_118",
+      "n": 7,
+      "correct": 7,
+      "precision": 1.0,
+      "wilson": 0.6457
+    },
+    "PERCENT|biz_119": {
+      "metric": "PERCENT",
+      "store": "biz_119",
+      "n": 8,
+      "correct": 8,
+      "precision": 1.0,
+      "wilson": 0.6756
+    },
+    "PERCENT|biz_120": {
+      "metric": "PERCENT",
+      "store": "biz_120",
+      "n": 8,
+      "correct": 8,
+      "precision": 1.0,
+      "wilson": 0.6756
+    },
+    "PERCENT|biz_121": {
+      "metric": "PERCENT",
+      "store": "biz_121",
+      "n": 8,
+      "correct": 8,
+      "precision": 1.0,
+      "wilson": 0.6756
+    },
+    "PERCENT|biz_122": {
+      "metric": "PERCENT",
+      "store": "biz_122",
+      "n": 9,
+      "correct": 9,
+      "precision": 1.0,
+      "wilson": 0.7008
+    },
+    "PERCENT|biz_123": {
+      "metric": "PERCENT",
+      "store": "biz_123",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "PERCENT|biz_124": {
+      "metric": "PERCENT",
+      "store": "biz_124",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "PERCENT|biz_127": {
+      "metric": "PERCENT",
+      "store": "biz_127",
+      "n": 8,
+      "correct": 8,
+      "precision": 1.0,
+      "wilson": 0.6756
+    },
+    "PERCENT|biz_128": {
+      "metric": "PERCENT",
+      "store": "biz_128",
+      "n": 4,
+      "correct": 4,
+      "precision": 1.0,
+      "wilson": 0.5101
+    },
+    "PERCENT|biz_129": {
+      "metric": "PERCENT",
+      "store": "biz_129",
+      "n": 4,
+      "correct": 4,
+      "precision": 1.0,
+      "wilson": 0.5101
+    },
+    "PERCENT|biz_130": {
+      "metric": "PERCENT",
+      "store": "biz_130",
+      "n": 9,
+      "correct": 9,
+      "precision": 1.0,
+      "wilson": 0.7008
+    },
+    "PERIOD_COMPARE_PCT|biz_102": {
+      "metric": "PERIOD_COMPARE_PCT",
+      "store": "biz_102",
+      "n": 12,
+      "correct": 12,
+      "precision": 1.0,
+      "wilson": 0.7575
+    },
+    "PERIOD_COMPARE_PCT|biz_103": {
+      "metric": "PERIOD_COMPARE_PCT",
+      "store": "biz_103",
+      "n": 12,
+      "correct": 12,
+      "precision": 1.0,
+      "wilson": 0.7575
+    },
+    "PERIOD_COMPARE_PCT|biz_104": {
+      "metric": "PERIOD_COMPARE_PCT",
+      "store": "biz_104",
+      "n": 12,
+      "correct": 12,
+      "precision": 1.0,
+      "wilson": 0.7575
+    },
+    "PERIOD_COMPARE_PCT|biz_105": {
+      "metric": "PERIOD_COMPARE_PCT",
+      "store": "biz_105",
+      "n": 5,
+      "correct": 5,
+      "precision": 1.0,
+      "wilson": 0.5655
+    },
+    "PERIOD_COMPARE_PCT|biz_106": {
+      "metric": "PERIOD_COMPARE_PCT",
+      "store": "biz_106",
+      "n": 6,
+      "correct": 6,
+      "precision": 1.0,
+      "wilson": 0.6097
+    },
+    "PERIOD_COMPARE_PCT|biz_108": {
+      "metric": "PERIOD_COMPARE_PCT",
+      "store": "biz_108",
+      "n": 10,
+      "correct": 10,
+      "precision": 1.0,
+      "wilson": 0.7225
+    },
+    "PERIOD_COMPARE_PCT|biz_109": {
+      "metric": "PERIOD_COMPARE_PCT",
+      "store": "biz_109",
+      "n": 6,
+      "correct": 6,
+      "precision": 1.0,
+      "wilson": 0.6097
+    },
+    "PERIOD_COMPARE_PCT|biz_111": {
+      "metric": "PERIOD_COMPARE_PCT",
+      "store": "biz_111",
+      "n": 10,
+      "correct": 10,
+      "precision": 1.0,
+      "wilson": 0.7225
+    },
+    "PERIOD_COMPARE_PCT|biz_112": {
+      "metric": "PERIOD_COMPARE_PCT",
+      "store": "biz_112",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "PERIOD_COMPARE_PCT|biz_115": {
+      "metric": "PERIOD_COMPARE_PCT",
+      "store": "biz_115",
+      "n": 8,
+      "correct": 8,
+      "precision": 1.0,
+      "wilson": 0.6756
+    },
+    "PERIOD_COMPARE_PCT|biz_116": {
+      "metric": "PERIOD_COMPARE_PCT",
+      "store": "biz_116",
+      "n": 9,
+      "correct": 9,
+      "precision": 1.0,
+      "wilson": 0.7008
+    },
+    "PERIOD_COMPARE_PCT|biz_117": {
+      "metric": "PERIOD_COMPARE_PCT",
+      "store": "biz_117",
+      "n": 7,
+      "correct": 7,
+      "precision": 1.0,
+      "wilson": 0.6457
+    },
+    "PERIOD_COMPARE_PCT|biz_118": {
+      "metric": "PERIOD_COMPARE_PCT",
+      "store": "biz_118",
+      "n": 9,
+      "correct": 9,
+      "precision": 1.0,
+      "wilson": 0.7008
+    },
+    "PERIOD_COMPARE_PCT|biz_119": {
+      "metric": "PERIOD_COMPARE_PCT",
+      "store": "biz_119",
+      "n": 7,
+      "correct": 7,
+      "precision": 1.0,
+      "wilson": 0.6457
+    },
+    "PERIOD_COMPARE_PCT|biz_120": {
+      "metric": "PERIOD_COMPARE_PCT",
+      "store": "biz_120",
+      "n": 5,
+      "correct": 5,
+      "precision": 1.0,
+      "wilson": 0.5655
+    },
+    "PERIOD_COMPARE_PCT|biz_121": {
+      "metric": "PERIOD_COMPARE_PCT",
+      "store": "biz_121",
+      "n": 5,
+      "correct": 5,
+      "precision": 1.0,
+      "wilson": 0.5655
+    },
+    "PERIOD_COMPARE_PCT|biz_122": {
+      "metric": "PERIOD_COMPARE_PCT",
+      "store": "biz_122",
+      "n": 11,
+      "correct": 11,
+      "precision": 1.0,
+      "wilson": 0.7412
+    },
+    "PERIOD_COMPARE_PCT|biz_123": {
+      "metric": "PERIOD_COMPARE_PCT",
+      "store": "biz_123",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "PERIOD_COMPARE_PCT|biz_124": {
+      "metric": "PERIOD_COMPARE_PCT",
+      "store": "biz_124",
+      "n": 7,
+      "correct": 7,
+      "precision": 1.0,
+      "wilson": 0.6457
+    },
+    "PERIOD_COMPARE_PCT|biz_127": {
+      "metric": "PERIOD_COMPARE_PCT",
+      "store": "biz_127",
+      "n": 8,
+      "correct": 8,
+      "precision": 1.0,
+      "wilson": 0.6756
+    },
+    "PERIOD_COMPARE_PCT|biz_128": {
+      "metric": "PERIOD_COMPARE_PCT",
+      "store": "biz_128",
+      "n": 7,
+      "correct": 7,
+      "precision": 1.0,
+      "wilson": 0.6457
+    },
+    "PERIOD_COMPARE_PCT|biz_129": {
+      "metric": "PERIOD_COMPARE_PCT",
+      "store": "biz_129",
+      "n": 7,
+      "correct": 7,
+      "precision": 1.0,
+      "wilson": 0.6457
+    },
+    "PERIOD_COMPARE_PCT|biz_130": {
+      "metric": "PERIOD_COMPARE_PCT",
+      "store": "biz_130",
+      "n": 7,
+      "correct": 7,
+      "precision": 1.0,
+      "wilson": 0.6457
+    },
+    "PHARMA_ACT_REVENUE|biz_119": {
+      "metric": "PHARMA_ACT_REVENUE",
+      "store": "biz_119",
+      "n": 10,
+      "correct": 10,
+      "precision": 1.0,
+      "wilson": 0.7225
+    },
+    "PHARMA_ACT_REVENUE|biz_120": {
+      "metric": "PHARMA_ACT_REVENUE",
+      "store": "biz_120",
+      "n": 8,
+      "correct": 8,
+      "precision": 1.0,
+      "wilson": 0.6756
+    },
+    "PHARMA_ACT_REVENUE|biz_121": {
+      "metric": "PHARMA_ACT_REVENUE",
+      "store": "biz_121",
+      "n": 7,
+      "correct": 7,
+      "precision": 1.0,
+      "wilson": 0.6457
+    },
+    "PHARMA_ACT_REVENUE|biz_122": {
+      "metric": "PHARMA_ACT_REVENUE",
+      "store": "biz_122",
+      "n": 11,
+      "correct": 11,
+      "precision": 1.0,
+      "wilson": 0.7412
+    },
+    "PHARMA_ACT_REVENUE|biz_123": {
+      "metric": "PHARMA_ACT_REVENUE",
+      "store": "biz_123",
+      "n": 4,
+      "correct": 4,
+      "precision": 1.0,
+      "wilson": 0.5101
+    },
+    "PHARMA_ACT_REVENUE|biz_124": {
+      "metric": "PHARMA_ACT_REVENUE",
+      "store": "biz_124",
+      "n": 5,
+      "correct": 5,
+      "precision": 1.0,
+      "wilson": 0.5655
+    },
+    "PHARMA_RX_PCT|biz_119": {
+      "metric": "PHARMA_RX_PCT",
+      "store": "biz_119",
+      "n": 4,
+      "correct": 4,
+      "precision": 1.0,
+      "wilson": 0.5101
+    },
+    "PHARMA_RX_PCT|biz_120": {
+      "metric": "PHARMA_RX_PCT",
+      "store": "biz_120",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "PHARMA_RX_PCT|biz_121": {
+      "metric": "PHARMA_RX_PCT",
+      "store": "biz_121",
+      "n": 6,
+      "correct": 6,
+      "precision": 1.0,
+      "wilson": 0.6097
+    },
+    "PHARMA_RX_PCT|biz_122": {
+      "metric": "PHARMA_RX_PCT",
+      "store": "biz_122",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "PHARMA_RX_PCT|biz_123": {
+      "metric": "PHARMA_RX_PCT",
+      "store": "biz_123",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "PHARMA_RX_PCT|biz_124": {
+      "metric": "PHARMA_RX_PCT",
+      "store": "biz_124",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "PHARMA_RX_REVENUE|biz_119": {
+      "metric": "PHARMA_RX_REVENUE",
+      "store": "biz_119",
+      "n": 5,
+      "correct": 5,
+      "precision": 1.0,
+      "wilson": 0.5655
+    },
+    "PHARMA_RX_REVENUE|biz_120": {
+      "metric": "PHARMA_RX_REVENUE",
+      "store": "biz_120",
+      "n": 7,
+      "correct": 7,
+      "precision": 1.0,
+      "wilson": 0.6457
+    },
+    "PHARMA_RX_REVENUE|biz_121": {
+      "metric": "PHARMA_RX_REVENUE",
+      "store": "biz_121",
+      "n": 5,
+      "correct": 5,
+      "precision": 1.0,
+      "wilson": 0.5655
+    },
+    "PHARMA_RX_REVENUE|biz_122": {
+      "metric": "PHARMA_RX_REVENUE",
+      "store": "biz_122",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "PHARMA_RX_REVENUE|biz_123": {
+      "metric": "PHARMA_RX_REVENUE",
+      "store": "biz_123",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "PHARMA_RX_REVENUE|biz_124": {
+      "metric": "PHARMA_RX_REVENUE",
+      "store": "biz_124",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "PRICE_CHANGE_EFFECT|biz_103": {
+      "metric": "PRICE_CHANGE_EFFECT",
+      "store": "biz_103",
+      "n": 9,
+      "correct": 9,
+      "precision": 1.0,
+      "wilson": 0.7008
+    },
+    "PRICE_CHANGE_EFFECT|biz_105": {
+      "metric": "PRICE_CHANGE_EFFECT",
+      "store": "biz_105",
+      "n": 9,
+      "correct": 9,
+      "precision": 1.0,
+      "wilson": 0.7008
+    },
+    "PRICE_CHANGE_EFFECT|biz_106": {
+      "metric": "PRICE_CHANGE_EFFECT",
+      "store": "biz_106",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "PRICE_CHANGE_EFFECT|biz_109": {
+      "metric": "PRICE_CHANGE_EFFECT",
+      "store": "biz_109",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "PRICE_CHANGE_EFFECT|biz_112": {
+      "metric": "PRICE_CHANGE_EFFECT",
+      "store": "biz_112",
+      "n": 12,
+      "correct": 12,
+      "precision": 1.0,
+      "wilson": 0.7575
+    },
+    "PRICE_CHANGE_EFFECT|biz_117": {
+      "metric": "PRICE_CHANGE_EFFECT",
+      "store": "biz_117",
+      "n": 6,
+      "correct": 6,
+      "precision": 1.0,
+      "wilson": 0.6097
+    },
+    "PRICE_CHANGE_EFFECT|biz_118": {
+      "metric": "PRICE_CHANGE_EFFECT",
+      "store": "biz_118",
+      "n": 6,
+      "correct": 6,
+      "precision": 1.0,
+      "wilson": 0.6097
+    },
+    "PRICE_CHANGE_EFFECT|biz_121": {
+      "metric": "PRICE_CHANGE_EFFECT",
+      "store": "biz_121",
+      "n": 8,
+      "correct": 8,
+      "precision": 1.0,
+      "wilson": 0.6756
+    },
+    "PRICE_CHANGE_EFFECT|biz_122": {
+      "metric": "PRICE_CHANGE_EFFECT",
+      "store": "biz_122",
+      "n": 11,
+      "correct": 11,
+      "precision": 1.0,
+      "wilson": 0.7412
+    },
+    "PRICE_CHANGE_EFFECT|biz_123": {
+      "metric": "PRICE_CHANGE_EFFECT",
+      "store": "biz_123",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "PRICE_CHANGE_EFFECT|biz_124": {
+      "metric": "PRICE_CHANGE_EFFECT",
+      "store": "biz_124",
+      "n": 6,
+      "correct": 6,
+      "precision": 1.0,
+      "wilson": 0.6097
+    },
+    "PRICE_CHANGE_EFFECT|biz_130": {
+      "metric": "PRICE_CHANGE_EFFECT",
+      "store": "biz_130",
+      "n": 8,
+      "correct": 8,
+      "precision": 1.0,
+      "wilson": 0.6756
+    },
+    "REVENUE|biz_101": {
+      "metric": "REVENUE",
+      "store": "biz_101",
+      "n": 15,
+      "correct": 15,
+      "precision": 1.0,
+      "wilson": 0.7961
+    },
+    "REVENUE|biz_102": {
+      "metric": "REVENUE",
+      "store": "biz_102",
+      "n": 29,
+      "correct": 29,
+      "precision": 1.0,
+      "wilson": 0.883
+    },
+    "REVENUE|biz_103": {
+      "metric": "REVENUE",
+      "store": "biz_103",
+      "n": 21,
+      "correct": 21,
+      "precision": 1.0,
+      "wilson": 0.8454
+    },
+    "REVENUE|biz_104": {
+      "metric": "REVENUE",
+      "store": "biz_104",
+      "n": 16,
+      "correct": 16,
+      "precision": 1.0,
+      "wilson": 0.8064
+    },
+    "REVENUE|biz_105": {
+      "metric": "REVENUE",
+      "store": "biz_105",
+      "n": 13,
+      "correct": 13,
+      "precision": 1.0,
+      "wilson": 0.7719
+    },
+    "REVENUE|biz_106": {
+      "metric": "REVENUE",
+      "store": "biz_106",
+      "n": 8,
+      "correct": 8,
+      "precision": 1.0,
+      "wilson": 0.6756
+    },
+    "REVENUE|biz_107": {
+      "metric": "REVENUE",
+      "store": "biz_107",
+      "n": 20,
+      "correct": 20,
+      "precision": 1.0,
+      "wilson": 0.8389
+    },
+    "REVENUE|biz_108": {
+      "metric": "REVENUE",
+      "store": "biz_108",
+      "n": 17,
+      "correct": 17,
+      "precision": 1.0,
+      "wilson": 0.8157
+    },
+    "REVENUE|biz_109": {
+      "metric": "REVENUE",
+      "store": "biz_109",
+      "n": 8,
+      "correct": 8,
+      "precision": 1.0,
+      "wilson": 0.6756
+    },
+    "REVENUE|biz_110": {
+      "metric": "REVENUE",
+      "store": "biz_110",
+      "n": 24,
+      "correct": 24,
+      "precision": 1.0,
+      "wilson": 0.862
+    },
+    "REVENUE|biz_111": {
+      "metric": "REVENUE",
+      "store": "biz_111",
+      "n": 10,
+      "correct": 10,
+      "precision": 1.0,
+      "wilson": 0.7225
+    },
+    "REVENUE|biz_112": {
+      "metric": "REVENUE",
+      "store": "biz_112",
+      "n": 21,
+      "correct": 21,
+      "precision": 1.0,
+      "wilson": 0.8454
+    },
+    "REVENUE|biz_113": {
+      "metric": "REVENUE",
+      "store": "biz_113",
+      "n": 23,
+      "correct": 23,
+      "precision": 1.0,
+      "wilson": 0.8569
+    },
+    "REVENUE|biz_114": {
+      "metric": "REVENUE",
+      "store": "biz_114",
+      "n": 16,
+      "correct": 16,
+      "precision": 1.0,
+      "wilson": 0.8064
+    },
+    "REVENUE|biz_115": {
+      "metric": "REVENUE",
+      "store": "biz_115",
+      "n": 22,
+      "correct": 22,
+      "precision": 1.0,
+      "wilson": 0.8513
+    },
+    "REVENUE|biz_116": {
+      "metric": "REVENUE",
+      "store": "biz_116",
+      "n": 21,
+      "correct": 21,
+      "precision": 1.0,
+      "wilson": 0.8454
+    },
+    "REVENUE|biz_117": {
+      "metric": "REVENUE",
+      "store": "biz_117",
+      "n": 10,
+      "correct": 10,
+      "precision": 1.0,
+      "wilson": 0.7225
+    },
+    "REVENUE|biz_118": {
+      "metric": "REVENUE",
+      "store": "biz_118",
+      "n": 12,
+      "correct": 12,
+      "precision": 1.0,
+      "wilson": 0.7575
+    },
+    "REVENUE|biz_119": {
+      "metric": "REVENUE",
+      "store": "biz_119",
+      "n": 11,
+      "correct": 11,
+      "precision": 1.0,
+      "wilson": 0.7412
+    },
+    "REVENUE|biz_120": {
+      "metric": "REVENUE",
+      "store": "biz_120",
+      "n": 14,
+      "correct": 14,
+      "precision": 1.0,
+      "wilson": 0.7847
+    },
+    "REVENUE|biz_121": {
+      "metric": "REVENUE",
+      "store": "biz_121",
+      "n": 18,
+      "correct": 18,
+      "precision": 1.0,
+      "wilson": 0.8241
+    },
+    "REVENUE|biz_122": {
+      "metric": "REVENUE",
+      "store": "biz_122",
+      "n": 20,
+      "correct": 20,
+      "precision": 1.0,
+      "wilson": 0.8389
+    },
+    "REVENUE|biz_123": {
+      "metric": "REVENUE",
+      "store": "biz_123",
+      "n": 11,
+      "correct": 11,
+      "precision": 1.0,
+      "wilson": 0.7412
+    },
+    "REVENUE|biz_124": {
+      "metric": "REVENUE",
+      "store": "biz_124",
+      "n": 8,
+      "correct": 8,
+      "precision": 1.0,
+      "wilson": 0.6756
+    },
+    "REVENUE|biz_125": {
+      "metric": "REVENUE",
+      "store": "biz_125",
+      "n": 19,
+      "correct": 19,
+      "precision": 1.0,
+      "wilson": 0.8318
+    },
+    "REVENUE|biz_126": {
+      "metric": "REVENUE",
+      "store": "biz_126",
+      "n": 22,
+      "correct": 22,
+      "precision": 1.0,
+      "wilson": 0.8513
+    },
+    "REVENUE|biz_127": {
+      "metric": "REVENUE",
+      "store": "biz_127",
+      "n": 23,
+      "correct": 23,
+      "precision": 1.0,
+      "wilson": 0.8569
+    },
+    "REVENUE|biz_128": {
+      "metric": "REVENUE",
+      "store": "biz_128",
+      "n": 19,
+      "correct": 19,
+      "precision": 1.0,
+      "wilson": 0.8318
+    },
+    "REVENUE|biz_129": {
+      "metric": "REVENUE",
+      "store": "biz_129",
+      "n": 17,
+      "correct": 17,
+      "precision": 1.0,
+      "wilson": 0.8157
+    },
+    "REVENUE|biz_130": {
+      "metric": "REVENUE",
+      "store": "biz_130",
+      "n": 18,
+      "correct": 18,
+      "precision": 1.0,
+      "wilson": 0.8241
+    },
+    "SHIFT_COMPARE_PCT|biz_105": {
+      "metric": "SHIFT_COMPARE_PCT",
+      "store": "biz_105",
+      "n": 4,
+      "correct": 4,
+      "precision": 1.0,
+      "wilson": 0.5101
+    },
+    "SHIFT_COMPARE_PCT|biz_106": {
+      "metric": "SHIFT_COMPARE_PCT",
+      "store": "biz_106",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "SHIFT_COMPARE_PCT|biz_108": {
+      "metric": "SHIFT_COMPARE_PCT",
+      "store": "biz_108",
+      "n": 4,
+      "correct": 4,
+      "precision": 1.0,
+      "wilson": 0.5101
+    },
+    "SHIFT_COMPARE_PCT|biz_109": {
+      "metric": "SHIFT_COMPARE_PCT",
+      "store": "biz_109",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "SHIFT_COMPARE_PCT|biz_117": {
+      "metric": "SHIFT_COMPARE_PCT",
+      "store": "biz_117",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "SHIFT_COMPARE_PCT|biz_119": {
+      "metric": "SHIFT_COMPARE_PCT",
+      "store": "biz_119",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "SHIFT_COMPARE_PCT|biz_120": {
+      "metric": "SHIFT_COMPARE_PCT",
+      "store": "biz_120",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "SHIFT_COMPARE_PCT|biz_128": {
+      "metric": "SHIFT_COMPARE_PCT",
+      "store": "biz_128",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "SHIFT_ORDER_COUNT|biz_105": {
+      "metric": "SHIFT_ORDER_COUNT",
+      "store": "biz_105",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "SHIFT_ORDER_COUNT|biz_106": {
+      "metric": "SHIFT_ORDER_COUNT",
+      "store": "biz_106",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "SHIFT_ORDER_COUNT|biz_108": {
+      "metric": "SHIFT_ORDER_COUNT",
+      "store": "biz_108",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "SHIFT_ORDER_COUNT|biz_109": {
+      "metric": "SHIFT_ORDER_COUNT",
+      "store": "biz_109",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "SHIFT_ORDER_COUNT|biz_117": {
+      "metric": "SHIFT_ORDER_COUNT",
+      "store": "biz_117",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "SHIFT_ORDER_COUNT|biz_119": {
+      "metric": "SHIFT_ORDER_COUNT",
+      "store": "biz_119",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "SHIFT_ORDER_COUNT|biz_120": {
+      "metric": "SHIFT_ORDER_COUNT",
+      "store": "biz_120",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "SHIFT_ORDER_COUNT|biz_123": {
+      "metric": "SHIFT_ORDER_COUNT",
+      "store": "biz_123",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "SHIFT_ORDER_COUNT|biz_124": {
+      "metric": "SHIFT_ORDER_COUNT",
+      "store": "biz_124",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "SHIFT_ORDER_COUNT|biz_128": {
+      "metric": "SHIFT_ORDER_COUNT",
+      "store": "biz_128",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "SHIFT_REVENUE|biz_105": {
+      "metric": "SHIFT_REVENUE",
+      "store": "biz_105",
+      "n": 7,
+      "correct": 7,
+      "precision": 1.0,
+      "wilson": 0.6457
+    },
+    "SHIFT_REVENUE|biz_106": {
+      "metric": "SHIFT_REVENUE",
+      "store": "biz_106",
+      "n": 4,
+      "correct": 4,
+      "precision": 1.0,
+      "wilson": 0.5101
+    },
+    "SHIFT_REVENUE|biz_108": {
+      "metric": "SHIFT_REVENUE",
+      "store": "biz_108",
+      "n": 5,
+      "correct": 5,
+      "precision": 1.0,
+      "wilson": 0.5655
+    },
+    "SHIFT_REVENUE|biz_109": {
+      "metric": "SHIFT_REVENUE",
+      "store": "biz_109",
+      "n": 4,
+      "correct": 4,
+      "precision": 1.0,
+      "wilson": 0.5101
+    },
+    "SHIFT_REVENUE|biz_117": {
+      "metric": "SHIFT_REVENUE",
+      "store": "biz_117",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "SHIFT_REVENUE|biz_119": {
+      "metric": "SHIFT_REVENUE",
+      "store": "biz_119",
+      "n": 5,
+      "correct": 5,
+      "precision": 1.0,
+      "wilson": 0.5655
+    },
+    "SHIFT_REVENUE|biz_120": {
+      "metric": "SHIFT_REVENUE",
+      "store": "biz_120",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "SHIFT_REVENUE|biz_123": {
+      "metric": "SHIFT_REVENUE",
+      "store": "biz_123",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "SHIFT_REVENUE|biz_124": {
+      "metric": "SHIFT_REVENUE",
+      "store": "biz_124",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "SHIFT_REVENUE|biz_128": {
+      "metric": "SHIFT_REVENUE",
+      "store": "biz_128",
+      "n": 6,
+      "correct": 6,
+      "precision": 1.0,
+      "wilson": 0.6097
+    },
+    "SIZE_QTY|biz_104": {
+      "metric": "SIZE_QTY",
+      "store": "biz_104",
+      "n": 14,
+      "correct": 14,
+      "precision": 1.0,
+      "wilson": 0.7847
+    },
+    "SIZE_QTY|biz_105": {
+      "metric": "SIZE_QTY",
+      "store": "biz_105",
+      "n": 5,
+      "correct": 5,
+      "precision": 1.0,
+      "wilson": 0.5655
+    },
+    "SIZE_QTY|biz_106": {
+      "metric": "SIZE_QTY",
+      "store": "biz_106",
+      "n": 7,
+      "correct": 7,
+      "precision": 1.0,
+      "wilson": 0.6457
+    },
+    "SIZE_QTY|biz_111": {
+      "metric": "SIZE_QTY",
+      "store": "biz_111",
+      "n": 11,
+      "correct": 11,
+      "precision": 1.0,
+      "wilson": 0.7412
+    },
+    "SIZE_QTY|biz_112": {
+      "metric": "SIZE_QTY",
+      "store": "biz_112",
+      "n": 9,
+      "correct": 9,
+      "precision": 1.0,
+      "wilson": 0.7008
+    },
+    "STOCK_PACK_SPLIT|biz_105": {
+      "metric": "STOCK_PACK_SPLIT",
+      "store": "biz_105",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "STOCK_PACK_SPLIT|biz_106": {
+      "metric": "STOCK_PACK_SPLIT",
+      "store": "biz_106",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "STOCK_PACK_SPLIT|biz_117": {
+      "metric": "STOCK_PACK_SPLIT",
+      "store": "biz_117",
+      "n": 4,
+      "correct": 4,
+      "precision": 1.0,
+      "wilson": 0.5101
+    },
+    "STOCK_PACK_SPLIT|biz_121": {
+      "metric": "STOCK_PACK_SPLIT",
+      "store": "biz_121",
+      "n": 6,
+      "correct": 6,
+      "precision": 1.0,
+      "wilson": 0.6097
+    },
+    "STOCK_PACK_SPLIT|biz_122": {
+      "metric": "STOCK_PACK_SPLIT",
+      "store": "biz_122",
+      "n": 5,
+      "correct": 5,
+      "precision": 1.0,
+      "wilson": 0.5655
+    },
+    "STOCK_QTY|biz_105": {
+      "metric": "STOCK_QTY",
+      "store": "biz_105",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "STOCK_QTY|biz_106": {
+      "metric": "STOCK_QTY",
+      "store": "biz_106",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "STOCK_QTY|biz_108": {
+      "metric": "STOCK_QTY",
+      "store": "biz_108",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "STOCK_QTY|biz_109": {
+      "metric": "STOCK_QTY",
+      "store": "biz_109",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "STOCK_QTY|biz_117": {
+      "metric": "STOCK_QTY",
+      "store": "biz_117",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "STOCK_QTY|biz_119": {
+      "metric": "STOCK_QTY",
+      "store": "biz_119",
+      "n": 4,
+      "correct": 4,
+      "precision": 1.0,
+      "wilson": 0.5101
+    },
+    "STOCK_QTY|biz_120": {
+      "metric": "STOCK_QTY",
+      "store": "biz_120",
+      "n": 13,
+      "correct": 13,
+      "precision": 1.0,
+      "wilson": 0.7719
+    },
+    "STOCK_QTY|biz_121": {
+      "metric": "STOCK_QTY",
+      "store": "biz_121",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "STOCK_QTY|biz_123": {
+      "metric": "STOCK_QTY",
+      "store": "biz_123",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "STOCK_QTY|biz_124": {
+      "metric": "STOCK_QTY",
+      "store": "biz_124",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "STOCK_QTY|biz_128": {
+      "metric": "STOCK_QTY",
+      "store": "biz_128",
+      "n": 5,
+      "correct": 5,
+      "precision": 1.0,
+      "wilson": 0.5655
+    },
+    "STOCK_VALUE|biz_106": {
+      "metric": "STOCK_VALUE",
+      "store": "biz_106",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "STOCK_VALUE|biz_109": {
+      "metric": "STOCK_VALUE",
+      "store": "biz_109",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "STOCK_VALUE|biz_120": {
+      "metric": "STOCK_VALUE",
+      "store": "biz_120",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "STOCK_VALUE|biz_123": {
+      "metric": "STOCK_VALUE",
+      "store": "biz_123",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "STOCK_VALUE|biz_124": {
+      "metric": "STOCK_VALUE",
+      "store": "biz_124",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "TOP_CUSTOMER|biz_102": {
+      "metric": "TOP_CUSTOMER",
+      "store": "biz_102",
+      "n": 9,
+      "correct": 9,
+      "precision": 1.0,
+      "wilson": 0.7008
+    },
+    "TOP_CUSTOMER|biz_103": {
+      "metric": "TOP_CUSTOMER",
+      "store": "biz_103",
+      "n": 4,
+      "correct": 4,
+      "precision": 1.0,
+      "wilson": 0.5101
+    },
+    "TOP_CUSTOMER|biz_104": {
+      "metric": "TOP_CUSTOMER",
+      "store": "biz_104",
+      "n": 5,
+      "correct": 5,
+      "precision": 1.0,
+      "wilson": 0.5655
+    },
+    "TOP_CUSTOMER|biz_105": {
+      "metric": "TOP_CUSTOMER",
+      "store": "biz_105",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "TOP_CUSTOMER|biz_106": {
+      "metric": "TOP_CUSTOMER",
+      "store": "biz_106",
+      "n": 4,
+      "correct": 4,
+      "precision": 1.0,
+      "wilson": 0.5101
+    },
+    "TOP_CUSTOMER|biz_108": {
+      "metric": "TOP_CUSTOMER",
+      "store": "biz_108",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "TOP_CUSTOMER|biz_109": {
+      "metric": "TOP_CUSTOMER",
+      "store": "biz_109",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "TOP_CUSTOMER|biz_111": {
+      "metric": "TOP_CUSTOMER",
+      "store": "biz_111",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "TOP_CUSTOMER|biz_115": {
+      "metric": "TOP_CUSTOMER",
+      "store": "biz_115",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "TOP_CUSTOMER|biz_116": {
+      "metric": "TOP_CUSTOMER",
+      "store": "biz_116",
+      "n": 5,
+      "correct": 5,
+      "precision": 1.0,
+      "wilson": 0.5655
+    },
+    "TOP_CUSTOMER|biz_117": {
+      "metric": "TOP_CUSTOMER",
+      "store": "biz_117",
+      "n": 5,
+      "correct": 5,
+      "precision": 1.0,
+      "wilson": 0.5655
+    },
+    "TOP_CUSTOMER|biz_118": {
+      "metric": "TOP_CUSTOMER",
+      "store": "biz_118",
+      "n": 8,
+      "correct": 8,
+      "precision": 1.0,
+      "wilson": 0.6756
+    },
+    "TOP_CUSTOMER|biz_119": {
+      "metric": "TOP_CUSTOMER",
+      "store": "biz_119",
+      "n": 5,
+      "correct": 5,
+      "precision": 1.0,
+      "wilson": 0.5655
+    },
+    "TOP_CUSTOMER|biz_120": {
+      "metric": "TOP_CUSTOMER",
+      "store": "biz_120",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "TOP_CUSTOMER|biz_121": {
+      "metric": "TOP_CUSTOMER",
+      "store": "biz_121",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "TOP_CUSTOMER|biz_122": {
+      "metric": "TOP_CUSTOMER",
+      "store": "biz_122",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "TOP_CUSTOMER|biz_123": {
+      "metric": "TOP_CUSTOMER",
+      "store": "biz_123",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "TOP_CUSTOMER|biz_124": {
+      "metric": "TOP_CUSTOMER",
+      "store": "biz_124",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "TOP_CUSTOMER|biz_127": {
+      "metric": "TOP_CUSTOMER",
+      "store": "biz_127",
+      "n": 7,
+      "correct": 7,
+      "precision": 1.0,
+      "wilson": 0.6457
+    },
+    "TOP_CUSTOMER|biz_128": {
+      "metric": "TOP_CUSTOMER",
+      "store": "biz_128",
+      "n": 4,
+      "correct": 4,
+      "precision": 1.0,
+      "wilson": 0.5101
+    },
+    "TOP_CUSTOMER|biz_129": {
+      "metric": "TOP_CUSTOMER",
+      "store": "biz_129",
+      "n": 5,
+      "correct": 5,
+      "precision": 1.0,
+      "wilson": 0.5655
+    },
+    "TOP_ITEM|biz_101": {
+      "metric": "TOP_ITEM",
+      "store": "biz_101",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "TOP_ITEM|biz_103": {
+      "metric": "TOP_ITEM",
+      "store": "biz_103",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "TOP_ITEM|biz_104": {
+      "metric": "TOP_ITEM",
+      "store": "biz_104",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "TOP_ITEM|biz_107": {
+      "metric": "TOP_ITEM",
+      "store": "biz_107",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "TOP_ITEM|biz_113": {
+      "metric": "TOP_ITEM",
+      "store": "biz_113",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "TOP_ITEM|biz_114": {
+      "metric": "TOP_ITEM",
+      "store": "biz_114",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "TOP_ITEM|biz_117": {
+      "metric": "TOP_ITEM",
+      "store": "biz_117",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "TOP_ITEM|biz_118": {
+      "metric": "TOP_ITEM",
+      "store": "biz_118",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "TOP_ITEM|biz_119": {
+      "metric": "TOP_ITEM",
+      "store": "biz_119",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "TOP_ITEM|biz_121": {
+      "metric": "TOP_ITEM",
+      "store": "biz_121",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "TOP_ITEM|biz_122": {
+      "metric": "TOP_ITEM",
+      "store": "biz_122",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "TOP_ITEM|biz_123": {
+      "metric": "TOP_ITEM",
+      "store": "biz_123",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "TOP_ITEM|biz_124": {
+      "metric": "TOP_ITEM",
+      "store": "biz_124",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "TOP_ITEM|biz_125": {
+      "metric": "TOP_ITEM",
+      "store": "biz_125",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "TOP_ITEM|biz_126": {
+      "metric": "TOP_ITEM",
+      "store": "biz_126",
+      "n": 4,
+      "correct": 4,
+      "precision": 1.0,
+      "wilson": 0.5101
+    },
+    "TOP_ITEM|biz_130": {
+      "metric": "TOP_ITEM",
+      "store": "biz_130",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "TOP_PROFIT_ITEM|biz_109": {
+      "metric": "TOP_PROFIT_ITEM",
+      "store": "biz_109",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "TOP_PROFIT_ITEM|biz_123": {
+      "metric": "TOP_PROFIT_ITEM",
+      "store": "biz_123",
+      "n": 4,
+      "correct": 4,
+      "precision": 1.0,
+      "wilson": 0.5101
+    },
+    "TOP_PROFIT_ITEM|biz_124": {
+      "metric": "TOP_PROFIT_ITEM",
+      "store": "biz_124",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "TOP_STAFF_REVENUE|biz_108": {
+      "metric": "TOP_STAFF_REVENUE",
+      "store": "biz_108",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "TOP_STAFF_REVENUE|biz_109": {
+      "metric": "TOP_STAFF_REVENUE",
+      "store": "biz_109",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "TOP_STAFF_REVENUE|biz_123": {
+      "metric": "TOP_STAFF_REVENUE",
+      "store": "biz_123",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "TOP_STAFF_REVENUE|biz_124": {
+      "metric": "TOP_STAFF_REVENUE",
+      "store": "biz_124",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "TOP_SUPPLIER|biz_105": {
+      "metric": "TOP_SUPPLIER",
+      "store": "biz_105",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "TOP_SUPPLIER|biz_117": {
+      "metric": "TOP_SUPPLIER",
+      "store": "biz_117",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "TOP_SUPPLIER|biz_123": {
+      "metric": "TOP_SUPPLIER",
+      "store": "biz_123",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "TOP_SUPPLIER|biz_124": {
+      "metric": "TOP_SUPPLIER",
+      "store": "biz_124",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "TREND_BOOL|biz_103": {
+      "metric": "TREND_BOOL",
+      "store": "biz_103",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "TREND_BOOL|biz_105": {
+      "metric": "TREND_BOOL",
+      "store": "biz_105",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "TREND_BOOL|biz_106": {
+      "metric": "TREND_BOOL",
+      "store": "biz_106",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "TREND_BOOL|biz_109": {
+      "metric": "TREND_BOOL",
+      "store": "biz_109",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "TREND_BOOL|biz_112": {
+      "metric": "TREND_BOOL",
+      "store": "biz_112",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "TREND_BOOL|biz_117": {
+      "metric": "TREND_BOOL",
+      "store": "biz_117",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "TREND_BOOL|biz_121": {
+      "metric": "TREND_BOOL",
+      "store": "biz_121",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "TREND_BOOL|biz_122": {
+      "metric": "TREND_BOOL",
+      "store": "biz_122",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "TREND_BOOL|biz_123": {
+      "metric": "TREND_BOOL",
+      "store": "biz_123",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "TREND_BOOL|biz_124": {
+      "metric": "TREND_BOOL",
+      "store": "biz_124",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "TREND_BOOL|biz_130": {
+      "metric": "TREND_BOOL",
+      "store": "biz_130",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "UNANSWERABLE|biz_103": {
+      "metric": "UNANSWERABLE",
+      "store": "biz_103",
+      "n": 12,
+      "correct": 12,
+      "precision": 1.0,
+      "wilson": 0.7575
+    },
+    "UNANSWERABLE|biz_105": {
+      "metric": "UNANSWERABLE",
+      "store": "biz_105",
+      "n": 5,
+      "correct": 5,
+      "precision": 1.0,
+      "wilson": 0.5655
+    },
+    "UNANSWERABLE|biz_106": {
+      "metric": "UNANSWERABLE",
+      "store": "biz_106",
+      "n": 7,
+      "correct": 7,
+      "precision": 1.0,
+      "wilson": 0.6457
+    },
+    "UNANSWERABLE|biz_109": {
+      "metric": "UNANSWERABLE",
+      "store": "biz_109",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "UNANSWERABLE|biz_112": {
+      "metric": "UNANSWERABLE",
+      "store": "biz_112",
+      "n": 12,
+      "correct": 12,
+      "precision": 1.0,
+      "wilson": 0.7575
+    },
+    "UNANSWERABLE|biz_117": {
+      "metric": "UNANSWERABLE",
+      "store": "biz_117",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "UNANSWERABLE|biz_118": {
+      "metric": "UNANSWERABLE",
+      "store": "biz_118",
+      "n": 6,
+      "correct": 6,
+      "precision": 1.0,
+      "wilson": 0.6097
+    },
+    "UNANSWERABLE|biz_121": {
+      "metric": "UNANSWERABLE",
+      "store": "biz_121",
+      "n": 7,
+      "correct": 7,
+      "precision": 1.0,
+      "wilson": 0.6457
+    },
+    "UNANSWERABLE|biz_122": {
+      "metric": "UNANSWERABLE",
+      "store": "biz_122",
+      "n": 4,
+      "correct": 4,
+      "precision": 1.0,
+      "wilson": 0.5101
+    },
+    "UNANSWERABLE|biz_123": {
+      "metric": "UNANSWERABLE",
+      "store": "biz_123",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "UNANSWERABLE|biz_124": {
+      "metric": "UNANSWERABLE",
+      "store": "biz_124",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "UNANSWERABLE|biz_130": {
+      "metric": "UNANSWERABLE",
+      "store": "biz_130",
+      "n": 8,
+      "correct": 8,
+      "precision": 1.0,
+      "wilson": 0.6756
+    },
+    "UNIT_GENERAL_QTY|biz_106": {
+      "metric": "UNIT_GENERAL_QTY",
+      "store": "biz_106",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "UNIT_GENERAL_QTY|biz_111": {
+      "metric": "UNIT_GENERAL_QTY",
+      "store": "biz_111",
+      "n": 4,
+      "correct": 4,
+      "precision": 1.0,
+      "wilson": 0.5101
+    },
+    "UNIT_GENERAL_QTY|biz_112": {
+      "metric": "UNIT_GENERAL_QTY",
+      "store": "biz_112",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "UNIT_GENERAL_QTY|biz_115": {
+      "metric": "UNIT_GENERAL_QTY",
+      "store": "biz_115",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "UNIT_GENERAL_QTY|biz_116": {
+      "metric": "UNIT_GENERAL_QTY",
+      "store": "biz_116",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "UNIT_GENERAL_QTY|biz_118": {
+      "metric": "UNIT_GENERAL_QTY",
+      "store": "biz_118",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "UNIT_GENERAL_QTY|biz_119": {
+      "metric": "UNIT_GENERAL_QTY",
+      "store": "biz_119",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "UNIT_GENERAL_QTY|biz_120": {
+      "metric": "UNIT_GENERAL_QTY",
+      "store": "biz_120",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "UNIT_GENERAL_QTY|biz_127": {
+      "metric": "UNIT_GENERAL_QTY",
+      "store": "biz_127",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "UNIT_GENERAL_QTY|biz_128": {
+      "metric": "UNIT_GENERAL_QTY",
+      "store": "biz_128",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "UNIT_GENERAL_QTY|biz_129": {
+      "metric": "UNIT_GENERAL_QTY",
+      "store": "biz_129",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "UNIT_SELL_PRICE|biz_101": {
+      "metric": "UNIT_SELL_PRICE",
+      "store": "biz_101",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "UNIT_SELL_PRICE|biz_102": {
+      "metric": "UNIT_SELL_PRICE",
+      "store": "biz_102",
+      "n": 4,
+      "correct": 4,
+      "precision": 1.0,
+      "wilson": 0.5101
+    },
+    "UNIT_SELL_PRICE|biz_103": {
+      "metric": "UNIT_SELL_PRICE",
+      "store": "biz_103",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "UNIT_SELL_PRICE|biz_104": {
+      "metric": "UNIT_SELL_PRICE",
+      "store": "biz_104",
+      "n": 4,
+      "correct": 4,
+      "precision": 1.0,
+      "wilson": 0.5101
+    },
+    "UNIT_SELL_PRICE|biz_105": {
+      "metric": "UNIT_SELL_PRICE",
+      "store": "biz_105",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "UNIT_SELL_PRICE|biz_106": {
+      "metric": "UNIT_SELL_PRICE",
+      "store": "biz_106",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "UNIT_SELL_PRICE|biz_107": {
+      "metric": "UNIT_SELL_PRICE",
+      "store": "biz_107",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "UNIT_SELL_PRICE|biz_108": {
+      "metric": "UNIT_SELL_PRICE",
+      "store": "biz_108",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "UNIT_SELL_PRICE|biz_109": {
+      "metric": "UNIT_SELL_PRICE",
+      "store": "biz_109",
+      "n": 4,
+      "correct": 4,
+      "precision": 1.0,
+      "wilson": 0.5101
+    },
+    "UNIT_SELL_PRICE|biz_111": {
+      "metric": "UNIT_SELL_PRICE",
+      "store": "biz_111",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "UNIT_SELL_PRICE|biz_112": {
+      "metric": "UNIT_SELL_PRICE",
+      "store": "biz_112",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "UNIT_SELL_PRICE|biz_113": {
+      "metric": "UNIT_SELL_PRICE",
+      "store": "biz_113",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "UNIT_SELL_PRICE|biz_114": {
+      "metric": "UNIT_SELL_PRICE",
+      "store": "biz_114",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "UNIT_SELL_PRICE|biz_115": {
+      "metric": "UNIT_SELL_PRICE",
+      "store": "biz_115",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "UNIT_SELL_PRICE|biz_116": {
+      "metric": "UNIT_SELL_PRICE",
+      "store": "biz_116",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "UNIT_SELL_PRICE|biz_117": {
+      "metric": "UNIT_SELL_PRICE",
+      "store": "biz_117",
+      "n": 4,
+      "correct": 4,
+      "precision": 1.0,
+      "wilson": 0.5101
+    },
+    "UNIT_SELL_PRICE|biz_118": {
+      "metric": "UNIT_SELL_PRICE",
+      "store": "biz_118",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "UNIT_SELL_PRICE|biz_119": {
+      "metric": "UNIT_SELL_PRICE",
+      "store": "biz_119",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "UNIT_SELL_PRICE|biz_120": {
+      "metric": "UNIT_SELL_PRICE",
+      "store": "biz_120",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "UNIT_SELL_PRICE|biz_121": {
+      "metric": "UNIT_SELL_PRICE",
+      "store": "biz_121",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "UNIT_SELL_PRICE|biz_122": {
+      "metric": "UNIT_SELL_PRICE",
+      "store": "biz_122",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "UNIT_SELL_PRICE|biz_123": {
+      "metric": "UNIT_SELL_PRICE",
+      "store": "biz_123",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "UNIT_SELL_PRICE|biz_124": {
+      "metric": "UNIT_SELL_PRICE",
+      "store": "biz_124",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "UNIT_SELL_PRICE|biz_125": {
+      "metric": "UNIT_SELL_PRICE",
+      "store": "biz_125",
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424
+    },
+    "UNIT_SELL_PRICE|biz_126": {
+      "metric": "UNIT_SELL_PRICE",
+      "store": "biz_126",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "UNIT_SELL_PRICE|biz_127": {
+      "metric": "UNIT_SELL_PRICE",
+      "store": "biz_127",
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065
+    },
+    "UNIT_SELL_PRICE|biz_128": {
+      "metric": "UNIT_SELL_PRICE",
+      "store": "biz_128",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "UNIT_SELL_PRICE|biz_129": {
+      "metric": "UNIT_SELL_PRICE",
+      "store": "biz_129",
+      "n": 4,
+      "correct": 4,
+      "precision": 1.0,
+      "wilson": 0.5101
+    },
+    "UNIT_SELL_PRICE|biz_130": {
+      "metric": "UNIT_SELL_PRICE",
+      "store": "biz_130",
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385
+    },
+    "UNSOLD_ITEMS|biz_103": {
+      "metric": "UNSOLD_ITEMS",
+      "store": "biz_103",
+      "n": 6,
+      "correct": 6,
+      "precision": 1.0,
+      "wilson": 0.6097
+    },
+    "UNSOLD_ITEMS|biz_115": {
+      "metric": "UNSOLD_ITEMS",
+      "store": "biz_115",
+      "n": 10,
+      "correct": 10,
+      "precision": 1.0,
+      "wilson": 0.7225
+    },
+    "UNSOLD_ITEMS|biz_116": {
+      "metric": "UNSOLD_ITEMS",
+      "store": "biz_116",
+      "n": 8,
+      "correct": 8,
+      "precision": 1.0,
+      "wilson": 0.6756
+    },
+    "UNSOLD_ITEMS|biz_117": {
+      "metric": "UNSOLD_ITEMS",
+      "store": "biz_117",
+      "n": 4,
+      "correct": 4,
+      "precision": 1.0,
+      "wilson": 0.5101
+    },
+    "UNSOLD_ITEMS|biz_118": {
+      "metric": "UNSOLD_ITEMS",
+      "store": "biz_118",
+      "n": 6,
+      "correct": 6,
+      "precision": 1.0,
+      "wilson": 0.6097
+    }
+  },
+  "blocked_metric_store": [],
+  "blocked_metrics": [],
+  "blocked_metric_features": [],
+  "loso_metrics": {
+    "3M_LIST|list": {
+      "n": 22,
+      "correct": 22,
+      "precision": 1.0,
+      "wilson": 0.8513,
+      "n_stores": 12,
+      "min_store_precision": 1.0,
+      "loso_pass_folds": 12,
+      "loso_tested_folds": 12,
+      "pass_loso_gate": true
+    },
+    "AOV|number": {
+      "n": 167,
+      "correct": 167,
+      "precision": 1.0,
+      "wilson": 0.9775,
+      "n_stores": 23,
+      "min_store_precision": 1.0,
+      "loso_pass_folds": 23,
+      "loso_tested_folds": 23,
+      "pass_loso_gate": true
+    },
+    "CANCEL_COUNT|number": {
+      "n": 100,
+      "correct": 100,
+      "precision": 1.0,
+      "wilson": 0.963,
+      "n_stores": 18,
+      "min_store_precision": 1.0,
+      "loso_pass_folds": 18,
+      "loso_tested_folds": 18,
+      "pass_loso_gate": true
+    },
+    "CATEGORY_PCT|percent": {
+      "n": 84,
+      "correct": 84,
+      "precision": 1.0,
+      "wilson": 0.9563,
+      "n_stores": 18,
+      "min_store_precision": 1.0,
+      "loso_pass_folds": 18,
+      "loso_tested_folds": 18,
+      "pass_loso_gate": true
+    },
+    "CATEGORY_REVENUE|number": {
+      "n": 50,
+      "correct": 50,
+      "precision": 1.0,
+      "wilson": 0.9286,
+      "n_stores": 18,
+      "min_store_precision": 1.0,
+      "loso_pass_folds": 18,
+      "loso_tested_folds": 18,
+      "pass_loso_gate": true
+    },
+    "CUST_GROUP_PCT|percent": {
+      "n": 19,
+      "correct": 19,
+      "precision": 1.0,
+      "wilson": 0.8318,
+      "n_stores": 6,
+      "min_store_precision": 1.0,
+      "loso_pass_folds": 6,
+      "loso_tested_folds": 6,
+      "pass_loso_gate": true
+    },
+    "CUST_GROUP_REVENUE|number": {
+      "n": 23,
+      "correct": 23,
+      "precision": 1.0,
+      "wilson": 0.8569,
+      "n_stores": 7,
+      "min_store_precision": 1.0,
+      "loso_pass_folds": 7,
+      "loso_tested_folds": 7,
+      "pass_loso_gate": true
+    },
+    "CUST_REPEAT_COUNT|number": {
+      "n": 17,
+      "correct": 17,
+      "precision": 1.0,
+      "wilson": 0.8157,
+      "n_stores": 7,
+      "min_store_precision": 1.0,
+      "loso_pass_folds": 4,
+      "loso_tested_folds": 4,
+      "pass_loso_gate": true
+    },
+    "CUST_REPEAT_PCT|percent": {
+      "n": 15,
+      "correct": 15,
+      "precision": 1.0,
+      "wilson": 0.7961,
+      "n_stores": 7,
+      "min_store_precision": 1.0,
+      "loso_pass_folds": 0,
+      "loso_tested_folds": 0,
+      "pass_loso_gate": true
+    },
+    "DAYS_ABOVE|number": {
+      "n": 20,
+      "correct": 20,
+      "precision": 1.0,
+      "wilson": 0.8389,
+      "n_stores": 8,
+      "min_store_precision": 1.0,
+      "loso_pass_folds": 8,
+      "loso_tested_folds": 8,
+      "pass_loso_gate": true
+    },
+    "DEBT_AGING_LIST|list": {
+      "n": 5,
+      "correct": 5,
+      "precision": 1.0,
+      "wilson": 0.5655,
+      "n_stores": 4,
+      "min_store_precision": 1.0,
+      "loso_pass_folds": 0,
+      "loso_tested_folds": 0,
+      "pass_loso_gate": true
+    },
+    "DEBT_CUST_COUNT|number": {
+      "n": 17,
+      "correct": 17,
+      "precision": 1.0,
+      "wilson": 0.8157,
+      "n_stores": 5,
+      "min_store_precision": 1.0,
+      "loso_pass_folds": 2,
+      "loso_tested_folds": 2,
+      "pass_loso_gate": true
+    },
+    "DEBT_CUST_FLOW|list": {
+      "n": 20,
+      "correct": 20,
+      "precision": 1.0,
+      "wilson": 0.8389,
+      "n_stores": 4,
+      "min_store_precision": 1.0,
+      "loso_pass_folds": 3,
+      "loso_tested_folds": 3,
+      "pass_loso_gate": true
+    },
+    "DEBT_OVER_N_DAYS|number": {
+      "n": 8,
+      "correct": 8,
+      "precision": 1.0,
+      "wilson": 0.6756,
+      "n_stores": 3,
+      "min_store_precision": 1.0,
+      "loso_pass_folds": 0,
+      "loso_tested_folds": 0,
+      "pass_loso_gate": true
+    },
+    "DEBT_REPAID_TOTAL|number": {
+      "n": 34,
+      "correct": 34,
+      "precision": 1.0,
+      "wilson": 0.8985,
+      "n_stores": 7,
+      "min_store_precision": 1.0,
+      "loso_pass_folds": 7,
+      "loso_tested_folds": 7,
+      "pass_loso_gate": true
+    },
+    "DEBT_TOP_TABLE|table": {
+      "n": 19,
+      "correct": 19,
+      "precision": 1.0,
+      "wilson": 0.8318,
+      "n_stores": 7,
+      "min_store_precision": 1.0,
+      "loso_pass_folds": 6,
+      "loso_tested_folds": 6,
+      "pass_loso_gate": true
+    },
+    "DEBT_TOTAL|number": {
+      "n": 13,
+      "correct": 13,
+      "precision": 1.0,
+      "wilson": 0.7719,
+      "n_stores": 6,
+      "min_store_precision": 1.0,
+      "loso_pass_folds": 0,
+      "loso_tested_folds": 0,
+      "pass_loso_gate": true
+    },
+    "DELIVERY_COUNT|number": {
+      "n": 16,
+      "correct": 16,
+      "precision": 1.0,
+      "wilson": 0.8064,
+      "n_stores": 2,
+      "min_store_precision": 1.0,
+      "loso_pass_folds": 0,
+      "loso_tested_folds": 0,
+      "pass_loso_gate": true
+    },
+    "EXPIRING_ITEMS_COUNT|number": {
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065,
+      "n_stores": 1,
+      "min_store_precision": 1.0,
+      "loso_pass_folds": 0,
+      "loso_tested_folds": 0,
+      "pass_loso_gate": true
+    },
+    "EXPIRING_ITEMS_LIST|list": {
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424,
+      "n_stores": 2,
+      "min_store_precision": 1.0,
+      "loso_pass_folds": 0,
+      "loso_tested_folds": 0,
+      "pass_loso_gate": true
+    },
+    "EXPIRING_LOTS_COUNT|number": {
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065,
+      "n_stores": 1,
+      "min_store_precision": 1.0,
+      "loso_pass_folds": 0,
+      "loso_tested_folds": 0,
+      "pass_loso_gate": true
+    },
+    "EXPIRING_LOTS_VALUE|number": {
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065,
+      "n_stores": 1,
+      "min_store_precision": 1.0,
+      "loso_pass_folds": 0,
+      "loso_tested_folds": 0,
+      "pass_loso_gate": true
+    },
+    "GROSS_PROFIT|number": {
+      "n": 7,
+      "correct": 7,
+      "precision": 1.0,
+      "wilson": 0.6457,
+      "n_stores": 2,
+      "min_store_precision": 1.0,
+      "loso_pass_folds": 0,
+      "loso_tested_folds": 0,
+      "pass_loso_gate": true
+    },
+    "GROUP_AOV|number": {
+      "n": 2,
+      "correct": 2,
+      "precision": 1.0,
+      "wilson": 0.3424,
+      "n_stores": 2,
+      "min_store_precision": 1.0,
+      "loso_pass_folds": 0,
+      "loso_tested_folds": 0,
+      "pass_loso_gate": true
+    },
+    "IMPORT_AVG_PRICE|number": {
+      "n": 59,
+      "correct": 59,
+      "precision": 1.0,
+      "wilson": 0.9389,
+      "n_stores": 10,
+      "min_store_precision": 1.0,
+      "loso_pass_folds": 10,
+      "loso_tested_folds": 10,
+      "pass_loso_gate": true
+    },
+    "IMPORT_MINUS_SOLD|number": {
+      "n": 4,
+      "correct": 4,
+      "precision": 1.0,
+      "wilson": 0.5101,
+      "n_stores": 3,
+      "min_store_precision": 1.0,
+      "loso_pass_folds": 0,
+      "loso_tested_folds": 0,
+      "pass_loso_gate": true
+    },
+    "IMPORT_TOTAL|number": {
+      "n": 40,
+      "correct": 40,
+      "precision": 1.0,
+      "wilson": 0.9124,
+      "n_stores": 9,
+      "min_store_precision": 1.0,
+      "loso_pass_folds": 9,
+      "loso_tested_folds": 9,
+      "pass_loso_gate": true
+    },
+    "ITEMS_ABOVE|number": {
+      "n": 18,
+      "correct": 18,
+      "precision": 1.0,
+      "wilson": 0.8241,
+      "n_stores": 5,
+      "min_store_precision": 1.0,
+      "loso_pass_folds": 2,
+      "loso_tested_folds": 2,
+      "pass_loso_gate": true
+    },
+    "ITEM_QTY|number": {
+      "n": 139,
+      "correct": 139,
+      "precision": 1.0,
+      "wilson": 0.9731,
+      "n_stores": 29,
+      "min_store_precision": 1.0,
+      "loso_pass_folds": 29,
+      "loso_tested_folds": 29,
+      "pass_loso_gate": true
+    },
+    "ITEM_REVENUE|number": {
+      "n": 105,
+      "correct": 105,
+      "precision": 1.0,
+      "wilson": 0.9647,
+      "n_stores": 26,
+      "min_store_precision": 1.0,
+      "loso_pass_folds": 26,
+      "loso_tested_folds": 26,
+      "pass_loso_gate": true
+    },
+    "LIST|list": {
+      "n": 58,
+      "correct": 58,
+      "precision": 1.0,
+      "wilson": 0.9379,
+      "n_stores": 22,
+      "min_store_precision": 1.0,
+      "loso_pass_folds": 22,
+      "loso_tested_folds": 22,
+      "pass_loso_gate": true
+    },
+    "LOT_NEAREST_EXPIRY|date": {
+      "n": 5,
+      "correct": 5,
+      "precision": 1.0,
+      "wilson": 0.5655,
+      "n_stores": 2,
+      "min_store_precision": 1.0,
+      "loso_pass_folds": 0,
+      "loso_tested_folds": 0,
+      "pass_loso_gate": true
+    },
+    "NET_PROFIT|number": {
+      "n": 3,
+      "correct": 3,
+      "precision": 1.0,
+      "wilson": 0.4385,
+      "n_stores": 1,
+      "min_store_precision": 1.0,
+      "loso_pass_folds": 0,
+      "loso_tested_folds": 0,
+      "pass_loso_gate": true
+    },
+    "ORDERS_ABOVE|number": {
+      "n": 26,
+      "correct": 26,
+      "precision": 1.0,
+      "wilson": 0.8713,
+      "n_stores": 10,
+      "min_store_precision": 1.0,
+      "loso_pass_folds": 10,
+      "loso_tested_folds": 10,
+      "pass_loso_gate": true
+    },
+    "ORDER_COUNT|number": {
+      "n": 165,
+      "correct": 165,
+      "precision": 1.0,
+      "wilson": 0.9772,
+      "n_stores": 26,
+      "min_store_precision": 1.0,
+      "loso_pass_folds": 26,
+      "loso_tested_folds": 26,
+      "pass_loso_gate": true
+    },
+    "OUT_OF_STOCK_COUNT|number": {
+      "n": 1,
+      "correct": 1,
+      "precision": 1.0,
+      "wilson": 0.2065,
+      "n_stores": 1,
+      "min_store_precision": 1.0,
+      "loso_pass_folds": 0,
+      "loso_tested_folds": 0,
+      "pass_loso_gate": true
+    },
+    "PAY_CHAN_LIST|list": {
+      "n": 23,
+      "correct": 23,
+      "precision": 1.0,
+      "wilson": 0.8569,
+      "n_stores": 7,
+      "min_store_precision": 1.0,
+      "loso_pass_folds": 7,
+      "loso_tested_folds": 7,
+      "pass_loso_gate": true
+    },
+    "PAY_CHAN_PCT|percent": {
+      "n": 16,
+      "correct": 16,
+      "precision": 1.0,
+      "wilson": 0.8064,
+      "n_stores": 8,
+      "min_store_precision": 1.0,
+      "loso_pass_folds": 4,
+      "loso_tested_folds": 4,
+      "pass_loso_gate": true
+    },
+    "PAY_CHAN_REVENUE|number": {
+      "n": 12,
+      "correct": 12,
+      "precision": 1.0,
+      "wilson": 0.7575,
+      "n_stores": 6,
+      "min_store_precision": 1.0,
+      "loso_pass_folds": 0,
+      "loso_tested_folds": 0,
+      "pass_loso_gate": true
+    },
+    "PEAK_DAY|date": {
+      "n": 124,
+      "correct": 124,
+      "precision": 1.0,
+      "wilson": 0.97,
+      "n_stores": 29,
+      "min_store_precision": 1.0,
+      "loso_pass_folds": 29,
+      "loso_tested_folds": 29,
+      "pass_loso_gate": true
+    },
+    "PEAK_MONTH|date": {
+      "n": 16,
+      "correct": 16,
+      "precision": 1.0,
+      "wilson": 0.8064,
+      "n_stores": 8,
+      "min_store_precision": 1.0,
+      "loso_pass_folds": 2,
+      "loso_tested_folds": 2,
+      "pass_loso_gate": true
+    },
+    "PERCENT|percent": {
+      "n": 139,
+      "correct": 139,
+      "precision": 1.0,
+      "wilson": 0.9731,
+      "n_stores": 22,
+      "min_store_precision": 1.0,
+      "loso_pass_folds": 22,
+      "loso_tested_folds": 22,
+      "pass_loso_gate": true
+    },
+    "PERIOD_COMPARE_PCT|percent": {
+      "n": 176,
+      "correct": 176,
+      "precision": 1.0,
+      "wilson": 0.9786,
+      "n_stores": 23,
+      "min_store_precision": 1.0,
+      "loso_pass_folds": 23,
+      "loso_tested_folds": 23,
+      "pass_loso_gate": true
+    },
+    "PHARMA_ACT_REVENUE|number": {
+      "n": 45,
+      "correct": 45,
+      "precision": 1.0,
+      "wilson": 0.9213,
+      "n_stores": 6,
+      "min_store_precision": 1.0,
+      "loso_pass_folds": 6,
+      "loso_tested_folds": 6,
+      "pass_loso_gate": true
+    },
+    "PHARMA_RX_PCT|percent": {
+      "n": 21,
+      "correct": 21,
+      "precision": 1.0,
+      "wilson": 0.8454,
+      "n_stores": 6,
+      "min_store_precision": 1.0,
+      "loso_pass_folds": 6,
+      "loso_tested_folds": 6,
+      "pass_loso_gate": true
+    },
+    "PHARMA_RX_REVENUE|number": {
+      "n": 25,
+      "correct": 25,
+      "precision": 1.0,
+      "wilson": 0.8668,
+      "n_stores": 6,
+      "min_store_precision": 1.0,
+      "loso_pass_folds": 6,
+      "loso_tested_folds": 6,
+      "pass_loso_gate": true
+    },
+    "PRICE_CHANGE_EFFECT|percent": {
+      "n": 84,
+      "correct": 84,
+      "precision": 1.0,
+      "wilson": 0.9563,
+      "n_stores": 12,
+      "min_store_precision": 1.0,
+      "loso_pass_folds": 12,
+      "loso_tested_folds": 12,
+      "pass_loso_gate": true
+    },
+    "REVENUE|number": {
+      "n": 506,
+      "correct": 506,
+      "precision": 1.0,
+      "wilson": 0.9925,
+      "n_stores": 30,
+      "min_store_precision": 1.0,
+      "loso_pass_folds": 30,
+      "loso_tested_folds": 30,
+      "pass_loso_gate": true
+    },
+    "SHIFT_COMPARE_PCT|percent": {
+      "n": 24,
+      "correct": 24,
+      "precision": 1.0,
+      "wilson": 0.862,
+      "n_stores": 8,
+      "min_store_precision": 1.0,
+      "loso_pass_folds": 8,
+      "loso_tested_folds": 8,
+      "pass_loso_gate": true
+    },
+    "SHIFT_ORDER_COUNT|number": {
+      "n": 15,
+      "correct": 15,
+      "precision": 1.0,
+      "wilson": 0.7961,
+      "n_stores": 10,
+      "min_store_precision": 1.0,
+      "loso_pass_folds": 0,
+      "loso_tested_folds": 0,
+      "pass_loso_gate": true
+    },
+    "SHIFT_REVENUE|number": {
+      "n": 38,
+      "correct": 38,
+      "precision": 1.0,
+      "wilson": 0.9082,
+      "n_stores": 10,
+      "min_store_precision": 1.0,
+      "loso_pass_folds": 10,
+      "loso_tested_folds": 10,
+      "pass_loso_gate": true
+    },
+    "SIZE_QTY|number": {
+      "n": 46,
+      "correct": 46,
+      "precision": 1.0,
+      "wilson": 0.9229,
+      "n_stores": 5,
+      "min_store_precision": 1.0,
+      "loso_pass_folds": 5,
+      "loso_tested_folds": 5,
+      "pass_loso_gate": true
+    },
+    "STOCK_PACK_SPLIT|list": {
+      "n": 17,
+      "correct": 17,
+      "precision": 1.0,
+      "wilson": 0.8157,
+      "n_stores": 5,
+      "min_store_precision": 1.0,
+      "loso_pass_folds": 2,
+      "loso_tested_folds": 2,
+      "pass_loso_gate": true
+    },
+    "STOCK_QTY|number": {
+      "n": 37,
+      "correct": 37,
+      "precision": 1.0,
+      "wilson": 0.9059,
+      "n_stores": 11,
+      "min_store_precision": 1.0,
+      "loso_pass_folds": 11,
+      "loso_tested_folds": 11,
+      "pass_loso_gate": true
+    },
+    "STOCK_VALUE|number": {
+      "n": 5,
+      "correct": 5,
+      "precision": 1.0,
+      "wilson": 0.5655,
+      "n_stores": 5,
+      "min_store_precision": 1.0,
+      "loso_pass_folds": 0,
+      "loso_tested_folds": 0,
+      "pass_loso_gate": true
+    },
+    "TOP_CUSTOMER|list": {
+      "n": 46,
+      "correct": 46,
+      "precision": 1.0,
+      "wilson": 0.9229,
+      "n_stores": 20,
+      "min_store_precision": 1.0,
+      "loso_pass_folds": 20,
+      "loso_tested_folds": 20,
+      "pass_loso_gate": true
+    },
+    "TOP_CUSTOMER|string": {
+      "n": 38,
+      "correct": 38,
+      "precision": 1.0,
+      "wilson": 0.9082,
+      "n_stores": 19,
+      "min_store_precision": 1.0,
+      "loso_pass_folds": 19,
+      "loso_tested_folds": 19,
+      "pass_loso_gate": true
+    },
+    "TOP_ITEM|string": {
+      "n": 29,
+      "correct": 29,
+      "precision": 1.0,
+      "wilson": 0.883,
+      "n_stores": 16,
+      "min_store_precision": 1.0,
+      "loso_pass_folds": 16,
+      "loso_tested_folds": 16,
+      "pass_loso_gate": true
+    },
+    "TOP_PROFIT_ITEM|string": {
+      "n": 7,
+      "correct": 7,
+      "precision": 1.0,
+      "wilson": 0.6457,
+      "n_stores": 3,
+      "min_store_precision": 1.0,
+      "loso_pass_folds": 0,
+      "loso_tested_folds": 0,
+      "pass_loso_gate": true
+    },
+    "TOP_STAFF_REVENUE|string": {
+      "n": 7,
+      "correct": 7,
+      "precision": 1.0,
+      "wilson": 0.6457,
+      "n_stores": 4,
+      "min_store_precision": 1.0,
+      "loso_pass_folds": 0,
+      "loso_tested_folds": 0,
+      "pass_loso_gate": true
+    },
+    "TOP_SUPPLIER|string": {
+      "n": 7,
+      "correct": 7,
+      "precision": 1.0,
+      "wilson": 0.6457,
+      "n_stores": 4,
+      "min_store_precision": 1.0,
+      "loso_pass_folds": 0,
+      "loso_tested_folds": 0,
+      "pass_loso_gate": true
+    },
+    "TREND_BOOL|boolean": {
+      "n": 23,
+      "correct": 23,
+      "precision": 1.0,
+      "wilson": 0.8569,
+      "n_stores": 11,
+      "min_store_precision": 1.0,
+      "loso_pass_folds": 11,
+      "loso_tested_folds": 11,
+      "pass_loso_gate": true
+    },
+    "UNANSWERABLE|unanswerable": {
+      "n": 70,
+      "correct": 70,
+      "precision": 1.0,
+      "wilson": 0.948,
+      "n_stores": 12,
+      "min_store_precision": 1.0,
+      "loso_pass_folds": 12,
+      "loso_tested_folds": 12,
+      "pass_loso_gate": true
+    },
+    "UNIT_GENERAL_QTY|number": {
+      "n": 21,
+      "correct": 21,
+      "precision": 1.0,
+      "wilson": 0.8454,
+      "n_stores": 11,
+      "min_store_precision": 1.0,
+      "loso_pass_folds": 11,
+      "loso_tested_folds": 11,
+      "pass_loso_gate": true
+    },
+    "UNIT_SELL_PRICE|number": {
+      "n": 63,
+      "correct": 63,
+      "precision": 1.0,
+      "wilson": 0.9425,
+      "n_stores": 29,
+      "min_store_precision": 1.0,
+      "loso_pass_folds": 29,
+      "loso_tested_folds": 29,
+      "pass_loso_gate": true
+    },
+    "UNSOLD_ITEMS|number": {
+      "n": 34,
+      "correct": 34,
+      "precision": 1.0,
+      "wilson": 0.8985,
+      "n_stores": 5,
+      "min_store_precision": 1.0,
+      "loso_pass_folds": 5,
+      "loso_tested_folds": 5,
+      "pass_loso_gate": true
+    }
+  },
+  "loso_store_summary": {
+    "biz_101": {
+      "n": 40,
+      "correct": 40,
+      "precision": 1.0
+    },
+    "biz_102": {
+      "n": 119,
+      "correct": 119,
+      "precision": 1.0
+    },
+    "biz_103": {
+      "n": 119,
+      "correct": 119,
+      "precision": 1.0
+    },
+    "biz_104": {
+      "n": 119,
+      "correct": 119,
+      "precision": 1.0
+    },
+    "biz_105": {
+      "n": 119,
+      "correct": 119,
+      "precision": 1.0
+    },
+    "biz_106": {
+      "n": 119,
+      "correct": 119,
+      "precision": 1.0
+    },
+    "biz_107": {
+      "n": 40,
+      "correct": 40,
+      "precision": 1.0
+    },
+    "biz_108": {
+      "n": 119,
+      "correct": 119,
+      "precision": 1.0
+    },
+    "biz_109": {
+      "n": 118,
+      "correct": 118,
+      "precision": 1.0
+    },
+    "biz_110": {
+      "n": 40,
+      "correct": 40,
+      "precision": 1.0
+    },
+    "biz_111": {
+      "n": 118,
+      "correct": 118,
+      "precision": 1.0
+    },
+    "biz_112": {
+      "n": 118,
+      "correct": 118,
+      "precision": 1.0
+    },
+    "biz_113": {
+      "n": 40,
+      "correct": 40,
+      "precision": 1.0
+    },
+    "biz_114": {
+      "n": 40,
+      "correct": 40,
+      "precision": 1.0
+    },
+    "biz_115": {
+      "n": 118,
+      "correct": 118,
+      "precision": 1.0
+    },
+    "biz_116": {
+      "n": 118,
+      "correct": 118,
+      "precision": 1.0
+    },
+    "biz_117": {
+      "n": 118,
+      "correct": 118,
+      "precision": 1.0
+    },
+    "biz_118": {
+      "n": 118,
+      "correct": 118,
+      "precision": 1.0
+    },
+    "biz_119": {
+      "n": 118,
+      "correct": 118,
+      "precision": 1.0
+    },
+    "biz_120": {
+      "n": 118,
+      "correct": 118,
+      "precision": 1.0
+    },
+    "biz_121": {
+      "n": 118,
+      "correct": 118,
+      "precision": 1.0
+    },
+    "biz_122": {
+      "n": 118,
+      "correct": 118,
+      "precision": 1.0
+    },
+    "biz_123": {
+      "n": 118,
+      "correct": 118,
+      "precision": 1.0
+    },
+    "biz_124": {
+      "n": 118,
+      "correct": 118,
+      "precision": 1.0
+    },
+    "biz_125": {
+      "n": 40,
+      "correct": 40,
+      "precision": 1.0
+    },
+    "biz_126": {
+      "n": 40,
+      "correct": 40,
+      "precision": 1.0
+    },
+    "biz_127": {
+      "n": 118,
+      "correct": 118,
+      "precision": 1.0
+    },
+    "biz_128": {
+      "n": 118,
+      "correct": 118,
+      "precision": 1.0
+    },
+    "biz_129": {
+      "n": 118,
+      "correct": 118,
+      "precision": 1.0
+    },
+    "biz_130": {
+      "n": 118,
+      "correct": 118,
+      "precision": 1.0
+    }
+  }
+}

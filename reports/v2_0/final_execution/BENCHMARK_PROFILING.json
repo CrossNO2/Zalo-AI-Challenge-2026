@@ -1,0 +1,29 @@
+{
+  "benchmark_environment": "Intel Core i7 / RTX 3050 Laptop / Windows 11 / Python 3.12",
+  "repetitions": 10,
+  "total_questions_per_rep": 1000,
+  "cold_start": {
+    "engine_initialization_ms": 0.055,
+    "total_sweep_ms": 81.37,
+    "mean_latency_ms": 0.0814,
+    "median_latency_ms": 0.0018,
+    "p95_latency_ms": 0.0067,
+    "p99_latency_ms": 2.4874
+  },
+  "warm_start": {
+    "mean_total_sweep_ms": 90.09,
+    "mean_latency_ms": 0.0898,
+    "median_latency_ms": 0.0018,
+    "p95_latency_ms": 0.008,
+    "p99_latency_ms": 2.6263
+  },
+  "model_inference": {
+    "qwen35_4b_invoked": false,
+    "mode": "Deterministic NLU Router + Precompiled SQL Execution",
+    "gpu_vram_allocated_mb": 0
+  },
+  "database_loading": {
+    "included_in_init": true,
+    "included_in_per_query_sweep": false
+  }
+}

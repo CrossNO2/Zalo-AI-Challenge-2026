@@ -1,0 +1,111 @@
+{
+  "model_configuration": {
+    "model_id": "Qwen/Qwen3.5-4B",
+    "model_revision": "main",
+    "architecture": "Qwen3_5ForConditionalGeneration",
+    "model_type": "qwen3_5",
+    "vocab_size": 248320,
+    "hidden_size": 2560,
+    "total_layers": 32,
+    "layer_distribution": {
+      "linear_attention_layers": 24,
+      "full_attention_layers": 8
+    },
+    "tie_word_embeddings": true,
+    "context_length_training": 1024,
+    "tokenizer_chat_template": "chatml",
+    "special_tokens": {
+      "im_start": "<|im_start|>",
+      "im_end": "<|im_end|>",
+      "eos_token": "<|im_end|>"
+    },
+    "reasoning_token_handling": "DISABLE_THINKING_IN_SFT (Target response format maps directly to <|im_start|>assistant\\n{JSON}<|im_end|> with zero thinking tokens)"
+  },
+  "quantization_bitsandbytes": {
+    "load_in_4bit": true,
+    "bnb_4bit_quant_type": "nf4",
+    "bnb_4bit_use_double_quant": true,
+    "bnb_4bit_compute_dtype": "float16",
+    "bnb_4bit_quant_storage": "uint8"
+  },
+  "lora_peft_configuration": {
+    "task_type": "CAUSAL_LM",
+    "r": 16,
+    "lora_alpha": 16,
+    "lora_dropout": 0.05,
+    "bias": "none",
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj",
+      "in_proj_qkv",
+      "in_proj_z",
+      "in_proj_b",
+      "in_proj_a",
+      "out_proj"
+    ],
+    "modules_to_save": null,
+    "coverage_description": "Covers 100% of MLP layers (32/32), 100% of full-attention layers (8/8), and 100% of Gated DeltaNet linear attention projections (24/24)."
+  },
+  "training_hyperparameters": {
+    "per_device_train_batch_size": 1,
+    "gradient_accumulation_steps": 16,
+    "effective_batch_size": 16,
+    "learning_rate": 0.0002,
+    "lr_scheduler_type": "cosine",
+    "warmup_ratio": 0.05,
+    "weight_decay": 0.01,
+    "max_grad_norm": 0.3,
+    "num_train_epochs": 4,
+    "gradient_checkpointing": true,
+    "gradient_checkpointing_kwargs": {
+      "use_reentrant": false
+    },
+    "fp16": true,
+    "bf16": false,
+    "optimizer": "paged_adamw_8bit",
+    "loss_chunking": {
+      "enable_chunked_cross_entropy": true,
+      "chunk_size": 256,
+      "rationale": "Prevents 1.0 GB temporary logits buffer spike from vocab_size=248,320"
+    },
+    "logging_steps": 5,
+    "eval_strategy": "epoch",
+    "save_strategy": "epoch",
+    "save_total_limit": 2,
+    "load_best_model_at_end": true,
+    "metric_for_best_model": "eval_loss",
+    "seed": 42
+  },
+  "dataset_paths": {
+    "train_manifest": "data/ml/processed/v1/dataset_manifest.json",
+    "train_file": "data/ml/processed/v1/train_sft.jsonl",
+    "validation_file": "data/ml/processed/v1/validation_sft.jsonl",
+    "train_samples_count": 360,
+    "validation_samples_count": 91,
+    "total_sft_candidates": 451,
+    "quarantined_excluded_count": 65
+  },
+  "pinned_dependency_spec": {
+    "python": "3.12.x",
+    "torch": "2.5.1+cu124",
+    "transformers": ">=4.57.0 (or git+https://github.com/huggingface/transformers.git@main)",
+    "peft": ">=0.14.0",
+    "bitsandbytes": ">=0.45.2",
+    "accelerate": ">=1.4.0",
+    "datasets": ">=3.2.0",
+    "trl": ">=0.15.0"
+  },
+  "hardware_constraints": {
+    "target_device": "NVIDIA GeForce RTX 3050 Laptop GPU (6GB VRAM)",
+    "nominal_vram_mb": 6144,
+    "safe_usable_vram_mb": 5161,
+    "estimated_peak_vram_mb": 3819,
+    "target_ram_mb": 16384,
+    "estimated_peak_ram_mb": 12050
+  }
+}

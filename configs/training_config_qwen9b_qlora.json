@@ -1,0 +1,64 @@
+{
+  "_comment": "Draft QLoRA Training Configuration for DataMate Qwen3.5-9B (Refined v1.0 / Phase H)",
+  "model_config": {
+    "base_model_name_or_path": "Qwen/Qwen3.5-9B",
+    "architecture": "Qwen2ForCausalLM",
+    "status": "PROPOSED"
+  },
+  "quantization_config": {
+    "load_in_4bit": true,
+    "bnb_4bit_quant_type": "nf4",
+    "bnb_4bit_use_double_quant": true,
+    "bnb_4bit_compute_dtype": "bfloat16",
+    "status": "VERIFIED (bitsandbytes 0.50.2 NF4 kernel verified)"
+  },
+  "lora_config": {
+    "r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "bias": "none",
+    "task_type": "CAUSAL_LM",
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ],
+    "status": "PROPOSED"
+  },
+  "training_arguments": {
+    "output_dir": "outputs/models/qwen9b_datamate_qlora",
+    "per_device_train_batch_size": 1,
+    "per_device_eval_batch_size": 1,
+    "gradient_accumulation_steps": 16,
+    "effective_batch_size": 16,
+    "learning_rate": 0.0002,
+    "lr_scheduler_type": "cosine",
+    "warmup_ratio": 0.03,
+    "num_train_epochs": 3,
+    "weight_decay": 0.01,
+    "max_seq_length": 512,
+    "gradient_checkpointing": true,
+    "logging_steps": 10,
+    "evaluation_strategy": "steps",
+    "eval_steps": 50,
+    "save_strategy": "steps",
+    "save_steps": 50,
+    "save_total_limit": 2,
+    "load_best_model_at_end": true,
+    "metric_for_best_model": "eval_loss",
+    "fp16": false,
+    "bf16": true,
+    "seed": 42,
+    "status": "BENCHMARK_REQUIRED"
+  },
+  "hardware_requirements": {
+    "local_hardware": "NVIDIA GeForce RTX 3050 Laptop GPU (6GB VRAM) + 16GB RAM",
+    "local_feasibility": "INFEASIBLE_OOM (Estimated peak VRAM > 7.5GB vs 6.0GB physical)",
+    "recommended_hardware": "Cloud GPU with >= 24GB VRAM (NVIDIA A10G, L4, RTX 4090, or A100 40GB/80GB)",
+    "status": "VERIFIED"
+  }
+}

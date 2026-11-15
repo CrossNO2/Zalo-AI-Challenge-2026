@@ -1,0 +1,1623 @@
+{
+  "public_test_stores": {
+    "dev_001": {
+      "store_id": "dev_001",
+      "business_description": "# Dữ liệu dev_001 File Excel xuất từ phần mềm bán hàng. Sổ chi tiết bán hàng: mỗi dòng một dòng hàng, thông tin đơn lặp lại ở mọi dòng. ## File - `So_chi_tiet_ban_hang.xlsx` (xlsx) - `Danh sách hàng hóa.xlsx` (xlsx)",
+      "readme_len": 4058,
+      "files_count": 3,
+      "files": [
+        {
+          "name": "Danh s├ích h├áng h├│a.xlsx",
+          "size_bytes": 9439,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "README.md",
+          "size_bytes": 4672,
+          "ext": ".md"
+        },
+        {
+          "name": "So_chi_tiet_ban_hang.xlsx",
+          "size_bytes": 4589213,
+          "ext": ".xlsx"
+        }
+      ]
+    },
+    "dev_002": {
+      "store_id": "dev_002",
+      "business_description": "# Dữ liệu dev_002 File Excel xuất từ phần mềm bán hàng. File đơn hàng mỗi dòng một sản phẩm, thông tin đơn lặp lại ở mọi dòng của đơn; file này không có mã sản phẩm, nối với các danh sách sản phẩm qua tên sản phẩm. Ngày dạng dd/mm/yyyy. Dữ liệu bán hàng xuất theo tháng, mỗi tháng một file (tách theo tháng, không theo năm): từ `BanHang_T1_2025.xlsx` đến `BanHang_T5_2026.xlsx` (17 file), các tháng cùng cột; mỗi file có sheet `DonHang_ChiTiet`. ## File - `BanHang_T<tháng>_<năm>.xlsx` (xlsx)",
+      "readme_len": 1612,
+      "files_count": 19,
+      "files": [
+        {
+          "name": "BanHang_T10_2025.xlsx",
+          "size_bytes": 250626,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "BanHang_T11_2025.xlsx",
+          "size_bytes": 238641,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "BanHang_T12_2025.xlsx",
+          "size_bytes": 244942,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "BanHang_T1_2025.xlsx",
+          "size_bytes": 231339,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "BanHang_T1_2026.xlsx",
+          "size_bytes": 240741,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "BanHang_T2_2025.xlsx",
+          "size_bytes": 217078,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "BanHang_T2_2026.xlsx",
+          "size_bytes": 173364,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "BanHang_T3_2025.xlsx",
+          "size_bytes": 265690,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "BanHang_T3_2026.xlsx",
+          "size_bytes": 237010,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "BanHang_T4_2025.xlsx",
+          "size_bytes": 252752,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "BanHang_T4_2026.xlsx",
+          "size_bytes": 227170,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "BanHang_T5_2025.xlsx",
+          "size_bytes": 265833,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "BanHang_T5_2026.xlsx",
+          "size_bytes": 185485,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "BanHang_T6_2025.xlsx",
+          "size_bytes": 245320,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "BanHang_T7_2025.xlsx",
+          "size_bytes": 249940,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "BanHang_T8_2025.xlsx",
+          "size_bytes": 256894,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "BanHang_T9_2025.xlsx",
+          "size_bytes": 238707,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "DanhSachQuyDoi.xlsx",
+          "size_bytes": 4974,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "README.md",
+          "size_bytes": 2005,
+          "ext": ".md"
+        }
+      ]
+    },
+    "dev_003": {
+      "store_id": "dev_003",
+      "business_description": "# Dữ liệu dev_003 Chủ tiệm gửi dữ liệu từ bốn nguồn: file Excel xuất từ phần mềm bán hàng (tên file bắt đầu BanHang_), sổ chủ tiệm tự ghi trên Excel (SoTay_), file tồn kho CSV, và báo cáo tiền mặt theo ca. Các file nối với nhau qua mã hoá đơn, mã hàng; sổ tay không có mã hàng, nối qua tên hàng. Tên cột mỗi file đặt theo cách của tiệm. Hóa đơn và chi tiết hóa đơn gộp chung sheet `BanHang`: mỗi dòng là một dòng hàng, thông tin hóa đơn lặp lại trên mọi dòng của cùng hóa đơn. Cột **SĐT** lấy theo danh sách khách hàng. Sheet bán hàng dài quá một file nên tách theo năm, mỗi năm một file. File và sheet: `BanHang_TongHop_2025.xlsx`: sheet `BanHang`, `BanHang_HangHoa`, `BanHang_KhachHang`, `BanHang_DonViQuyDoi`, `BanHang_LichSuGia`; `BanHang_TongHop_2026.xlsx`: sheet `BanHang`. Danh sách không có trong các file này nằm ở file riêng: `BanHang_PhieuThu.xlsx`, `SoTay_NhapHang.xlsx`, `SoTay_ChiPhi.xlsx`, `ton_kho.csv`. ## File - `BanHang_TongHop_2025.xlsx` (xlsx)",
+      "readme_len": 2310,
+      "files_count": 8,
+      "files": [
+        {
+          "name": "BanHang_PhieuThu.xlsx",
+          "size_bytes": 2126655,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "BanHang_TongHop_2025.xlsx",
+          "size_bytes": 6821033,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "BanHang_TongHop_2026.xlsx",
+          "size_bytes": 5607377,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "BaoCaoCa.xlsx",
+          "size_bytes": 35261,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "README.md",
+          "size_bytes": 2817,
+          "ext": ".md"
+        },
+        {
+          "name": "SoTay_ChiPhi.xlsx",
+          "size_bytes": 6531,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "SoTay_NhapHang.xlsx",
+          "size_bytes": 65730,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "ton_kho.csv",
+          "size_bytes": 1709,
+          "ext": ".csv"
+        }
+      ]
+    },
+    "dev_004": {
+      "store_id": "dev_004",
+      "business_description": "# Dữ liệu dev_004 Sổ bán hàng ghi tay chuyển sang Excel, mỗi tháng một sheet. ## File - `SoBanHang.xlsx` (xlsx) - `DanhMuc.xlsx` (xlsx)",
+      "readme_len": 3206,
+      "files_count": 8,
+      "files": [
+        {
+          "name": "BangGia.xlsx",
+          "size_bytes": 7933,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "DanhMuc.xlsx",
+          "size_bytes": 5416,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "README.md",
+          "size_bytes": 4024,
+          "ext": ".md"
+        },
+        {
+          "name": "SoBanHang.xlsx",
+          "size_bytes": 1901006,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "SoGiaoHang.xlsx",
+          "size_bytes": 1102618,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "SoHanNo.xlsx",
+          "size_bytes": 46339,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "SoNhapHang.xlsx",
+          "size_bytes": 58458,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "TonKho.xlsx",
+          "size_bytes": 6989,
+          "ext": ".xlsx"
+        }
+      ]
+    },
+    "dev_005": {
+      "store_id": "dev_005",
+      "business_description": "# Dữ liệu dev_005 File Excel xuất từ phần mềm bán hàng. File đơn hàng mỗi dòng một sản phẩm. Dữ liệu bán hàng xuất theo tháng, mỗi tháng một file (tách theo tháng, không theo năm): từ `BanHang_Thang01_2025.xlsx` đến `BanHang_Thang05_2026.xlsx` (17 file), các tháng cùng cột; mỗi file có sheet `DonHang_ChiTiet`. ## File - `BanHang_Thang<tháng>_<năm>.xlsx` (xlsx)",
+      "readme_len": 2621,
+      "files_count": 24,
+      "files": [
+        {
+          "name": "BanHang_Thang01_2025.xlsx",
+          "size_bytes": 224744,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "BanHang_Thang01_2026.xlsx",
+          "size_bytes": 226471,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "BanHang_Thang02_2025.xlsx",
+          "size_bytes": 197192,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "BanHang_Thang02_2026.xlsx",
+          "size_bytes": 196944,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "BanHang_Thang03_2025.xlsx",
+          "size_bytes": 205806,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "BanHang_Thang03_2026.xlsx",
+          "size_bytes": 215787,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "BanHang_Thang04_2025.xlsx",
+          "size_bytes": 202216,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "BanHang_Thang04_2026.xlsx",
+          "size_bytes": 212199,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "BanHang_Thang05_2025.xlsx",
+          "size_bytes": 219854,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "BanHang_Thang05_2026.xlsx",
+          "size_bytes": 79229,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "BanHang_Thang06_2025.xlsx",
+          "size_bytes": 207238,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "BanHang_Thang07_2025.xlsx",
+          "size_bytes": 219003,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "BanHang_Thang08_2025.xlsx",
+          "size_bytes": 208047,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "BanHang_Thang09_2025.xlsx",
+          "size_bytes": 202272,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "BanHang_Thang10_2025.xlsx",
+          "size_bytes": 214308,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "BanHang_Thang11_2025.xlsx",
+          "size_bytes": 206747,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "BanHang_Thang12_2025.xlsx",
+          "size_bytes": 217184,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "DanhSachQuyDoi.xlsx",
+          "size_bytes": 7446,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "DanhSachSanPham.xlsx",
+          "size_bytes": 10216,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "DanhSachThuoc.xlsx",
+          "size_bytes": 6758,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "DonHang_Lo.xlsx",
+          "size_bytes": 1573490,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "DonNhapHang.xlsx",
+          "size_bytes": 13210,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "DonNhapHang_ChiTiet.xlsx",
+          "size_bytes": 103072,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "README.md",
+          "size_bytes": 3252,
+          "ext": ".md"
+        }
+      ]
+    },
+    "dev_006": {
+      "store_id": "dev_006",
+      "business_description": "# Dữ liệu dev_006 File máy POS xuất ra. ## File - `pos.sqlite` (sqlite) ## Bảng",
+      "readme_len": 1978,
+      "files_count": 2,
+      "files": [
+        {
+          "name": "pos.sqlite",
+          "size_bytes": 21086208,
+          "ext": ".sqlite"
+        },
+        {
+          "name": "README.md",
+          "size_bytes": 2414,
+          "ext": ".md"
+        }
+      ]
+    },
+    "dev_007": {
+      "store_id": "dev_007",
+      "business_description": "# Dữ liệu dev_007 File xuất từ phần mềm bán hàng, 3 danh sách: chi tiết hoá đơn (mỗi dòng một mặt hàng trong đơn; thông tin đơn, khách lặp lại ở mọi dòng của đơn), danh mục hàng kèm tồn kho, chi tiết nhập hàng (thông tin phiếu nhập lặp lại ở mọi dòng của phiếu). Các file nối với nhau qua mã hàng. ## File - `chi_tiet_hoa_don.csv` (csv) - `danh_muc_hang.csv` (csv)",
+      "readme_len": 3555,
+      "files_count": 4,
+      "files": [
+        {
+          "name": "chi_tiet_hoa_don.csv",
+          "size_bytes": 24907552,
+          "ext": ".csv"
+        },
+        {
+          "name": "chi_tiet_nhap_hang.csv",
+          "size_bytes": 183325,
+          "ext": ".csv"
+        },
+        {
+          "name": "danh_muc_hang.csv",
+          "size_bytes": 4505,
+          "ext": ".csv"
+        },
+        {
+          "name": "README.md",
+          "size_bytes": 4434,
+          "ext": ".md"
+        }
+      ]
+    },
+    "dev_008": {
+      "store_id": "dev_008",
+      "business_description": "# Dữ liệu dev_008 File xuất từ phần mềm bán hàng, 3 danh sách: chi tiết hoá đơn (mỗi dòng một mặt hàng trong đơn; thông tin đơn, khách lặp lại ở mọi dòng của đơn), danh mục hàng kèm tồn kho, chi tiết nhập hàng (thông tin phiếu nhập lặp lại ở mọi dòng của phiếu). Các file nối với nhau qua mã hàng. ## File - `ChiTietHoaDon_1.xlsx` (xlsx) - `ChiTietHoaDon_2.xlsx` (xlsx)",
+      "readme_len": 5219,
+      "files_count": 5,
+      "files": [
+        {
+          "name": "ChiTietHoaDon_1.xlsx",
+          "size_bytes": 13929713,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "ChiTietHoaDon_2.xlsx",
+          "size_bytes": 7445226,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "ChiTietNhapHang.xlsx",
+          "size_bytes": 136975,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "DanhMucHang.xlsx",
+          "size_bytes": 8463,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "README.md",
+          "size_bytes": 6519,
+          "ext": ".md"
+        }
+      ]
+    },
+    "dev_009": {
+      "store_id": "dev_009",
+      "business_description": "# Dữ liệu dev_009 Danh sách hoá đơn, một file CSV: mỗi dòng một đơn hàng (hoá đơn), không có chi tiết mặt hàng trong đơn. ## File - `danh_sach_hoa_don.csv` (csv) ## Cột trong `danh_sach_hoa_don.csv`",
+      "readme_len": 737,
+      "files_count": 2,
+      "files": [
+        {
+          "name": "danh_sach_hoa_don.csv",
+          "size_bytes": 1617568,
+          "ext": ".csv"
+        },
+        {
+          "name": "README.md",
+          "size_bytes": 923,
+          "ext": ".md"
+        }
+      ]
+    },
+    "dev_010": {
+      "store_id": "dev_010",
+      "business_description": "# Dữ liệu dev_010 Dữ liệu bán hàng của tiệm, gồm vài file nối với nhau qua mã. ## File - `don_hang.csv` (csv) - `chi_tiet_don.csv` (csv)",
+      "readme_len": 2821,
+      "files_count": 6,
+      "files": [
+        {
+          "name": "chi_tiet_don.csv",
+          "size_bytes": 2097332,
+          "ext": ".csv"
+        },
+        {
+          "name": "don_hang.csv",
+          "size_bytes": 1915060,
+          "ext": ".csv"
+        },
+        {
+          "name": "khach_hang.csv",
+          "size_bytes": 25096,
+          "ext": ".csv"
+        },
+        {
+          "name": "README.md",
+          "size_bytes": 3341,
+          "ext": ".md"
+        },
+        {
+          "name": "san_pham.csv",
+          "size_bytes": 6278,
+          "ext": ".csv"
+        },
+        {
+          "name": "thanh_toan.csv",
+          "size_bytes": 1416094,
+          "ext": ".csv"
+        }
+      ]
+    },
+    "dev_011": {
+      "store_id": "dev_011",
+      "business_description": "# Dữ liệu dev_011 Sổ bán hàng của cửa hàng điện thoại, chủ tiệm tự ghi trên Excel: sheet `Ghi tắt` (cách ghi tắt tên hàng và loại hàng) và sheet `Sổ bán hàng` cả kỳ, mỗi dòng một mặt hàng của một đơn. ## File - `SoBanHang.xlsx` (xlsx) ## Cột trong `SoBanHang.xlsx`",
+      "readme_len": 1356,
+      "files_count": 2,
+      "files": [
+        {
+          "name": "README.md",
+          "size_bytes": 1704,
+          "ext": ".md"
+        },
+        {
+          "name": "SoBanHang.xlsx",
+          "size_bytes": 288769,
+          "ext": ".xlsx"
+        }
+      ]
+    },
+    "dev_012": {
+      "store_id": "dev_012",
+      "business_description": "# Dữ liệu dev_012 Sổ sửa xe chủ tiệm tự ghi trên Excel, mỗi tháng một sheet: mỗi dòng một lượt xe vào sửa (một phiếu), không ghi mã phiếu, không ghi tên khách. Ô Làm gì ghi mọi việc của phiếu. Tiền là tổng cả phiếu, không ghi tiền từng việc. File DanhSachTho.xlsx ghi họ tên, phần trăm hoa hồng các thợ; sổ ghi thợ theo tên gọi. Phiếu ghi chú bảo hành, Tiền 0: xe quay lại bảo hành việc của một phiếu trước, tiệm không thu tiền. ## File - `SoSuaXe.xlsx` (xlsx) - `DanhSachTho.xlsx` (xlsx)",
+      "readme_len": 977,
+      "files_count": 3,
+      "files": [
+        {
+          "name": "DanhSachTho.xlsx",
+          "size_bytes": 5061,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "README.md",
+          "size_bytes": 1198,
+          "ext": ".md"
+        },
+        {
+          "name": "SoSuaXe.xlsx",
+          "size_bytes": 260325,
+          "ext": ".xlsx"
+        }
+      ]
+    },
+    "dev_013": {
+      "store_id": "dev_013",
+      "business_description": "# Dữ liệu dev_013 Sổ sách Excel của tiệm mẹ và bé. `BanHang_<năm>.xlsx`: sổ bán hàng, mỗi tháng một sheet, header gộp 2 dòng (nhóm Hàng hoá, Tiền ở dòng trên). Mỗi dòng một mặt hàng khách mua; một hoá đơn nhiều dòng cùng số HĐ. Ngay sau các dòng hàng của một hoá đơn có thể có dòng không phải hàng, chỉ ghi HĐ, tên và TT: \"Voucher\" (tiền giảm của hoá đơn từ các chương trình ở sheet KhuyenMai, TT ghi số âm), \"Dùng <n> điểm\" (khách dùng n điểm thành viên, mỗi điểm trừ 100đ, TT ghi số âm), \"Phí ship\" (phí giao hàng khách trả thêm). `QuanLy.xlsx`: danh mục hàng (DanhMuc), khách thành viên (KhachHang), sổ nhập hàng (NhapHang), chương trình khuyến mãi (KhuyenMai), mỗi danh sách một sheet. Sổ không có mã hàng, mã khách: nối qua tên hàng, tên khách. ## File - `BanHang_2025.xlsx` (xlsx) - `BanHang_2026.xlsx` (xlsx)",
+      "readme_len": 3922,
+      "files_count": 4,
+      "files": [
+        {
+          "name": "BanHang_2025.xlsx",
+          "size_bytes": 759593,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "BanHang_2026.xlsx",
+          "size_bytes": 589520,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "QuanLy.xlsx",
+          "size_bytes": 104514,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "README.md",
+          "size_bytes": 4838,
+          "ext": ".md"
+        }
+      ]
+    },
+    "dev_014": {
+      "store_id": "dev_014",
+      "business_description": "# Dữ liệu dev_014 Cửa hàng điện thoại gửi các sổ tự ghi trên Excel (mục File): sổ bán hàng (sheet `Ghi tắt` và mỗi tháng một sheet) và các sổ phụ: sổ thu máy cũ một file; sổ nợ, sổ góp, sổ bảo hành chung một file, mỗi sổ một sheet. Các sổ nối với nhau qua số thứ tự đơn trong sổ bán, IMEI và tên, số điện thoại của khách. ## File - `SoBanHang.xlsx` (xlsx) - `ThuMayCu.xlsx` (xlsx)",
+      "readme_len": 2243,
+      "files_count": 4,
+      "files": [
+        {
+          "name": "README.md",
+          "size_bytes": 2887,
+          "ext": ".md"
+        },
+        {
+          "name": "SoBanHang.xlsx",
+          "size_bytes": 618555,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "SoNo.xlsx",
+          "size_bytes": 67630,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "ThuMayCu.xlsx",
+          "size_bytes": 23875,
+          "ext": ".xlsx"
+        }
+      ]
+    }
+  },
+  "train_stores": {
+    "biz_101": {
+      "store_id": "biz_101",
+      "business_description": "# Dữ liệu biz_101 Một file phẳng, mỗi dòng một bản ghi (một dòng hàng trong đơn). ## File - `ban_hang.csv` (csv) ## Cột trong `ban_hang.csv`",
+      "readme_len": 3725,
+      "files_count": 3,
+      "files": [
+        {
+          "name": "ban_hang.csv",
+          "size_bytes": 5356971,
+          "ext": ".csv"
+        },
+        {
+          "name": "pos.sqlite",
+          "size_bytes": 0,
+          "ext": ".sqlite"
+        },
+        {
+          "name": "README.md",
+          "size_bytes": 4262,
+          "ext": ".md"
+        }
+      ]
+    },
+    "biz_102": {
+      "store_id": "biz_102",
+      "business_description": "# Dữ liệu biz_102 File Excel xuất từ phần mềm bán hàng, mỗi danh sách một file (danh sách dài tách thành nhiều file, tên thêm đuôi _1, _2… hoặc đuôi năm _2025, _2026…). File đơn hàng mỗi dòng một sản phẩm, thông tin đơn lặp lại ở mọi dòng của đơn; file này không có mã sản phẩm, nối với các danh sách sản phẩm qua tên sản phẩm. Ngày dạng dd/mm/yyyy. File `DonHang_ChiTiet.xlsx` chia mỗi tháng một sheet, tên sheet ghi tháng và năm. ## File - `DonHang_ChiTiet.xlsx` (xlsx)",
+      "readme_len": 1253,
+      "files_count": 3,
+      "files": [
+        {
+          "name": "DanhSachQuyDoi.xlsx",
+          "size_bytes": 7331,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "DonHang_ChiTiet.xlsx",
+          "size_bytes": 4164123,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "README.md",
+          "size_bytes": 1562,
+          "ext": ".md"
+        }
+      ]
+    },
+    "biz_103": {
+      "store_id": "biz_103",
+      "business_description": "# Dữ liệu biz_103 File Excel xuất từ phần mềm bán hàng. File đơn hàng mỗi dòng một sản phẩm. File `DonHang_ChiTiet.xlsx` chia mỗi tháng một sheet, tên sheet ghi tháng và năm. ## File - `DonHang_ChiTiet.xlsx` (xlsx)",
+      "readme_len": 996,
+      "files_count": 3,
+      "files": [
+        {
+          "name": "DanhSachQuyDoi.xlsx",
+          "size_bytes": 7331,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "DonHang_ChiTiet.xlsx",
+          "size_bytes": 1732323,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "README.md",
+          "size_bytes": 1239,
+          "ext": ".md"
+        }
+      ]
+    },
+    "biz_104": {
+      "store_id": "biz_104",
+      "business_description": "# Dữ liệu biz_104 File Excel xuất từ phần mềm bán hàng, mỗi danh sách một file (danh sách dài tách thành nhiều file, tên thêm đuôi _1, _2… hoặc đuôi năm _2025, _2026…). File đơn hàng mỗi dòng một sản phẩm, thông tin đơn lặp lại ở mọi dòng của đơn; file này không có mã sản phẩm, nối với các danh sách sản phẩm qua tên sản phẩm. Ngày dạng dd/mm/yyyy. ## File - `DonHang_ChiTiet.xlsx` (xlsx) - `DanhSachQuyDoi.xlsx` (xlsx)",
+      "readme_len": 1170,
+      "files_count": 3,
+      "files": [
+        {
+          "name": "DanhSachQuyDoi.xlsx",
+          "size_bytes": 4974,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "DonHang_ChiTiet.xlsx",
+          "size_bytes": 2712353,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "README.md",
+          "size_bytes": 1470,
+          "ext": ".md"
+        }
+      ]
+    },
+    "biz_105": {
+      "store_id": "biz_105",
+      "business_description": "# Dữ liệu biz_105 Sổ bán hàng ghi tay chuyển sang Excel, mỗi tháng một sheet. ## File - `SoBanHang_1.xlsx` (xlsx) - `SoBanHang_2026.xlsx` (xlsx)",
+      "readme_len": 2474,
+      "files_count": 7,
+      "files": [
+        {
+          "name": "BangGia.xlsx",
+          "size_bytes": 6795,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "DanhMuc.xlsx",
+          "size_bytes": 4958,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "README.md",
+          "size_bytes": 3083,
+          "ext": ".md"
+        },
+        {
+          "name": "SoBanHang_1.xlsx",
+          "size_bytes": 5250351,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "SoBanHang_2026.xlsx",
+          "size_bytes": 2198939,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "SoNhapHang.xlsx",
+          "size_bytes": 60958,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "TonKho.xlsx",
+          "size_bytes": 6067,
+          "ext": ".xlsx"
+        }
+      ]
+    },
+    "biz_106": {
+      "store_id": "biz_106",
+      "business_description": "# Dữ liệu biz_106 File máy POS xuất ra. ## File - `DanhSachHoaDon.xlsx` (xlsx) - `DanhSachHoaDonChiTiet_1.xlsx` (xlsx)",
+      "readme_len": 949,
+      "files_count": 11,
+      "files": [
+        {
+          "name": "BaoCaoTonKho.xlsx",
+          "size_bytes": 6422,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "DanhSachChiTietNhapHang.xlsx",
+          "size_bytes": 50490,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "DanhSachDonViTinh.xlsx",
+          "size_bytes": 4941,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "DanhSachHoaDon.xlsx",
+          "size_bytes": 4490407,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "DanhSachHoaDonChiTiet_1.xlsx",
+          "size_bytes": 4855395,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "DanhSachHoaDonChiTiet_2.xlsx",
+          "size_bytes": 1431527,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "DanhSachKhachHang.xlsx",
+          "size_bytes": 17679,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "DanhSachNhapHang.xlsx",
+          "size_bytes": 19054,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "DanhSachSanPham.xlsx",
+          "size_bytes": 9031,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "README.md",
+          "size_bytes": 1135,
+          "ext": ".md"
+        },
+        {
+          "name": "SoQuy.xlsx",
+          "size_bytes": 2621767,
+          "ext": ".xlsx"
+        }
+      ]
+    },
+    "biz_107": {
+      "store_id": "biz_107",
+      "business_description": "# Dữ liệu biz_107 Sổ bán hàng chủ tiệm tự ghi trên Excel, một sheet: mỗi dòng một mặt hàng khách mua, không ghi mã đơn, không ghi tên khách. ## File - `SoBanHang.xlsx` (xlsx) ## Cột trong `SoBanHang.xlsx`",
+      "readme_len": 3719,
+      "files_count": 2,
+      "files": [
+        {
+          "name": "README.md",
+          "size_bytes": 4259,
+          "ext": ".md"
+        },
+        {
+          "name": "SoBanHang.xlsx",
+          "size_bytes": 1697393,
+          "ext": ".xlsx"
+        }
+      ]
+    },
+    "biz_108": {
+      "store_id": "biz_108",
+      "business_description": "# Dữ liệu biz_108 File Excel xuất từ phần mềm bán hàng, mỗi danh sách một file (danh sách dài tách thành nhiều file, tên thêm đuôi _1, _2… hoặc đuôi năm _2025, _2026…), nối với nhau qua mã. Ngày dạng dd/mm/yyyy. ## File - `DanhSachHoaDon.xlsx` (xlsx) - `DanhSachHoaDonChiTiet.xlsx` (xlsx)",
+      "readme_len": 6034,
+      "files_count": 8,
+      "files": [
+        {
+          "name": "BaoCaoTonKho.xlsx",
+          "size_bytes": 7156,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "DanhSachChiTietNhapHang.xlsx",
+          "size_bytes": 70954,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "DanhSachHoaDon.xlsx",
+          "size_bytes": 2054137,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "DanhSachHoaDonChiTiet.xlsx",
+          "size_bytes": 3945077,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "DanhSachKhachHang.xlsx",
+          "size_bytes": 26957,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "DanhSachNhapHang.xlsx",
+          "size_bytes": 18728,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "DanhSachSanPham.xlsx",
+          "size_bytes": 8709,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "README.md",
+          "size_bytes": 7086,
+          "ext": ".md"
+        }
+      ]
+    },
+    "biz_109": {
+      "store_id": "biz_109",
+      "business_description": "# Dữ liệu biz_109 File máy POS xuất ra. Các danh sách `DanhSachHoaDon`, `DanhSachSanPham`, `DanhSachKhachHang`, `BaoCaoTonKho`, `DanhSachNhapHang`, `DanhSachChiTietNhapHang`, `SoQuy`, `DanhSachDonViTinh` nằm chung file `DuLieuBanHang.xlsx`, mỗi danh sách một sheet. ## File - `DuLieuBanHang.xlsx` (xlsx)",
+      "readme_len": 905,
+      "files_count": 3,
+      "files": [
+        {
+          "name": "DanhSachHoaDonChiTiet.xlsx",
+          "size_bytes": 4680160,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "DuLieuBanHang.xlsx",
+          "size_bytes": 3611239,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "README.md",
+          "size_bytes": 1100,
+          "ext": ".md"
+        }
+      ]
+    },
+    "biz_110": {
+      "store_id": "biz_110",
+      "business_description": "# Dữ liệu biz_110 Danh sách hoá đơn, một file CSV: mỗi dòng một đơn hàng (hoá đơn), không có chi tiết mặt hàng trong đơn. ## File - `danh_sach_hoa_don.csv` (csv) ## Cột trong `danh_sach_hoa_don.csv`",
+      "readme_len": 739,
+      "files_count": 2,
+      "files": [
+        {
+          "name": "danh_sach_hoa_don.csv",
+          "size_bytes": 2263247,
+          "ext": ".csv"
+        },
+        {
+          "name": "README.md",
+          "size_bytes": 911,
+          "ext": ".md"
+        }
+      ]
+    },
+    "biz_111": {
+      "store_id": "biz_111",
+      "business_description": "# Dữ liệu biz_111 Dữ liệu bán hàng của tiệm, gồm vài file nối với nhau qua mã. ## File - `don_hang.csv` (csv) - `chi_tiet_don.csv` (csv)",
+      "readme_len": 1680,
+      "files_count": 6,
+      "files": [
+        {
+          "name": "chi_tiet_don.csv",
+          "size_bytes": 4262790,
+          "ext": ".csv"
+        },
+        {
+          "name": "don_hang.csv",
+          "size_bytes": 4148992,
+          "ext": ".csv"
+        },
+        {
+          "name": "khach_hang.csv",
+          "size_bytes": 23670,
+          "ext": ".csv"
+        },
+        {
+          "name": "README.md",
+          "size_bytes": 2033,
+          "ext": ".md"
+        },
+        {
+          "name": "san_pham.csv",
+          "size_bytes": 4027,
+          "ext": ".csv"
+        },
+        {
+          "name": "thanh_toan.csv",
+          "size_bytes": 3519305,
+          "ext": ".csv"
+        }
+      ]
+    },
+    "biz_112": {
+      "store_id": "biz_112",
+      "business_description": "# Dữ liệu biz_112 File Excel xuất từ phần mềm bán hàng. Sổ chi tiết bán hàng: mỗi dòng một dòng hàng, thông tin đơn lặp lại ở mọi dòng. File `So_chi_tiet_ban_hang_1.xlsx`, `So_chi_tiet_ban_hang_2026.xlsx` chia mỗi tháng một sheet, tên sheet ghi tháng và năm. ## File - `So_chi_tiet_ban_hang_1.xlsx` (xlsx)",
+      "readme_len": 1422,
+      "files_count": 4,
+      "files": [
+        {
+          "name": "Danh s├ích h├áng h├│a.xlsx",
+          "size_bytes": 7759,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "README.md",
+          "size_bytes": 1726,
+          "ext": ".md"
+        },
+        {
+          "name": "So_chi_tiet_ban_hang_1.xlsx",
+          "size_bytes": 3723763,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "So_chi_tiet_ban_hang_2026.xlsx",
+          "size_bytes": 567451,
+          "ext": ".xlsx"
+        }
+      ]
+    },
+    "biz_113": {
+      "store_id": "biz_113",
+      "business_description": "# Dữ liệu biz_113 Sổ bán hàng chủ tiệm tự ghi trên Excel, một sheet: mỗi dòng một mặt hàng khách mua, không ghi mã đơn, không ghi tên khách. ## File - `SoBanHang.xlsx` (xlsx) ## Cột trong `SoBanHang.xlsx`",
+      "readme_len": 1131,
+      "files_count": 2,
+      "files": [
+        {
+          "name": "README.md",
+          "size_bytes": 1330,
+          "ext": ".md"
+        },
+        {
+          "name": "SoBanHang.xlsx",
+          "size_bytes": 1261484,
+          "ext": ".xlsx"
+        }
+      ]
+    },
+    "biz_114": {
+      "store_id": "biz_114",
+      "business_description": "# Dữ liệu biz_114 Một file phẳng, mỗi dòng một bản ghi (một dòng hàng trong đơn). ## File - `ban_hang.csv` (csv) ## Cột trong `ban_hang.csv`",
+      "readme_len": 1088,
+      "files_count": 2,
+      "files": [
+        {
+          "name": "ban_hang.csv",
+          "size_bytes": 2672061,
+          "ext": ".csv"
+        },
+        {
+          "name": "README.md",
+          "size_bytes": 1286,
+          "ext": ".md"
+        }
+      ]
+    },
+    "biz_115": {
+      "store_id": "biz_115",
+      "business_description": "# Dữ liệu biz_115 File Excel xuất từ phần mềm bán hàng, mỗi báo cáo, danh sách một file. Sổ chi tiết bán hàng: mỗi dòng một dòng hàng, thông tin đơn lặp lại ở mọi dòng của đơn; sổ không có mã hàng, nối với danh sách hàng hóa qua tên hàng hóa. Ngày dạng dd/mm/yyyy. File `So_chi_tiet_ban_hang.xlsx` chia mỗi tháng một sheet, tên sheet ghi tháng và năm. ## File - `So_chi_tiet_ban_hang.xlsx` (xlsx)",
+      "readme_len": 2662,
+      "files_count": 5,
+      "files": [
+        {
+          "name": "Bß║úng k├¬ phiß║┐u giao h├áng.xlsx",
+          "size_bytes": 955401,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "Chi tiß║┐t c├┤ng nß╗ú theo hß║ín.xlsx",
+          "size_bytes": 41522,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "Danh s├ích h├áng h├│a.xlsx",
+          "size_bytes": 8637,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "README.md",
+          "size_bytes": 3253,
+          "ext": ".md"
+        },
+        {
+          "name": "So_chi_tiet_ban_hang.xlsx",
+          "size_bytes": 1537339,
+          "ext": ".xlsx"
+        }
+      ]
+    },
+    "biz_116": {
+      "store_id": "biz_116",
+      "business_description": "# Dữ liệu biz_116 File Excel xuất từ phần mềm bán hàng, mỗi báo cáo, danh sách một file hoặc một sheet. Sổ chi tiết bán hàng: mỗi dòng một dòng hàng, thông tin đơn lặp lại ở mọi dòng của đơn; sổ không có mã hàng, nối với danh sách hàng hóa qua tên hàng hóa. Ngày dạng dd/mm/yyyy. Các danh sách `So_chi_tiet_ban_hang`, `Danh sách hàng hóa`, `Bảng kê phiếu giao hàng`, `Chi tiết công nợ theo hạn` nằm chung file `Bao_cao_ban_hang.xlsx`, mỗi danh sách một sheet. ## File - `Bao_cao_ban_hang.xlsx` (xlsx)",
+      "readme_len": 2753,
+      "files_count": 2,
+      "files": [
+        {
+          "name": "Bao_cao_ban_hang.xlsx",
+          "size_bytes": 3467387,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "README.md",
+          "size_bytes": 3348,
+          "ext": ".md"
+        }
+      ]
+    },
+    "biz_117": {
+      "store_id": "biz_117",
+      "business_description": "# Dữ liệu biz_117 Sổ bán hàng ghi tay chuyển sang Excel, mỗi tháng một sheet. ## File - `SoBanHang.xlsx` (xlsx) - `DanhMuc.xlsx` (xlsx)",
+      "readme_len": 2967,
+      "files_count": 8,
+      "files": [
+        {
+          "name": "BangGia.xlsx",
+          "size_bytes": 7933,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "DanhMuc.xlsx",
+          "size_bytes": 5419,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "README.md",
+          "size_bytes": 3721,
+          "ext": ".md"
+        },
+        {
+          "name": "SoBanHang.xlsx",
+          "size_bytes": 2057708,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "SoGiaoHang.xlsx",
+          "size_bytes": 1105555,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "SoHanNo.xlsx",
+          "size_bytes": 50319,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "SoNhapHang.xlsx",
+          "size_bytes": 62646,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "TonKho.xlsx",
+          "size_bytes": 6986,
+          "ext": ".xlsx"
+        }
+      ]
+    },
+    "biz_118": {
+      "store_id": "biz_118",
+      "business_description": "# Dữ liệu biz_118 File Excel xuất từ phần mềm bán hàng. Sổ chi tiết bán hàng: mỗi dòng một dòng hàng, thông tin đơn lặp lại ở mọi dòng. File `So_chi_tiet_ban_hang.xlsx` chia mỗi tháng một sheet, tên sheet ghi tháng và năm. ## File - `So_chi_tiet_ban_hang.xlsx` (xlsx)",
+      "readme_len": 2510,
+      "files_count": 5,
+      "files": [
+        {
+          "name": "Bß║úng k├¬ phiß║┐u giao h├áng.xlsx",
+          "size_bytes": 1543852,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "Chi tiß║┐t c├┤ng nß╗ú theo hß║ín.xlsx",
+          "size_bytes": 79885,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "Danh s├ích h├áng h├│a.xlsx",
+          "size_bytes": 8303,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "README.md",
+          "size_bytes": 3065,
+          "ext": ".md"
+        },
+        {
+          "name": "So_chi_tiet_ban_hang.xlsx",
+          "size_bytes": 2405611,
+          "ext": ".xlsx"
+        }
+      ]
+    },
+    "biz_119": {
+      "store_id": "biz_119",
+      "business_description": "# Dữ liệu biz_119 File Excel xuất từ phần mềm bán hàng, mỗi danh sách một file (danh sách dài tách thành nhiều file, tên thêm đuôi _1, _2… hoặc đuôi năm _2025, _2026…), nối với nhau qua mã. Ngày dạng dd/mm/yyyy. File `DanhSachHoaDon.xlsx` chia mỗi tháng một sheet, tên sheet ghi tháng và năm. ## File - `DanhSachHoaDon.xlsx` (xlsx)",
+      "readme_len": 8119,
+      "files_count": 11,
+      "files": [
+        {
+          "name": "BaoCaoTonKho.xlsx",
+          "size_bytes": 7744,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "DanhSachChiTietNhapHang.xlsx",
+          "size_bytes": 135947,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "DanhSachHoaDon.xlsx",
+          "size_bytes": 2009534,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "DanhSachHoaDonChiTiet.xlsx",
+          "size_bytes": 3131071,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "DanhSachHoaDonChiTietLo.xlsx",
+          "size_bytes": 1505076,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "DanhSachKhachHang.xlsx",
+          "size_bytes": 21353,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "DanhSachLoHang.xlsx",
+          "size_bytes": 97602,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "DanhSachNhapHang.xlsx",
+          "size_bytes": 20043,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "DanhSachSanPham.xlsx",
+          "size_bytes": 10015,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "DanhSachThuoc.xlsx",
+          "size_bytes": 6602,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "README.md",
+          "size_bytes": 9605,
+          "ext": ".md"
+        }
+      ]
+    },
+    "biz_120": {
+      "store_id": "biz_120",
+      "business_description": "# Dữ liệu biz_120 File Excel xuất từ phần mềm bán hàng, mỗi danh sách một file (danh sách dài tách thành nhiều file, tên thêm đuôi _1, _2… hoặc đuôi năm _2025, _2026…), nối với nhau qua mã. Ngày dạng dd/mm/yyyy. File `DanhSachHoaDon.xlsx` chia mỗi tháng một sheet, tên sheet ghi tháng và năm. ## File - `DanhSachHoaDon.xlsx` (xlsx)",
+      "readme_len": 8539,
+      "files_count": 11,
+      "files": [
+        {
+          "name": "BaoCaoTonKho.xlsx",
+          "size_bytes": 8250,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "DanhSachChiTietNhapHang.xlsx",
+          "size_bytes": 168010,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "DanhSachHoaDon.xlsx",
+          "size_bytes": 2795116,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "DanhSachHoaDonChiTiet.xlsx",
+          "size_bytes": 4117462,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "DanhSachHoaDonChiTietLo.xlsx",
+          "size_bytes": 2137397,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "DanhSachKhachHang.xlsx",
+          "size_bytes": 22756,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "DanhSachLoHang.xlsx",
+          "size_bytes": 119578,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "DanhSachNhapHang.xlsx",
+          "size_bytes": 19502,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "DanhSachSanPham.xlsx",
+          "size_bytes": 11009,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "DanhSachThuoc.xlsx",
+          "size_bytes": 6755,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "README.md",
+          "size_bytes": 10107,
+          "ext": ".md"
+        }
+      ]
+    },
+    "biz_121": {
+      "store_id": "biz_121",
+      "business_description": "# Dữ liệu biz_121 File Excel xuất từ phần mềm bán hàng. File đơn hàng mỗi dòng một sản phẩm. Các danh sách `DanhSachQuyDoi`, `DanhSachSanPham`, `DonNhapHang`, `DonNhapHang_ChiTiet`, `DonHang_Lo`, `DanhSachThuoc` nằm chung file `DuLieuXuat.xlsx`, mỗi danh sách một sheet. ## File - `DonHang_ChiTiet.xlsx` (xlsx)",
+      "readme_len": 2334,
+      "files_count": 3,
+      "files": [
+        {
+          "name": "DonHang_ChiTiet.xlsx",
+          "size_bytes": 3680417,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "DuLieuXuat.xlsx",
+          "size_bytes": 1846509,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "README.md",
+          "size_bytes": 2880,
+          "ext": ".md"
+        }
+      ]
+    },
+    "biz_122": {
+      "store_id": "biz_122",
+      "business_description": "# Dữ liệu biz_122 File Excel xuất từ phần mềm bán hàng. File đơn hàng mỗi dòng một sản phẩm. File `DonHang_ChiTiet_1.xlsx`, `DonHang_ChiTiet_2026.xlsx` chia mỗi tháng một sheet, tên sheet ghi tháng và năm. ## File - `DonHang_ChiTiet_1.xlsx` (xlsx)",
+      "readme_len": 2964,
+      "files_count": 10,
+      "files": [
+        {
+          "name": "DanhSachQuyDoi.xlsx",
+          "size_bytes": 7415,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "DanhSachSanPham.xlsx",
+          "size_bytes": 9409,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "DanhSachThuoc.xlsx",
+          "size_bytes": 6693,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "DonHang_ChiTiet_1.xlsx",
+          "size_bytes": 4221329,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "DonHang_ChiTiet_2026.xlsx",
+          "size_bytes": 415854,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "DonHang_Lo_1.xlsx",
+          "size_bytes": 2020408,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "DonHang_Lo_2.xlsx",
+          "size_bytes": 122668,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "DonNhapHang.xlsx",
+          "size_bytes": 14349,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "DonNhapHang_ChiTiet.xlsx",
+          "size_bytes": 125026,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "README.md",
+          "size_bytes": 3669,
+          "ext": ".md"
+        }
+      ]
+    },
+    "biz_123": {
+      "store_id": "biz_123",
+      "business_description": "# Dữ liệu biz_123 File máy POS xuất ra. ## File - `pos.sqlite` (sqlite) ## Bảng",
+      "readme_len": 1978,
+      "files_count": 2,
+      "files": [
+        {
+          "name": "pos.sqlite",
+          "size_bytes": 18591744,
+          "ext": ".sqlite"
+        },
+        {
+          "name": "README.md",
+          "size_bytes": 2414,
+          "ext": ".md"
+        }
+      ]
+    },
+    "biz_124": {
+      "store_id": "biz_124",
+      "business_description": "# Dữ liệu biz_124 Chủ tiệm gửi dữ liệu từ ba nguồn: file Excel xuất từ phần mềm bán hàng (tên file bắt đầu BanHang_, mỗi danh sách một file, danh sách dài tách thành nhiều file đánh số _1, _2…), sổ chủ tiệm tự ghi trên Excel (SoTay_), và file tồn kho CSV. Các file nối với nhau qua mã hoá đơn, mã hàng; sổ tay không có mã hàng, nối qua tên hàng. Tên cột mỗi file đặt theo cách của tiệm. ## File - `BanHang_HoaDon.xlsx` (xlsx) - `BanHang_ChiTietHoaDon.xlsx` (xlsx)",
+      "readme_len": 1980,
+      "files_count": 14,
+      "files": [
+        {
+          "name": "BanHang_BanTheoLo.xlsx",
+          "size_bytes": 2299706,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "BanHang_ChiTietHoaDon.xlsx",
+          "size_bytes": 5920874,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "BanHang_DonViQuyDoi.xlsx",
+          "size_bytes": 6628,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "BanHang_HangHoa.xlsx",
+          "size_bytes": 10120,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "BanHang_HoaDon.xlsx",
+          "size_bytes": 3642860,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "BanHang_KhachHang.xlsx",
+          "size_bytes": 25161,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "BanHang_LichSuGia.xlsx",
+          "size_bytes": 9207,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "BanHang_LoHang.xlsx",
+          "size_bytes": 124813,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "BanHang_PhieuThu.xlsx",
+          "size_bytes": 1729121,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "BanHang_Thuoc.xlsx",
+          "size_bytes": 6748,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "README.md",
+          "size_bytes": 2429,
+          "ext": ".md"
+        },
+        {
+          "name": "SoTay_ChiPhi.xlsx",
+          "size_bytes": 6465,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "SoTay_NhapHang.xlsx",
+          "size_bytes": 262334,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "ton_kho.csv",
+          "size_bytes": 4469,
+          "ext": ".csv"
+        }
+      ]
+    },
+    "biz_125": {
+      "store_id": "biz_125",
+      "business_description": "# Dữ liệu biz_125 Một file phẳng, mỗi dòng một bản ghi (một dòng hàng trong đơn). ## File - `ban_hang.csv` (csv) ## Cột trong `ban_hang.csv`",
+      "readme_len": 1050,
+      "files_count": 2,
+      "files": [
+        {
+          "name": "ban_hang.csv",
+          "size_bytes": 8018553,
+          "ext": ".csv"
+        },
+        {
+          "name": "README.md",
+          "size_bytes": 1257,
+          "ext": ".md"
+        }
+      ]
+    },
+    "biz_126": {
+      "store_id": "biz_126",
+      "business_description": "# Dữ liệu biz_126 Sổ bán hàng chủ tiệm tự ghi trên Excel, một sheet: mỗi dòng một mặt hàng khách mua, không ghi mã đơn, không ghi tên khách. ## File - `SoBanHang.xlsx` (xlsx) ## Cột trong `SoBanHang.xlsx`",
+      "readme_len": 1045,
+      "files_count": 2,
+      "files": [
+        {
+          "name": "README.md",
+          "size_bytes": 1249,
+          "ext": ".md"
+        },
+        {
+          "name": "SoBanHang.xlsx",
+          "size_bytes": 2497068,
+          "ext": ".xlsx"
+        }
+      ]
+    },
+    "biz_127": {
+      "store_id": "biz_127",
+      "business_description": "# Dữ liệu biz_127 Dữ liệu bán hàng của tiệm, gồm vài file nối với nhau qua mã. ## File - `don_hang.csv` (csv) - `chi_tiet_don.csv` (csv)",
+      "readme_len": 2116,
+      "files_count": 6,
+      "files": [
+        {
+          "name": "chi_tiet_don.csv",
+          "size_bytes": 5805224,
+          "ext": ".csv"
+        },
+        {
+          "name": "don_hang.csv",
+          "size_bytes": 2221071,
+          "ext": ".csv"
+        },
+        {
+          "name": "khach_hang.csv",
+          "size_bytes": 17234,
+          "ext": ".csv"
+        },
+        {
+          "name": "README.md",
+          "size_bytes": 2548,
+          "ext": ".md"
+        },
+        {
+          "name": "san_pham.csv",
+          "size_bytes": 5533,
+          "ext": ".csv"
+        },
+        {
+          "name": "thanh_toan.csv",
+          "size_bytes": 1804055,
+          "ext": ".csv"
+        }
+      ]
+    },
+    "biz_128": {
+      "store_id": "biz_128",
+      "business_description": "# Dữ liệu biz_128 File Excel xuất từ phần mềm bán hàng, mỗi danh sách một file (danh sách dài tách thành nhiều file, tên thêm đuôi _1, _2… hoặc đuôi năm _2025, _2026…), nối với nhau qua mã. Ngày dạng dd/mm/yyyy. File `DanhSachHoaDon.xlsx` chia mỗi tháng một sheet, tên sheet ghi tháng và năm. ## File - `DanhSachHoaDon.xlsx` (xlsx)",
+      "readme_len": 3671,
+      "files_count": 9,
+      "files": [
+        {
+          "name": "BaoCaoTonKho.xlsx",
+          "size_bytes": 6839,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "DanhSachChiTietNhapHang.xlsx",
+          "size_bytes": 48676,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "DanhSachHoaDon.xlsx",
+          "size_bytes": 1576827,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "DanhSachHoaDonChiTiet.xlsx",
+          "size_bytes": 4230261,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "DanhSachHoaDonPhongBan.xlsx",
+          "size_bytes": 472422,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "DanhSachKhachHang.xlsx",
+          "size_bytes": 16616,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "DanhSachNhapHang.xlsx",
+          "size_bytes": 18179,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "DanhSachSanPham.xlsx",
+          "size_bytes": 8698,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "README.md",
+          "size_bytes": 4445,
+          "ext": ".md"
+        }
+      ]
+    },
+    "biz_129": {
+      "store_id": "biz_129",
+      "business_description": "# Dữ liệu biz_129 Dữ liệu bán hàng của tiệm, gồm vài file nối với nhau qua mã. ## File - `don_hang.csv` (csv) - `chi_tiet_don.csv` (csv)",
+      "readme_len": 2108,
+      "files_count": 6,
+      "files": [
+        {
+          "name": "chi_tiet_don.csv",
+          "size_bytes": 6738227,
+          "ext": ".csv"
+        },
+        {
+          "name": "don_hang.csv",
+          "size_bytes": 2251873,
+          "ext": ".csv"
+        },
+        {
+          "name": "khach_hang.csv",
+          "size_bytes": 20493,
+          "ext": ".csv"
+        },
+        {
+          "name": "README.md",
+          "size_bytes": 2530,
+          "ext": ".md"
+        },
+        {
+          "name": "san_pham.csv",
+          "size_bytes": 6034,
+          "ext": ".csv"
+        },
+        {
+          "name": "thanh_toan.csv",
+          "size_bytes": 2052493,
+          "ext": ".csv"
+        }
+      ]
+    },
+    "biz_130": {
+      "store_id": "biz_130",
+      "business_description": "# Dữ liệu biz_130 File Excel xuất từ phần mềm bán hàng. Sổ chi tiết bán hàng: mỗi dòng một dòng hàng, thông tin đơn lặp lại ở mọi dòng. ## File - `So_chi_tiet_ban_hang_1.xlsx` (xlsx) - `So_chi_tiet_ban_hang_2.xlsx` (xlsx)",
+      "readme_len": 1670,
+      "files_count": 4,
+      "files": [
+        {
+          "name": "Danh s├ích h├áng h├│a.xlsx",
+          "size_bytes": 8474,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "README.md",
+          "size_bytes": 2018,
+          "ext": ".md"
+        },
+        {
+          "name": "So_chi_tiet_ban_hang_1.xlsx",
+          "size_bytes": 4147195,
+          "ext": ".xlsx"
+        },
+        {
+          "name": "So_chi_tiet_ban_hang_2.xlsx",
+          "size_bytes": 3015637,
+          "ext": ".xlsx"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "model_specification": {
+    "model_name": "Qwen3.5-4B-Q8",
+    "base_huggingface_id": "Qwen/Qwen3.5-4B",
+    "gguf_source_repo": "unsloth/Qwen3.5-4B-GGUF",
+    "gguf_filename": "Qwen3.5-4B-Q8_0.gguf",
+    "quantization_format": "Q8_0",
+    "architecture_family": "Qwen3.5 Hybrid (Gated DeltaNet + Gated Attention)",
+    "parameter_count": "~4.02B",
+    "vocabulary_size": 248320,
+    "chat_template_format": "ChatML"
+  },
+  "inference_backend": {
+    "recommended_engine": "llama-cpp-python",
+    "acceleration": "CUDA (CU12.x / CU11.x)",
+    "fallback_engine": "transformers (requires bitsandbytes)"
+  },
+  "runtime_parameters": {
+    "n_ctx": 2048,
+    "n_gpu_layers": 28,
+    "n_gpu_layers_full": 32,
+    "temperature": 0.0,
+    "top_p": 0.95,
+    "max_tokens": 512,
+    "repeat_penalty": 1.05,
+    "stop_sequences": [
+      "<|im_end|>",
+      "<|endoftext|>"
+    ]
+  },
+  "hardware_allocation": {
+    "target_gpu": "NVIDIA GeForce RTX 3050 Laptop GPU (6GB VRAM)",
+    "operating_system": "Windows 11 64-bit",
+    "mode": "HYBRID_GPU_CPU_SAFE",
+    "estimated_vram_usage_mb": 3950,
+    "estimated_system_ram_usage_mb": 650,
+    "oom_risk_assessment": "NEGLIGIBLE_RISK (1.2GB VRAM Headroom preserved)"
+  },
+  "benchmark_sample_target": {
+    "dataset_source": "data/ml/processed/v1/validation_sft.jsonl",
+    "eval_benchmark_suite": "reports/ml/PHASE_O_EVALUATION_SET.jsonl",
+    "sample_count": 10,
+    "validation_engine": "src/validator/plan_validator.py"
+  }
+}

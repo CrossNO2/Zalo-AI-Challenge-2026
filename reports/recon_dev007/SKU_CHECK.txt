@@ -1,0 +1,37 @@
+== 0. SKU cua mat hang muc tieu ==
+  sun ga rang muoi: [('SP0015', 'Sụn gà rang muối')]
+  trung chien thit bam: [('SP0035', 'Trứng chiên thịt bằm')]
+
+== 0b. Cac cach viet ten trong giao dich -> Ma vach ==
+   1758  'Sụn gà rang muối'           -> 'SP0015'
+   1368  'Trứng chiên thịt bằm'       -> 'SP0035'
+    525  'Trung chien thit bam'       -> 'SP0035'
+    410  'Sun ga rang muoi'           -> 'SP0015'
+    377  'Sụn  gà rang muối'          -> 'SP0015'
+  dong thieu ma vach: 0
+
+== 1. Cau T06 (doanh thu theo SKU) ==
+  q_6a52cddced60 ngay=dmy  theo SKU ['SP0015']: 17,800,000 (91 dong)
+  q_6a52cddced60 ngay=comb theo SKU ['SP0015']: 22,161,000 (128 dong)  <== khop ENGINE
+  q_6a52cddced60 baseline=14,240,000 | engine=22,161,000
+  q_6b6025944b9d ngay=dmy  theo SKU ['SP0035']: 5,130,000 (63 dong)
+  q_6b6025944b9d ngay=comb theo SKU ['SP0035']: 9,225,000 (107 dong)  <== khop ENGINE
+  q_6b6025944b9d baseline=3,870,000 | engine=9,225,000
+
+== 2. Cau dem don / huy / ngay dinh (ca 9 cau baseline dev_007) ==
+  q_3d519482d665 ngay 10/04/2026 (dmy): xong=58 live=58 | baseline=58 engine=61
+  q_0f7d15097a8c Q3/2025 (dmy): live=4658 xong=4658 | baseline=4658
+  q_39f9f14db2a0 huy thang 2/2026 (dmy): 25 | baseline=25
+  q_3cd196c4dc4d huy thang 7/2026 (dmy): 29 | baseline=29
+  q_4bb10819b3a3 huy thang 3/2025 (dmy): 33 | baseline=33
+  q_e6ccb4744594 ngay dinh thang 1/2026 (dmy): [('2026-01-31', 31930500), ('2026-01-25', 30033500)] | baseline=2026-01-31
+  q_99e67ed05dd8 ngay dinh thang 7/2026 (dmy): [('2026-07-05', 29211000), ('2026-07-12', 25712500)] | baseline=2026-07-05
+  q_3d519482d665 ngay 10/04/2026 (comb): xong=61 live=61 | baseline=58 engine=61
+  q_0f7d15097a8c Q3/2025 (comb): live=4917 xong=4917 | baseline=4658
+  q_39f9f14db2a0 huy thang 2/2026 (comb): 25 | baseline=25
+  q_3cd196c4dc4d huy thang 7/2026 (comb): 29 | baseline=29
+  q_4bb10819b3a3 huy thang 3/2025 (comb): 33 | baseline=33
+  q_e6ccb4744594 ngay dinh thang 1/2026 (comb): [('2026-01-10', 46855500), ('2026-01-25', 43075500)] | baseline=2026-01-31
+  q_99e67ed05dd8 ngay dinh thang 7/2026 (comb): [('2026-07-05', 43411500), ('2026-07-25', 39894500)] | baseline=2026-07-05
+
+Dong khong co ngay (bo qua): 0

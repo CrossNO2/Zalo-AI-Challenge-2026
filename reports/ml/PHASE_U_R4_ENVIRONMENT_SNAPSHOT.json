@@ -1,0 +1,64 @@
+{
+  "phase": "U-R4",
+  "project": "DataMate — Zalo AI Challenge",
+  "snapshot_timestamp_iso8601": "2026-11-02T14:25:00+07:00",
+  "hardware": {
+    "gpu_model": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+    "compute_capability": "8.6 (Ampere sm_86)",
+    "vram_total_nominal_mb": 6144,
+    "cpu": "Intel Core i5-13450HX (16 threads)",
+    "system_ram_mb": 16384,
+    "os": "Windows 11 Home x64 (Version 10.0.26100)"
+  },
+  "cuda_environment": {
+    "nvidia_driver_version": "596.08",
+    "driver_supported_cuda_max": "13.2",
+    "target_cuda_runtime": "12.4"
+  },
+  "python_environment": {
+    "venv_path": "D:\\Github\\Zalo AI Challenge\\.venv_qwen35",
+    "python_version": "3.12.10",
+    "pip_version": "25.0.1"
+  },
+  "environment_state_before_dry_run": [
+    {"name": "filelock", "version": "4.2.6"},
+    {"name": "fsspec", "version": "2026.9.0"},
+    {"name": "Jinja2", "version": "3.1.6"},
+    {"name": "MarkupSafe", "version": "3.0.4"},
+    {"name": "mpmath", "version": "1.3.0"},
+    {"name": "networkx", "version": "3.7"},
+    {"name": "numpy", "version": "2.5.4"},
+    {"name": "pillow", "version": "13.0.0"},
+    {"name": "pip", "version": "25.0.1"},
+    {"name": "setuptools", "version": "84.2.1"},
+    {"name": "sympy", "version": "1.13.1"},
+    {"name": "torch", "version": "2.5.1+cu124"},
+    {"name": "torchaudio", "version": "2.5.1+cu124"},
+    {"name": "torchvision", "version": "0.20.1+cu124"},
+    {"name": "typing_extensions", "version": "4.16.0"}
+  ],
+  "environment_state_after_dry_run": [
+    {"name": "filelock", "version": "4.2.6"},
+    {"name": "fsspec", "version": "2026.9.0"},
+    {"name": "Jinja2", "version": "3.1.6"},
+    {"name": "MarkupSafe", "version": "3.0.4"},
+    {"name": "mpmath", "version": "1.3.0"},
+    {"name": "networkx", "version": "3.7"},
+    {"name": "numpy", "version": "2.5.4"},
+    {"name": "pillow", "version": "13.0.0"},
+    {"name": "pip", "version": "25.0.1"},
+    {"name": "setuptools", "version": "84.2.1"},
+    {"name": "sympy", "version": "1.13.1"},
+    {"name": "torch", "version": "2.5.1+cu124"},
+    {"name": "torchaudio", "version": "2.5.1+cu124"},
+    {"name": "torchvision", "version": "0.20.1+cu124"},
+    {"name": "typing_extensions", "version": "4.16.0"}
+  ],
+  "verification_audit": {
+    "package_count_before": 15,
+    "package_count_after": 15,
+    "mutation_detected": false,
+    "delta_packages": [],
+    "status": "ENVIRONMENT_PRISTINE"
+  }
+}

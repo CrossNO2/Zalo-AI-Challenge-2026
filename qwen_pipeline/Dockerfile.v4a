@@ -1,0 +1,2 @@
+﻿FROM datamate-gated-v31-safe
+ENV VETO_MODE=soft

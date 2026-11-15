@@ -1,0 +1,59 @@
+{
+  "manifest_version": "3.0.0-forensic",
+  "timestamp": "2026-11-03T10:47:35.606985",
+  "python_version": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "win32",
+  "execution_mode": "STRICT_READ_ONLY",
+  "official_score": {
+    "submission_file": "submissions/v3_0/submission.jsonl",
+    "sha256": "c8bf674c74f644fe2aad34d0618c4657783570c1d506c256f1cd0b2d6923c64b",
+    "public_score": 0.045,
+    "total_records": 1000,
+    "substantive_answers": 115,
+    "abstain_records": 885,
+    "inferred_correct": 80,
+    "inferred_incorrect": 35
+  },
+  "historical_baselines": {
+    "v2_0": {
+      "path": "submissions/v2_0/submission.jsonl",
+      "sha256": "4d2091ab5a8a06f53ef13f0ab29e5f1825dd59597174e8b4bcecb9ec719faedb",
+      "public_score": 0.02
+    },
+    "v2_1": {
+      "path": "submissions/v2_1/submission.jsonl",
+      "sha256": "4c27e704c1cf281d97d53b603e52bb9471269674b126234c55abbe7db0266705"
+    },
+    "v2_6": {
+      "path": "submissions/v2_6/submission.jsonl",
+      "sha256": "94a4e3bd4735b658094de9721c0033d8af4bd2a8aa2dd787dc89f991b7bad9b6",
+      "public_score": 0.026
+    },
+    "v2_6_1": {
+      "path": "submissions/experimental_v2_6_1/submission.jsonl",
+      "sha256": "4bd5b831511cb2d0acca59dad950b93038b6f3ab65c11ca83efd3dfcaf7ec596"
+    }
+  },
+  "deliverables": {
+    "ALL_115_ANSWER_AUDIT.csv": {
+      "path": "reports/v3_0_forensic/ALL_115_ANSWER_AUDIT.csv",
+      "sha256": "08d0f57e180c8bd9245930082dd1695e9104ad1c1551eea17becece51b5d39de"
+    },
+    "SCORING_CONTRACT_AUDIT.md": {
+      "path": "reports/v3_0_forensic/SCORING_CONTRACT_AUDIT.md",
+      "sha256": "63dc0322f4ab28b2566c378c90fcd37c283593ab87870d9000cce424ab28808d"
+    },
+    "ERROR_CLUSTER_ANALYSIS.md": {
+      "path": "reports/v3_0_forensic/ERROR_CLUSTER_ANALYSIS.md",
+      "sha256": "28db7a171b75bad3ca8f4db88f21e458009d573b3f335013756cf474d126bfe0"
+    },
+    "ROOT_CAUSE_ANALYSIS.md": {
+      "path": "reports/v3_0_forensic/ROOT_CAUSE_ANALYSIS.md",
+      "sha256": "d096c07e275ac9dc3d8821999d6fac1fb0e2b8348e3f0f68840ac269191d3051"
+    },
+    "OFFICIAL_SCORE_FORENSIC_REPORT.md": {
+      "path": "reports/v3_0_forensic/OFFICIAL_SCORE_FORENSIC_REPORT.md",
+      "sha256": "f9c20a39b6c47398154424be481fc60129ffc9cbe7324ac8be6f388d91498313"
+    }
+  }
+}

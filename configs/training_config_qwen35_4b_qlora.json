@@ -1,0 +1,100 @@
+{
+  "model_configuration": {
+    "model_id": "Qwen/Qwen3.5-4B",
+    "model_revision": "main",
+    "architecture": "Qwen3.5 (Hybrid Gated DeltaNet + Transformer)",
+    "context_length_training": 1024,
+    "tokenizer_chat_template": "chatml",
+    "special_tokens": {
+      "im_start": "<|im_start|>",
+      "im_end": "<|im_end|>",
+      "think_open": "<think>",
+      "think_close": "</think>",
+      "eos_token": "<|im_end|>"
+    },
+    "reasoning_token_handling": "DISABLE_THINKING_IN_SFT (Target response format maps directly to <|im_start|>assistant\\n{JSON}<|im_end|> with zero thinking tokens)"
+  },
+  "quantization_bitsandbytes": {
+    "load_in_4bit": true,
+    "bnb_4bit_quant_type": "nf4",
+    "bnb_4bit_use_double_quant": true,
+    "bnb_4bit_compute_dtype": "float16",
+    "bnb_4bit_quant_storage": "uint8"
+  },
+  "lora_peft_configuration": {
+    "task_type": "CAUSAL_LM",
+    "r": 16,
+    "lora_alpha": 16,
+    "lora_dropout": 0.05,
+    "bias": "none",
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ],
+    "modules_to_save": null
+  },
+  "training_hyperparameters": {
+    "per_device_train_batch_size": 1,
+    "gradient_accumulation_steps": 16,
+    "effective_batch_size": 16,
+    "learning_rate": 0.0002,
+    "lr_scheduler_type": "cosine",
+    "warmup_ratio": 0.05,
+    "weight_decay": 0.01,
+    "max_grad_norm": 0.3,
+    "num_train_epochs": 4,
+    "gradient_checkpointing": true,
+    "gradient_checkpointing_kwargs": {
+      "use_reentrant": false
+    },
+    "fp16": true,
+    "bf16": false,
+    "optimizer": "paged_adamw_8bit",
+    "logging_steps": 5,
+    "eval_strategy": "epoch",
+    "save_strategy": "epoch",
+    "save_total_limit": 2,
+    "load_best_model_at_end": true,
+    "metric_for_best_model": "eval_loss",
+    "seed": 42
+  },
+  "dataset_paths": {
+    "train_manifest": "data/ml/processed/v1/dataset_manifest.json",
+    "train_file": "data/ml/processed/v1/train_sft.jsonl",
+    "validation_file": "data/ml/processed/v1/validation_sft.jsonl",
+    "train_samples_count": 360,
+    "validation_samples_count": 91,
+    "total_sft_candidates": 451,
+    "quarantined_excluded_count": 65
+  },
+  "output_directories": {
+    "output_dir": "models/qwen35_4b_qlora_adapter",
+    "logging_dir": "reports/ml/runs/qwen35_4b_qlora",
+    "merged_gguf_export_dir": "models/qwen35_4b_q8_custom"
+  },
+  "pinned_dependencies": {
+    "python": "3.12.x",
+    "torch": "2.5.1+cu124",
+    "torchaudio": "2.5.1+cu124",
+    "torchvision": "0.20.1+cu124",
+    "transformers": "4.49.0",
+    "peft": "0.14.0",
+    "bitsandbytes": "0.45.2",
+    "accelerate": "1.4.0",
+    "datasets": "3.2.0",
+    "trl": "0.15.0"
+  },
+  "hardware_constraints": {
+    "target_device": "NVIDIA GeForce RTX 3050 Laptop GPU (6GB VRAM)",
+    "nominal_vram_mb": 6144,
+    "safe_usable_vram_mb": 5161,
+    "estimated_peak_vram_mb": 3650,
+    "target_ram_mb": 16384,
+    "estimated_peak_ram_mb": 8192
+  }
+}

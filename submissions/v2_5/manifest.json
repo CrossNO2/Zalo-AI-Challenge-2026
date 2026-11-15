@@ -1,0 +1,25 @@
+{
+  "version": "v2.5",
+  "work_package": "WP3 - Retail Summary-Row Controlled Integration",
+  "target_stores": [
+    "dev_007",
+    "dev_008"
+  ],
+  "created_at": "2026-11-03T00:36:00+07:00",
+  "total_questions": 1000,
+  "baseline_version": "v2.4",
+  "baseline_sha256": "56284d49c6101fdd4ad1a94cc050a1b7228b18baf3e68198a1457ef7f0088c6d",
+  "v2_5_sha256": "3e5315fa7dbffa7d1f210bf2cf8cdbb5da0579d5e141595bf79b029177d82b8e",
+  "metrics": {
+    "total_substantive": 86,
+    "preserved_from_v2_4": 67,
+    "newly_promoted_wp3": 19,
+    "total_abstain": 914,
+    "expected_pa": 0.086
+  },
+  "type_distribution": {
+    "abstain": 914,
+    "number": 79,
+    "date": 7
+  }
+}

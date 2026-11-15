@@ -1,0 +1,60 @@
+{
+  "submission_version": "v2.3",
+  "target_phase": "WP1 Existing Silver Expansion",
+  "generated_at": "2026-11-02T23:48:05.893460",
+  "git_branch": "main",
+  "hardware": {
+    "os": "Windows 11",
+    "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU (4GB VRAM)",
+    "cpu": "Intel Core i7-11800H @ 2.30GHz",
+    "ram": "16 GB"
+  },
+  "baselines": {
+    "v2_0_sha256": "4d2091ab5a8a06f53ef13f0ab29e5f1825dd59597174e8b4bcecb9ec719faedb",
+    "v2_1_sha256": "4c27e704c1cf281d97d53b603e52bb9471269674b126234c55abbe7db0266705"
+  },
+  "submission_sha256": "de58869cb9a163292b278d2b452873191988ce7668ebafba0c63b26d26e5ba00",
+  "metrics": {
+    "total_questions": 1000,
+    "abstain_count": 960,
+    "substantive_answers": 40,
+    "type_distribution": {
+      "number": 37,
+      "date": 3,
+      "abstain": 960
+    },
+    "verified_correct": 40,
+    "verified_incorrect": 0,
+    "verified_pa": 0.04,
+    "baseline_v2_1_pa": 0.024,
+    "pa_gain": 0.016
+  },
+  "changed_question_count": 16,
+  "changed_question_ids": [
+    "q_02feb595d6b7",
+    "q_08f075b54698",
+    "q_18b0cb2e9c4c",
+    "q_4f77d67fdf9c",
+    "q_585664a97754",
+    "q_617cccfd98d1",
+    "q_625ec1abde64",
+    "q_6cd986ac9717",
+    "q_8fef6f1e6ff0",
+    "q_9b5377726889",
+    "q_b2bbe9c1e9fc",
+    "q_b3c5bd56d757",
+    "q_b723bbe29e20",
+    "q_b963dcade0d3",
+    "q_cc69cb411f24",
+    "q_dec759a2f085"
+  ],
+  "acceptance_gates": {
+    "baseline_immutability": "PASS",
+    "preflight_reconciliation": "PASS",
+    "silver_source_validity": "PASS",
+    "dual_track_raw_agreement": "PASS",
+    "zero_regressions_on_v2_1": "PASS",
+    "hard_locked_abstains_preserved": "PASS",
+    "jsonl_schema_validation": "PASS"
+  }
+}

@@ -1,0 +1,11 @@
+FROM datamate-gated-v4b:latest
+
+COPY engine_v5/dm /app/engine_v5/dm
+COPY qwen_pipeline/predict_hybrid.py /app/qwen_pipeline/predict_hybrid.py
+COPY qwen_pipeline/prepare.py /app/qwen_pipeline/prepare.py
+COPY qwen_pipeline/predict.sh /app/qwen_pipeline/predict.sh
+COPY qwen_pipeline/predict_v6.sh /app/qwen_pipeline/predict_v6.sh
+COPY qwen_pipeline/predict_v7.sh /app/qwen_pipeline/predict_v7.sh
+
+RUN chmod +x /app/qwen_pipeline/predict.sh /app/qwen_pipeline/predict_v6.sh /app/qwen_pipeline/predict_v7.sh
+ENTRYPOINT ["/app/qwen_pipeline/predict_v7.sh"]

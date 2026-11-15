@@ -1,0 +1,23 @@
+FROM datamate-gated-v4b:latest
+
+# Keep /app fully updated (backward compatibility)
+COPY engine_v5/dm /app/engine_v5/dm
+COPY qwen_pipeline /app/qwen_pipeline
+COPY qwen_pipeline/predict_v14.sh /app/qwen_pipeline/predict.sh
+COPY qwen_pipeline/predict_v14.sh /app/qwen_pipeline/predict_v14.sh
+
+# Provide /code (Official Zalo AI Challenge standard requirement)
+RUN mkdir -p /code
+COPY engine_v5 /code/engine_v5
+COPY qwen_pipeline /code/qwen_pipeline
+COPY qwen_pipeline/predict_v14.sh /code/predict.sh
+
+# Ensure executables
+RUN chmod +x /code/predict.sh /app/qwen_pipeline/*.sh
+
+# Working directory
+WORKDIR /code
+
+# Define BOTH Entrypoint and CMD for 100% platform compatibility
+ENTRYPOINT ["/code/predict.sh"]
+CMD ["/code/predict.sh"]

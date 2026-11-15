@@ -1,0 +1,10 @@
+{
+  "model_id": "Qwen/Qwen3.5-4B",
+  "base_model_local": "/models/Qwen3.5-4B",
+  "adapter_local": "/app/qwen_pipeline/checkpoints/final_adapter",
+  "max_new_tokens": 220,
+  "do_sample": false,
+  "seed": 42,
+  "normalized_schema_version": "v1",
+  "output_contract": "JSON {sql, type} over orders/lines"
+}

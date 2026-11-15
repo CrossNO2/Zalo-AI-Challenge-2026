@@ -1,0 +1,17 @@
+{
+  "source": "DAY2_CANDIDATE.jsonl",
+  "candidate": "submissions/candidates/DAY5_CANDIDATE.jsonl",
+  "sha256": "ee9188ae8477e2b3af84479d42b8c3c8cf0e88cbf1ff78c1ee6a19371154c89e",
+  "n_rows": 1000,
+  "n_answered": 111,
+  "n_percent": 16,
+  "n_corrections_vs_071": 4,
+  "restored_q_b2bbe": 246,
+  "verification_levels": {
+    "forensic": 95,
+    "logic_only": 16
+  },
+  "expected_pa": 0.093,
+  "status": "REVIEW_ONLY_NOT_SUBMITTED",
+  "note": "q_b2bbe corrected to gold 246 confirmed by 081 probe; 4 other corrections retained"
+}

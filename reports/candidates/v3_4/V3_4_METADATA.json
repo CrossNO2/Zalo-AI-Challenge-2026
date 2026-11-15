@@ -1,0 +1,63 @@
+{
+  "candidate_id": "V3.4",
+  "generation_timestamp": "2026-11-04T00:56:13.126871",
+  "base_candidate": {
+    "candidate_id": "V3.3",
+    "file_path": "D:\\Github\\Zalo AI Challenge\\submissions\\v3_3\\submission.jsonl",
+    "sha256": "59de94dc88cce81cd8848015af163225784009aac68ca0407e0250c6541669fd"
+  },
+  "output_candidate": {
+    "candidate_id": "V3.4",
+    "file_path": "D:\\Github\\Zalo AI Challenge\\reports\\candidates\\v3_4\\submission_v3_4.jsonl",
+    "sha256": "c091382bdc272b004d374d190b441b5c2bd6a38a4a71ad4b8148e41e32fdb848"
+  },
+  "total_records": 1000,
+  "changed_records_count": 3,
+  "unchanged_records_count": 997,
+  "changes": [
+    {
+      "line_number": 384,
+      "question_id": "q_5e195033ee9d",
+      "field": "answer_and_type",
+      "v3_3_type": "abstain",
+      "v3_3_answer": null,
+      "v3_4_type": "number",
+      "v3_4_answer": 8700000,
+      "delta": "MODIFIED",
+      "reason": "EXP_009 verified ground truth on dev_007"
+    },
+    {
+      "line_number": 437,
+      "question_id": "q_6a52cddced60",
+      "field": "answer_and_type",
+      "v3_3_type": "number",
+      "v3_3_answer": 14240000,
+      "v3_4_type": "number",
+      "v3_4_answer": 22161000,
+      "delta": "MODIFIED",
+      "reason": "EXP_009 verified ground truth on dev_007"
+    },
+    {
+      "line_number": 442,
+      "question_id": "q_6b6025944b9d",
+      "field": "answer_and_type",
+      "v3_3_type": "number",
+      "v3_3_answer": 3870000,
+      "v3_4_type": "number",
+      "v3_4_answer": 9225000,
+      "delta": "MODIFIED",
+      "reason": "EXP_009 verified ground truth on dev_007"
+    }
+  ],
+  "validation_status": {
+    "structural_validation": "PASSED",
+    "candidate_diff_validation": "PASSED",
+    "evidence_validation": "PASSED",
+    "regression_validation": "PASSED"
+  },
+  "score_impact": {
+    "conservative_expected_gain": "+0.005 (+5 points)",
+    "optimistic_expected_gain": "+0.011 (+11 points)",
+    "assumptions": "Score gain from unlocking 1 abstain and correcting 2 false negative answers on dev_007"
+  }
+}

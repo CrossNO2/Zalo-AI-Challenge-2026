@@ -1,0 +1,865 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://datamate.zalo.ai/schemas/query-plan/v1.json",
+  "title": "StructuredQueryPlan_v1",
+  "description": "Output specification contract for Qwen3.5-9B Instruct translating Vietnamese business questions into structured execution plans for the DataMate Deterministic Semantic Engine (Refined v1.0 / D3-R1).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "business_id",
+    "as_of_date",
+    "target_type",
+    "intent",
+    "time_window"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "enum": [
+        "v1.0"
+      ],
+      "description": "Version of the query plan schema contract."
+    },
+    "question_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Unique identifier of the question from questions.jsonl."
+    },
+    "business_id": {
+      "type": "string",
+      "pattern": "^(biz|dev)_[0-9]{3}$",
+      "description": "Identifier of the target business/shop (e.g. dev_002, biz_105)."
+    },
+    "as_of_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Reference execution anchor date provided in questions.jsonl (YYYY-MM-DD)."
+    },
+    "target_type": {
+      "type": "string",
+      "enum": [
+        "number",
+        "percent",
+        "string",
+        "list",
+        "date",
+        "boolean",
+        "table",
+        "unanswerable"
+      ],
+      "description": "Expected response type mandated by Rulebook Section 9."
+    },
+    "intent": {
+      "type": "string",
+      "enum": [
+        "METRIC_AGGREGATE",
+        "GROUP_BY_RANKING",
+        "GROUP_BY_BREAKDOWN",
+        "PERIOD_COMPARISON",
+        "CUMULATIVE_STATUS",
+        "DETAIL_LOOKUP",
+        "UNANSWERABLE"
+      ],
+      "description": "High-level analytical intent of the business question."
+    },
+    "metric": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "gross_revenue",
+        "net_payable",
+        "order_count",
+        "quantity_sold",
+        "cogs",
+        "gross_profit",
+        "voucher_discount",
+        "loyalty_points_discount",
+        "shipping_fee",
+        "cash_collected",
+        "receivables_balance",
+        "inventory_balance",
+        "cancellation_rate",
+        null
+      ],
+      "description": "Standardized business metric identifier."
+    },
+    "aggregation": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "SUM",
+        "COUNT",
+        "COUNT_DISTINCT",
+        "AVG",
+        "MIN",
+        "MAX",
+        null
+      ],
+      "description": "Aggregation operator to be applied over the target measure."
+    },
+    "dimension": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "product",
+        "customer",
+        "category",
+        "payment_method",
+        "customer_group",
+        "shift",
+        "staff",
+        "order",
+        null
+      ],
+      "description": "Grouping or lookup dimension for ranking and breakdowns."
+    },
+    "time_window": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "type"
+      ],
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": [
+            "TODAY",
+            "YESTERDAY",
+            "SPECIFIC_DATE",
+            "MONTH",
+            "QUARTER",
+            "YEAR_TO_DATE",
+            "TET_HOLIDAY",
+            "CUMULATIVE_AS_OF",
+            "CUSTOM_RANGE",
+            "NONE"
+          ],
+          "description": "Semantic temporal window derived from the question and anchor as_of_date."
+        },
+        "start_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date",
+          "description": "Resolved start date (YYYY-MM-DD)."
+        },
+        "end_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date",
+          "description": "Resolved end date (YYYY-MM-DD)."
+        },
+        "year": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "description": "Explicit calendar year mentioned in question."
+        },
+        "month": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1,
+          "maximum": 12,
+          "description": "Explicit calendar month (1-12)."
+        },
+        "quarter": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1,
+          "maximum": 4,
+          "description": "Explicit calendar quarter (1-4)."
+        },
+        "relative_days": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1,
+          "description": "Count of consecutive days ending on as_of_date."
+        },
+        "calendar_ref": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "calendar.csv",
+            null
+          ],
+          "description": "Authoritative lunar calendar reference file required for TET_HOLIDAY semantics (Rulebook Line 36)."
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "TODAY"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "start_date",
+              "end_date"
+            ],
+            "properties": {
+              "start_date": {
+                "type": "string"
+              },
+              "end_date": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "YESTERDAY"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "start_date",
+              "end_date"
+            ],
+            "properties": {
+              "start_date": {
+                "type": "string"
+              },
+              "end_date": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "SPECIFIC_DATE"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "start_date",
+              "end_date"
+            ],
+            "properties": {
+              "start_date": {
+                "type": "string"
+              },
+              "end_date": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "MONTH"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "year",
+              "month",
+              "start_date",
+              "end_date"
+            ],
+            "properties": {
+              "year": {
+                "type": "integer"
+              },
+              "month": {
+                "type": "integer"
+              },
+              "start_date": {
+                "type": "string"
+              },
+              "end_date": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "CUSTOM_RANGE"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "start_date",
+              "end_date"
+            ],
+            "properties": {
+              "start_date": {
+                "type": "string"
+              },
+              "end_date": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "CUMULATIVE_AS_OF"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "end_date"
+            ],
+            "properties": {
+              "start_date": {
+                "type": "null"
+              },
+              "end_date": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "type": {
+                "const": "TET_HOLIDAY"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "year",
+              "calendar_ref"
+            ],
+            "properties": {
+              "year": {
+                "type": "integer"
+              },
+              "calendar_ref": {
+                "const": "calendar.csv"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "comparison": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "additionalProperties": false,
+      "required": [
+        "type",
+        "baseline_period"
+      ],
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": [
+            "PERCENT_GROWTH",
+            "ABSOLUTE_DIFF"
+          ],
+          "description": "Comparison calculation mode (Rulebook Lines 20-21)."
+        },
+        "baseline_period": {
+          "type": "string",
+          "enum": [
+            "PREVIOUS_PERIOD",
+            "PREVIOUS_MONTH",
+            "SAME_DAYS_PREVIOUS_MONTH",
+            "BEFORE_TET",
+            "AFTER_TET",
+            "MORNING_SHIFT",
+            "AFTERNOON_SHIFT"
+          ],
+          "description": "Baseline reference period for comparison according to Rulebook Section 2."
+        },
+        "current_period_override": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "shift": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "enum": [
+                "MORNING",
+                "AFTERNOON",
+                null
+              ]
+            },
+            "description": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "filters": {
+      "type": "array",
+      "description": "List of explicit filtering conditions expressed in the question.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "field",
+          "operator",
+          "value"
+        ],
+        "properties": {
+          "field": {
+            "type": "string",
+            "enum": [
+              "order_id",
+              "order_date",
+              "order_status",
+              "payment_method",
+              "note",
+              "product_id",
+              "product_name",
+              "category",
+              "unit",
+              "customer_id",
+              "customer_name",
+              "customer_group",
+              "customer_phone",
+              "staff_id",
+              "staff_name",
+              "supplier_name",
+              "expiry_date",
+              "prescription_required",
+              "delivery_date",
+              "channel"
+            ],
+            "description": "Controlled canonical field identifier grounded in Rulebook and verified schemas."
+          },
+          "operator": {
+            "type": "string",
+            "enum": [
+              "EQUALS",
+              "NOT_EQUALS",
+              "IN",
+              "NOT_IN",
+              "LIKE",
+              "GREATER_THAN",
+              "LESS_THAN",
+              "GREATER_EQUAL",
+              "LESS_EQUAL",
+              "IS_NULL",
+              "IS_NOT_NULL"
+            ]
+          },
+          "value": {
+            "type": [
+              "string",
+              "number",
+              "boolean",
+              "array",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "ranking": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "additionalProperties": false,
+      "required": [
+        "criteria",
+        "limit"
+      ],
+      "properties": {
+        "criteria": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 3,
+          "description": "Ordered multi-criteria sort hierarchy adhering to Rulebook Lines 169-170 tie-breaking.",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "field",
+              "direction"
+            ],
+            "properties": {
+              "field": {
+                "type": "string",
+                "enum": [
+                  "METRIC",
+                  "CODE",
+                  "NAME",
+                  "EXPIRY_DATE"
+                ]
+              },
+              "direction": {
+                "type": "string",
+                "enum": [
+                  "ASC",
+                  "DESC"
+                ]
+              }
+            }
+          }
+        },
+        "limit": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    },
+    "detail_attribute": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "order_date",
+        "order_status",
+        "payment_method",
+        "note",
+        "product_id",
+        "product_name",
+        "category",
+        "unit",
+        "customer_id",
+        "customer_name",
+        "customer_group",
+        "customer_phone",
+        "staff_id",
+        "staff_name",
+        "supplier_name",
+        "expiry_date",
+        "prescription_required",
+        "delivery_date",
+        "channel",
+        null
+      ],
+      "description": "Specific attribute to retrieve for DETAIL_LOOKUP intent from controlled identifier catalog."
+    },
+    "unanswerable_context": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "additionalProperties": false,
+      "required": [
+        "reason_category"
+      ],
+      "properties": {
+        "reason_category": {
+          "type": "string",
+          "enum": [
+            "FUTURE_DATE_BEYOND_DATA",
+            "MISSING_REQUIRED_ATTRIBUTE",
+            "ENTITY_NOT_FOUND_IN_DATA",
+            "AMBIGUOUS_UNRESOLVABLE_TERM",
+            "OUT_OF_BUSINESS_SCOPE"
+          ]
+        },
+        "detail": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "clarification_state": {
+      "type": "string",
+      "enum": [
+        "NONE",
+        "NEEDS_CLARIFICATION",
+        "UNRESOLVED_AMBIGUITY"
+      ],
+      "default": "NONE"
+    },
+    "plan_metadata": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "confidence_score": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0.0,
+          "maximum": 1.0
+        },
+        "assumptions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "intent": {
+            "const": "GROUP_BY_RANKING"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "metric",
+          "dimension",
+          "ranking"
+        ],
+        "properties": {
+          "metric": {
+            "type": "string"
+          },
+          "dimension": {
+            "type": "string"
+          },
+          "ranking": {
+            "type": "object"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "intent": {
+            "const": "PERIOD_COMPARISON"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "metric",
+          "comparison"
+        ],
+        "properties": {
+          "metric": {
+            "type": "string"
+          },
+          "comparison": {
+            "type": "object"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "intent": {
+            "const": "CUMULATIVE_STATUS"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "metric",
+          "time_window"
+        ],
+        "properties": {
+          "metric": {
+            "type": "string"
+          },
+          "time_window": {
+            "properties": {
+              "type": {
+                "const": "CUMULATIVE_AS_OF"
+              },
+              "end_date": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "type",
+              "end_date"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "intent": {
+            "const": "UNANSWERABLE"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "target_type",
+          "unanswerable_context",
+          "clarification_state"
+        ],
+        "properties": {
+          "target_type": {
+            "const": "unanswerable"
+          },
+          "unanswerable_context": {
+            "type": "object"
+          },
+          "clarification_state": {
+            "const": "NONE"
+          },
+          "metric": {
+            "type": "null"
+          },
+          "ranking": {
+            "type": "null"
+          },
+          "comparison": {
+            "type": "null"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "intent": {
+            "const": "METRIC_AGGREGATE"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "metric"
+        ],
+        "properties": {
+          "metric": {
+            "type": "string"
+          },
+          "dimension": {
+            "type": "null"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "intent": {
+            "const": "GROUP_BY_BREAKDOWN"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "metric",
+          "dimension"
+        ],
+        "properties": {
+          "metric": {
+            "type": "string"
+          },
+          "dimension": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "intent": {
+            "const": "DETAIL_LOOKUP"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "detail_attribute",
+          "filters"
+        ],
+        "properties": {
+          "detail_attribute": {
+            "type": "string"
+          },
+          "filters": {
+            "type": "array",
+            "minItems": 1
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "clarification_state": {
+            "enum": [
+              "NEEDS_CLARIFICATION",
+              "UNRESOLVED_AMBIGUITY"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "intent": {
+            "not": {
+              "const": "UNANSWERABLE"
+            }
+          },
+          "target_type": {
+            "not": {
+              "const": "unanswerable"
+            }
+          },
+          "unanswerable_context": {
+            "type": "null"
+          }
+        }
+      }
+    }
+  ]
+}

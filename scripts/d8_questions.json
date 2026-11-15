@@ -1,0 +1,596 @@
+[
+  {
+    "id": "q_01ba91ff94c6",
+    "business_id": "dev_008",
+    "question": "Tuần rồi 5 món bán chạy nhất là những món nàoo?",
+    "as_of_date": "2025-11-10"
+  },
+  {
+    "id": "q_06de4545fe25",
+    "business_id": "dev_008",
+    "question": "T1/2026 có bao nhiêu mặt hàng có mặt trong ít nhất 187 đơn vậy?",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_0bee4ad8f965",
+    "business_id": "dev_008",
+    "question": "Tuần trước bình quân một đơn có doanh thu bao nhiêu ha?",
+    "as_of_date": "2025-06-24"
+  },
+  {
+    "id": "q_0c0a1a780164",
+    "business_id": "dev_008",
+    "question": "Thang nay don tra bang vi dien tu duoc bao nhieu dthu?",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_0e72ff8aa98e",
+    "business_id": "dev_008",
+    "question": "05/2026 có bao nhiêu đơn doanh thu từ 1.100.000 đồng trở lên vậy?",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_0ef1608808dd",
+    "business_id": "dev_008",
+    "question": "Th3/2026 quan chi nhap hang bao nhieu tien?",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_121c6959016d",
+    "business_id": "dev_008",
+    "question": "thang 4/2026 bn ngay wan mik ban dc tu 40tr tro len z nha e",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_129b29f14e89",
+    "business_id": "dev_008",
+    "question": "Tháng 6/2025 quán đánh hàng về hết bao nhiêu tiền?",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_15711c61bb0d",
+    "business_id": "dev_008",
+    "question": "Quán mình bạn nhân viên nào phục vụ khách thân thiện nhất nhỉ?",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_15a8893ff6f9",
+    "business_id": "dev_008",
+    "question": "Tuần trước quán bán được mấy đĩa vậy?",
+    "as_of_date": "2025-06-20"
+  },
+  {
+    "id": "q_16ec75d6c8a4",
+    "business_id": "dev_008",
+    "question": "Từ đầu năm ni đến hết hôm nay, quán có tổng cộng bao nhiêu đơn?",
+    "as_of_date": "2026-06-01"
+  },
+  {
+    "id": "q_180163673aaa",
+    "business_id": "dev_008",
+    "question": "trog th11/2025 nv nào bán đc dthu cao nhứt nhỉ",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_1a35be96a5bd",
+    "business_id": "dev_008",
+    "question": "Tuan nay quan ban dc bnhiu dia?",
+    "as_of_date": "2025-08-24"
+  },
+  {
+    "id": "q_1e1b499d3c87",
+    "business_id": "dev_008",
+    "question": "T7/2025 tong dthu cua quan duoc bnhiu?",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_21b93db251ef",
+    "business_id": "dev_008",
+    "question": "30 ngay gan nhat quan co bao nhieu don?",
+    "as_of_date": "2025-02-24"
+  },
+  {
+    "id": "q_2302c71da33e",
+    "business_id": "dev_008",
+    "question": "bé ơi th10/2025 nhóm cơm mì cháo chiếm bnhiu % tổng dthu kả wán mik, thanks e",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_26212108a6e6",
+    "business_id": "dev_008",
+    "question": "Tháng này dá trị trung bình 1 đơn của khách nhóm thân thiết là bnhiu?",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_2bd15109007c",
+    "business_id": "dev_008",
+    "question": "30 ngày gần nhất quán bán đc tổng bnhiu lon vậy?",
+    "as_of_date": "2026-02-17"
+  },
+  {
+    "id": "q_2db4f43d56bd",
+    "business_id": "dev_008",
+    "question": "Doanh thu thang nay tinh den hom nay so voi cung ky thang truoc thi tang giam bao nhieu %?",
+    "as_of_date": "2025-03-17"
+  },
+  {
+    "id": "q_37305e6af527",
+    "business_id": "dev_008",
+    "question": "Tong tien ban hang tuan truoc?",
+    "as_of_date": "2025-08-20"
+  },
+  {
+    "id": "q_3de82903c4c6",
+    "business_id": "dev_008",
+    "question": "Nam nay tu ngay 1/1 toi het hom nay dthu duoc bnhiu roi?",
+    "as_of_date": "2025-02-23"
+  },
+  {
+    "id": "q_3e9418af3a85",
+    "business_id": "dev_008",
+    "question": "Dthu của tiệm trong 7 ngày gần nhất được bnhiu vậy?",
+    "as_of_date": "2025-04-23"
+  },
+  {
+    "id": "q_416be8994e14",
+    "business_id": "dev_008",
+    "question": "T3/2025 co bao nhieu ngay doanh thu dat tu 34.000.000 dong tro len?",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_429155557e11",
+    "business_id": "dev_008",
+    "question": "Tiền bán 6/2026 so tháng liền trước thay đổi mấy phần trawm?",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_48cbee311a9e",
+    "business_id": "dev_008",
+    "question": "Cho em hỏi doanh thu từ mùng 1 tháng này đến hết hôm nay so với cùng kỳ tháng trước tăng hay giảm bao nhiêu phần trăm ạ?",
+    "as_of_date": "2026-02-25"
+  },
+  {
+    "id": "q_4cdc20a8b400",
+    "business_id": "dev_008",
+    "question": "Tỉ lệ huỷ đơn th3/2025 mấy phần trăm vậy?",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_4df5a9b089cd",
+    "business_id": "dev_008",
+    "question": "Tu dau nam toi hom nay quan co tat ca bao nhieu don?",
+    "as_of_date": "2025-04-27"
+  },
+  {
+    "id": "q_4df64734eb4d",
+    "business_id": "dev_008",
+    "question": "Th1/2025 bao nhieu don co dthu tu 410.000 dong tro lne?",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_5160c511711f",
+    "business_id": "dev_008",
+    "question": "Tiền bán Đậu phụ rán giòn tháng 10/2025 là bao nhiêu?",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_5217c0d650c8",
+    "business_id": "dev_008",
+    "question": "Trong thang 4/25 hom nao quan ban dc nhieu tien nhat z?",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_522627a83f38",
+    "business_id": "dev_008",
+    "question": "Doanh thu th 12/25, th 1/26, th 2/26 mỗi tháng bao nhiêu, ghi theo thứ tự đó nha?",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_56ffb6b638d7",
+    "business_id": "dev_008",
+    "question": "Má lợn nướng nước mắm đổi giá từ 99.000đ lên 104.000đ vào ngày 15/04/2026. 30 ngày kể từ ngày đó bán được nhiều hay ít hơn 30 ngày liền trước bao nhiêu %, tính theo đĩa?",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_5816b4178500",
+    "business_id": "dev_008",
+    "question": "Th1/2026 dthu so với th1/2025 lên hay xuống bao nhiêu % thế?",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_58215441e762",
+    "business_id": "dev_008",
+    "question": "Doanh thu thang 5/2026 dem so voi thang 5 nam ngoai thi thay doi bao nhieu phan tram?",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_5971d8343cc7",
+    "business_id": "dev_008",
+    "question": "Tháng 9/2025 Cháo ngao bán được mấy nồi?",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_5a5a452f87d4",
+    "business_id": "dev_008",
+    "question": "5/2025 dthu ca chieu chenh ca sang may %?",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_5ab41aca6861",
+    "business_id": "dev_008",
+    "question": "Trong th3/2026, mấy % khách hàng mua từ 9 đơn trở lên vậy?",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_5b4680c1ccf2",
+    "business_id": "dev_008",
+    "question": "Tuan nay ban chay nhat la mat hang nao?",
+    "as_of_date": "2026-06-14"
+  },
+  {
+    "id": "q_5df03c21af61",
+    "business_id": "dev_008",
+    "question": "Số đh ca chiều th4/2025 nhiều hay ít hơn ca sáng mấy %?",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_5f4f4f35f9fb",
+    "business_id": "dev_008",
+    "question": "Th3 trung bình mỗi đơn được bao nhiêu doanh thu?",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_5f750197dcc0",
+    "business_id": "dev_008",
+    "question": "Cho mình hỏi tháng này khách nhóm thân thiết đóng góp bao nhiêu phần trăm trên tổng doanh thu của quán?",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_65162e8741f6",
+    "business_id": "dev_008",
+    "question": "chị ơi, bữa 14/11/2025 mik tăng giá bo luc lac khoai tay tu 119k len 125k á, mún bít 7 ngay tu bua do so vs 7 ngay trc do bán nhìu hay ít hơn mí %",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_67412073e116",
+    "business_id": "dev_008",
+    "question": "Tính đến hết ngày 22/07/2026, 5 khách nào đang nợ nhiều nhất, mỗi người còn nợ bao nhiêu?",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_693e2a329c10",
+    "business_id": "dev_008",
+    "question": "Top 5 khach chi nhieu tien nhat tuan roi la ai vay?",
+    "as_of_date": "2025-07-29"
+  },
+  {
+    "id": "q_6ad74d9cb245",
+    "business_id": "dev_008",
+    "question": "Dthu binh quan mot dh tuan truoc bao nhieu tien?",
+    "as_of_date": "2025-05-20"
+  },
+  {
+    "id": "q_6bf3b5bc42fc",
+    "business_id": "dev_008",
+    "question": "Th5 đếm giùm có mấy khách mua từ 9 đơn trở lên?",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_6bf3c6b59786",
+    "business_id": "dev_008",
+    "question": "Thang 1 nam 2026 don ban tai quay chiem may % tong dthu?",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_7260611e1637",
+    "business_id": "dev_008",
+    "question": "Thangs nay NV001 ban duoc bao nhieeu tien roi?",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_73aa64c2c7cf",
+    "business_id": "dev_008",
+    "question": "Thang 7/2025 dem giup so ngay dthu tu 38.000.000 dong tro len?",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_78b932b4a560",
+    "business_id": "dev_008",
+    "question": "Hết ngày 22/07/2026, hàng còn dư trong kho của quán tính theo giá vốn là bao nhiêu tiền?",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_7e5199bfe720",
+    "business_id": "dev_008",
+    "question": "Thang nay nhap hagn het bnhiu tien roi?",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_7e7b3dc1de86",
+    "business_id": "dev_008",
+    "question": "6/2025 dthu don tai quay bao nhieu, don qua dien thoai bao nhieu?",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_856d8521b9ea",
+    "business_id": "dev_008",
+    "question": "Dau nam den hnay tong so dh bnhiu?",
+    "as_of_date": "2026-05-16"
+  },
+  {
+    "id": "q_86dd535ae674",
+    "business_id": "dev_008",
+    "question": "T10/2025 số đơn ca chiều chênh so với ca sáng mấy phần trăm vậy?",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_8a85aa9be5ef",
+    "business_id": "dev_008",
+    "question": "Đến hết ngày 22/07/2026, nợ còn lại chia theo tuổi nợ: nhóm 0–7 ngày, 8–15 ngày, trên 15 ngày mỗi nhóm bao nhiêu?",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_8d52a75f3314",
+    "business_id": "dev_008",
+    "question": "Tháng 1/2026 khách nào mua nhiều lần nhất nhỉ, đếm theo xố đơn ấy?",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_8db445924873",
+    "business_id": "dev_008",
+    "question": "T11/2025 bn khach mua tu 8 don tro len?",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_95aa9007198f",
+    "business_id": "dev_008",
+    "question": "Tháng 10/2025, trong các khách hàng, ai khó tính nhất?",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_9649687d5e8b",
+    "business_id": "dev_008",
+    "question": "Dthu tháng 3, tháng 4, tháng 5 năm 2025 lần lượt bnhiu?",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_9aa0981148ef",
+    "business_id": "dev_008",
+    "question": "1/26 ca sang doanh thu duoc bao nhieu?",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_9b5bf8a560a1",
+    "business_id": "dev_008",
+    "question": "Dthu 30 ngày gần nhât được nhiêu vậy?",
+    "as_of_date": "2025-07-04"
+  },
+  {
+    "id": "q_a6e86ecce3f6",
+    "business_id": "dev_008",
+    "question": "05/2026 nhan vien NV005 ban dc bnhiu tien?",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_a904adc2606a",
+    "business_id": "dev_008",
+    "question": "Th2/2026 trong số khách có mua, mấy % mua từ 5 đơn trở lên vậy?",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_b0bffe2031c5",
+    "business_id": "dev_008",
+    "question": "Th 9/25 khách mô mua nhiều đơn nhất rứa?",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_b38db1ef2bcc",
+    "business_id": "dev_008",
+    "question": "Trong quý 3/2025, ai là khách hay đổi ý nhất của cửa hàng?",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_b696d918fcc6",
+    "business_id": "dev_008",
+    "question": "Nhóm chiên xào 11/25 bán được bao nhiêu tiền vậy?",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_baa735ba5e5f",
+    "business_id": "dev_008",
+    "question": "6-2025 khách trả món vì món bị lỗi nhiều hơn hay vì gọi nhầm nhiều hơn hả?",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_bdbe8ca608ce",
+    "business_id": "dev_008",
+    "question": "Thang nao dthu cao nhat trong 3 thang 2/2026, 3/2026, 4/2026 ha?",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_be4ad5df428d",
+    "business_id": "dev_008",
+    "question": "Tính từ 1/1 tới hết hôm nay, năm nay quán bán được bao nhiêu tiền ha?",
+    "as_of_date": "2025-04-10"
+  },
+  {
+    "id": "q_beed6d8924db",
+    "business_id": "dev_008",
+    "question": "Tiền bán hàng của nhân viên mã NV002 trong tháng 8 năm 2025 là bao nhiêu vậy?",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_bfecad2e9a15",
+    "business_id": "dev_008",
+    "question": "Tháng 5/2025 có mấy mặt hàng được gọi chong ít nhất 172 đơn?",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_c16ed84d6481",
+    "business_id": "dev_008",
+    "question": "Trong số khách có mua T7/2025, bao nhiêu phần trăm mua từ 6 đơn trở lên?",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_c6940f281136",
+    "business_id": "dev_008",
+    "question": "Dthu T7/2025 cao hơn T6/2025, rồi T8/2025 lại cao hơn T7/2025, đúng vậy không?",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_c76ae61c6092",
+    "business_id": "dev_008",
+    "question": "Tong so dh trong 30 ngay gan nhat la bnhiu?",
+    "as_of_date": "2025-05-30"
+  },
+  {
+    "id": "q_ca2c1d05618a",
+    "business_id": "dev_008",
+    "question": "Thang nay bao nhieu % don bi huy vay?",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_caf3b2f243d4",
+    "business_id": "dev_008",
+    "question": "Trong 3 tháng từ th4/2026 đến th6/2026, tháng nào bán được nhiều tiền nhất nhỉ?",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_cb02efab0f93",
+    "business_id": "dev_008",
+    "question": "5/2025 tinh trung binh 1 don doanh thu bao nhieu z?",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_cd0cfcf59c38",
+    "business_id": "dev_008",
+    "question": "Nhờ bạn tính dúp doanh thu bình quân chên mỗi đơn của tháng 9/2025.",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_cdd8eec83c7a",
+    "business_id": "dev_008",
+    "question": "Tuan truoc dthu ca chieu hon ca sang bnhiu % nhi?",
+    "as_of_date": "2025-09-29"
+  },
+  {
+    "id": "q_d2f89e3c815d",
+    "business_id": "dev_008",
+    "question": "Th5/2026 nhom bia dong gop bnhiu % dthu?",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_d3ef941d6105",
+    "business_id": "dev_008",
+    "question": "So voi thang truoc, th2/2025 doanh thu hon hay kem bao nhieu %?",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_db00aee1a23d",
+    "business_id": "dev_008",
+    "question": "Đến hết ngày 22/07/2026, số khách còn công nợ với cửa hàng là bao nhiêu?",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_dd874c3e9e03",
+    "business_id": "dev_008",
+    "question": "Tuan truoc dthu binh quan tren 1 dh la bnhiu z?",
+    "as_of_date": "2025-12-09"
+  },
+  {
+    "id": "q_de54a69c7dce",
+    "business_id": "dev_008",
+    "question": "10/2025 có mấy khách mua từ 8 đơn trở lên vậy?",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_e096ce51b13d",
+    "business_id": "dev_008",
+    "question": "Từ đầu tháng này tới hết hôm nay, doanh thu của quán hơn hay kém cùng kỳ tháng rồi mấy phần trăm?",
+    "as_of_date": "2025-04-16"
+  },
+  {
+    "id": "q_e18836a94216",
+    "business_id": "dev_008",
+    "question": "4-2025 có mấy mặt hangf được mua ở từ 157 đơn khác nhau trở lên?",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_ea97617772d0",
+    "business_id": "dev_008",
+    "question": "Th4/2026 so voi thang lien truoc, doanh thu tang giam bao nhieu %?",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_ec17ef854d8a",
+    "business_id": "dev_008",
+    "question": "Khach nhom than thiet 3/26 mua tong cong bnhiu tien hang?",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_f15ae79ed4ba",
+    "business_id": "dev_008",
+    "question": "Ti le huy don th8/2025 bnhiu %?",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_f16bd70756d1",
+    "business_id": "dev_008",
+    "question": "Năm nay từ đầu năm tới hết hnay tiệm có dthu bnhiu nhỉ?",
+    "as_of_date": "2025-09-03"
+  },
+  {
+    "id": "q_f53d89a0743e",
+    "business_id": "dev_008",
+    "question": "Doanh thu tháng 9/25 đuowc nhiêu vậy?",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_f56bee880344",
+    "business_id": "dev_008",
+    "question": "Ca th8/2025 quan ban duoc tong cong bao nhieu tien vay?",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_f971c5fb2353",
+    "business_id": "dev_008",
+    "question": "Mực rán nước mắm lên giá 146.000đ ngày 29/05/2025, số đĩa bán trong 14 ngày kể từ 29/05/2025 cao hay thấp hơn 14 ngày liền trước bao nhiêu %?",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_f9a0fa4ed236",
+    "business_id": "dev_008",
+    "question": "Đến hết ngày 22/07/2026, các khoản nợ có tuổi quá 10 ngày còn bao nhiêu tiền?",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_f9c2f8a2a73e",
+    "business_id": "dev_008",
+    "question": "Tháng 10/2025 bán Canh chua cá tràu được bao nhiêu tiền?",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_fa29edc5f8ab",
+    "business_id": "dev_008",
+    "question": "Trong th10/2025 hôm nào bán được nhiều tiền nhứt vậy?",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_fb4bf09137a7",
+    "business_id": "dev_008",
+    "question": "dthu th9/2025 wa th10/2025 rui th11/2025 co tang lien tuc khoong??",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_fbf739189e42",
+    "business_id": "dev_008",
+    "question": "Tính đến hết ngày 22/07/2026, khách hàng còn nợ cửa hàng tổng cộng bao nhiêu tiền?",
+    "as_of_date": "2026-07-22"
+  },
+  {
+    "id": "q_ffc8757f6b7d",
+    "business_id": "dev_008",
+    "question": "Th7/2025 dem giup minh so don co dthu tu 1.000.000 dong tro len.",
+    "as_of_date": "2026-07-22"
+  }
+]

@@ -1,0 +1,19 @@
+FROM datamate-gated-v4b:latest
+
+COPY engine_v5/dm /app/engine_v5/dm
+COPY qwen_pipeline/predict_hybrid.py /app/qwen_pipeline/predict_hybrid.py
+COPY qwen_pipeline/prepare.py /app/qwen_pipeline/prepare.py
+COPY qwen_pipeline/train_rulebook.md /app/qwen_pipeline/train_rulebook.md
+COPY qwen_pipeline/predict.sh /app/qwen_pipeline/predict.sh
+COPY qwen_pipeline/predict_v6.sh /app/qwen_pipeline/predict_v6.sh
+COPY qwen_pipeline/predict_v7.sh /app/qwen_pipeline/predict_v7.sh
+COPY qwen_pipeline/predict_v8.sh /app/qwen_pipeline/predict_v8.sh
+COPY qwen_pipeline/predict_v9.sh /app/qwen_pipeline/predict_v9.sh
+COPY qwen_pipeline/predict_v10.sh /app/qwen_pipeline/predict_v10.sh
+COPY qwen_pipeline/predict_v11.sh /app/qwen_pipeline/predict_v11.sh
+COPY qwen_pipeline/predict_v12.sh /app/qwen_pipeline/predict_v12.sh
+COPY qwen_pipeline/predict_v13.sh /app/qwen_pipeline/predict_v13.sh
+COPY qwen_pipeline/predict_v14.sh /app/qwen_pipeline/predict_v14.sh
+
+RUN chmod +x /app/qwen_pipeline/*.sh
+ENTRYPOINT ["/app/qwen_pipeline/predict_v13.sh"]

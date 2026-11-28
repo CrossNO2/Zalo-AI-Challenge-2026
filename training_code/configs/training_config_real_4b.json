@@ -1,0 +1,61 @@
+{
+  "base_model": {
+    "name": "Qwen/Qwen3.5-4B",
+    "local_path": "/code/models/Qwen3.5-4B",
+    "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+    "license": "Apache-2.0",
+    "release_date": "2026-03-02",
+    "base_parameters": 4660000000
+  },
+  "quantization": {
+    "load_in_4bit": true,
+    "bnb_4bit_quant_type": "nf4",
+    "bnb_4bit_use_double_quant": true,
+    "bnb_4bit_compute_dtype": "float16",
+    "bnb_4bit_quant_storage": "uint8"
+  },
+  "lora": {
+    "peft_type": "LORA",
+    "r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "bias": "none",
+    "task_type": "CAUSAL_LM",
+    "trainable_parameters": 32465000,
+    "target_modules": [
+      "in_proj_qkv",
+      "in_proj_z",
+      "in_proj_b",
+      "in_proj_a",
+      "out_proj",
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ]
+  },
+  "training": {
+    "max_length": 384,
+    "enable_thinking": false,
+    "num_train_epochs": 3,
+    "per_device_train_batch_size": 1,
+    "per_device_eval_batch_size": 1,
+    "gradient_accumulation_steps": 8,
+    "learning_rate": 0.0002,
+    "lr_scheduler_type": "cosine",
+    "total_steps": 54,
+    "train_runtime_seconds": 890.52,
+    "hardware": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+    "seed": 42
+  },
+  "data": {
+    "train_sft_samples": 142,
+    "holdout_val_samples": 49,
+    "holdout_questions_total": 710,
+    "holdout_stores": ["biz_103", "biz_104", "biz_115", "biz_120", "biz_124", "biz_128"],
+    "store_overlap": 0
+  }
+}

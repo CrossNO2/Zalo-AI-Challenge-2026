@@ -1,0 +1,639 @@
+{
+  "milestone": "Fine-Tuning Real Qwen3.5-4B",
+  "timestamp": "2026-11-13 13:51:37",
+  "status": "COMPLETED",
+  "hardware": {
+    "gpu_name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+    "total_physical_vram_gb": 6.0
+  },
+  "training_metrics": {
+    "total_steps": 54,
+    "train_runtime_seconds": 890.52,
+    "peak_vram_allocated_gb": 4.32,
+    "peak_vram_reserved_gb": 7.3,
+    "train_loss": 0.14128812657630382
+  },
+  "adapter_artifacts": {
+    "output_directory": "D:\\Github\\Zalo AI Challenge\\experiments\\overnight_autonomous_qlora\\checkpoints\\adapter_real_4b",
+    "files": [
+      {
+        "name": "adapter_config.json",
+        "path": "D:\\Github\\Zalo AI Challenge\\experiments\\overnight_autonomous_qlora\\checkpoints\\adapter_real_4b\\adapter_config.json",
+        "size_bytes": 1346,
+        "sha256": "32726efe7efbe8c6efb91d5904f7b874ec52cbb5f24c63c5e19ef79d14913a79"
+      },
+      {
+        "name": "adapter_model.safetensors",
+        "path": "D:\\Github\\Zalo AI Challenge\\experiments\\overnight_autonomous_qlora\\checkpoints\\adapter_real_4b\\adapter_model.safetensors",
+        "size_bytes": 129927008,
+        "sha256": "883ad8e78f80038a494b5666f0a3ae48ab835be8c7623a8d6e6214482487365c"
+      },
+      {
+        "name": "chat_template.jinja",
+        "path": "D:\\Github\\Zalo AI Challenge\\experiments\\overnight_autonomous_qlora\\checkpoints\\adapter_real_4b\\chat_template.jinja",
+        "size_bytes": 7909,
+        "sha256": "a92e1dd97cb1cb175c9b70c0828e146bea4371c2643319b661b777e89811972e"
+      },
+      {
+        "name": "README.md",
+        "path": "D:\\Github\\Zalo AI Challenge\\experiments\\overnight_autonomous_qlora\\checkpoints\\adapter_real_4b\\README.md",
+        "size_bytes": 5244,
+        "sha256": "2176bc00a3382ed0c5c00083e5ecc542e36cb72c6bdd8b4e5f9732737afdc1ce"
+      },
+      {
+        "name": "tokenizer.json",
+        "path": "D:\\Github\\Zalo AI Challenge\\experiments\\overnight_autonomous_qlora\\checkpoints\\adapter_real_4b\\tokenizer.json",
+        "size_bytes": 19989437,
+        "sha256": "c0497c9f6b8ee8b2e0671d4b6adf81ae256605f5cba85da48585dadabc248711"
+      },
+      {
+        "name": "tokenizer_config.json",
+        "path": "D:\\Github\\Zalo AI Challenge\\experiments\\overnight_autonomous_qlora\\checkpoints\\adapter_real_4b\\tokenizer_config.json",
+        "size_bytes": 1513,
+        "sha256": "deb36df9b77a9783c4de8c675c288e14020b2451d11655212adaac52249572e3"
+      }
+    ]
+  },
+  "training_log_history": [
+    {
+      "step": 1,
+      "epoch": 0.0563,
+      "loss": 0.6623,
+      "eval_loss": null,
+      "learning_rate": 0.0,
+      "vram_allocated_gb": 3.042,
+      "vram_reserved_gb": 7.271,
+      "timestamp": 1794551824.9451072
+    },
+    {
+      "step": 2,
+      "epoch": 0.1127,
+      "loss": 0.6823,
+      "eval_loss": null,
+      "learning_rate": 0.0,
+      "vram_allocated_gb": 3.042,
+      "vram_reserved_gb": 7.271,
+      "timestamp": 1794551842.063421
+    },
+    {
+      "step": 3,
+      "epoch": 0.169,
+      "loss": 0.6573,
+      "eval_loss": null,
+      "learning_rate": 0.0,
+      "vram_allocated_gb": 3.042,
+      "vram_reserved_gb": 7.271,
+      "timestamp": 1794551858.5112443
+    },
+    {
+      "step": 4,
+      "epoch": 0.2254,
+      "loss": 0.6061,
+      "eval_loss": null,
+      "learning_rate": 0.0,
+      "vram_allocated_gb": 3.042,
+      "vram_reserved_gb": 7.271,
+      "timestamp": 1794551872.9105058
+    },
+    {
+      "step": 5,
+      "epoch": 0.2817,
+      "loss": 0.6911,
+      "eval_loss": null,
+      "learning_rate": 0.0,
+      "vram_allocated_gb": 3.042,
+      "vram_reserved_gb": 7.271,
+      "timestamp": 1794551887.504154
+    },
+    {
+      "step": 6,
+      "epoch": 0.338,
+      "loss": 0.6396,
+      "eval_loss": null,
+      "learning_rate": 0.0,
+      "vram_allocated_gb": 3.042,
+      "vram_reserved_gb": 7.271,
+      "timestamp": 1794551902.2844687
+    },
+    {
+      "step": 7,
+      "epoch": 0.3944,
+      "loss": 0.6182,
+      "eval_loss": null,
+      "learning_rate": 0.0,
+      "vram_allocated_gb": 3.069,
+      "vram_reserved_gb": 7.271,
+      "timestamp": 1794551916.9448318
+    },
+    {
+      "step": 8,
+      "epoch": 0.4507,
+      "loss": 0.6682,
+      "eval_loss": null,
+      "learning_rate": 6.666666666666667e-05,
+      "vram_allocated_gb": 3.069,
+      "vram_reserved_gb": 7.297,
+      "timestamp": 1794551934.1430938
+    },
+    {
+      "step": 9,
+      "epoch": 0.507,
+      "loss": 0.6138,
+      "eval_loss": null,
+      "learning_rate": 6.666666666666667e-05,
+      "vram_allocated_gb": 3.069,
+      "vram_reserved_gb": 7.299,
+      "timestamp": 1794551951.3464205
+    },
+    {
+      "step": 10,
+      "epoch": 0.5634,
+      "loss": 0.3663,
+      "eval_loss": null,
+      "learning_rate": 0.00013333333333333334,
+      "vram_allocated_gb": 3.069,
+      "vram_reserved_gb": 7.299,
+      "timestamp": 1794551967.4724038
+    },
+    {
+      "step": 11,
+      "epoch": 0.6197,
+      "loss": 0.2477,
+      "eval_loss": null,
+      "learning_rate": 0.0002,
+      "vram_allocated_gb": 3.069,
+      "vram_reserved_gb": 7.299,
+      "timestamp": 1794551982.3580778
+    },
+    {
+      "step": 12,
+      "epoch": 0.6761,
+      "loss": 0.196,
+      "eval_loss": null,
+      "learning_rate": 0.00019981033287370443,
+      "vram_allocated_gb": 3.069,
+      "vram_reserved_gb": 7.299,
+      "timestamp": 1794551997.8516343
+    },
+    {
+      "step": 13,
+      "epoch": 0.7324,
+      "loss": 0.143,
+      "eval_loss": null,
+      "learning_rate": 0.0001992420509671936,
+      "vram_allocated_gb": 3.069,
+      "vram_reserved_gb": 7.299,
+      "timestamp": 1794552014.1923027
+    },
+    {
+      "step": 14,
+      "epoch": 0.7887,
+      "loss": 0.041,
+      "eval_loss": null,
+      "learning_rate": 0.0001982973099683902,
+      "vram_allocated_gb": 3.069,
+      "vram_reserved_gb": 7.299,
+      "timestamp": 1794552029.9668422
+    },
+    {
+      "step": 15,
+      "epoch": 0.8451,
+      "loss": 0.0948,
+      "eval_loss": null,
+      "learning_rate": 0.00019697969360350098,
+      "vram_allocated_gb": 3.069,
+      "vram_reserved_gb": 7.299,
+      "timestamp": 1794552047.0217698
+    },
+    {
+      "step": 16,
+      "epoch": 0.9014,
+      "loss": 0.0331,
+      "eval_loss": null,
+      "learning_rate": 0.00019529420004271567,
+      "vram_allocated_gb": 3.069,
+      "vram_reserved_gb": 7.299,
+      "timestamp": 1794552064.833994
+    },
+    {
+      "step": 17,
+      "epoch": 0.9577,
+      "loss": 0.0236,
+      "eval_loss": null,
+      "learning_rate": 0.00019324722294043558,
+      "vram_allocated_gb": 3.069,
+      "vram_reserved_gb": 7.299,
+      "timestamp": 1794552080.12743
+    },
+    {
+      "step": 18,
+      "epoch": 1.0,
+      "loss": 0.02,
+      "eval_loss": null,
+      "learning_rate": 0.00019084652718195238,
+      "vram_allocated_gb": 3.069,
+      "vram_reserved_gb": 7.299,
+      "timestamp": 1794552091.7856824
+    },
+    {
+      "step": 18,
+      "epoch": 1.0,
+      "loss": null,
+      "eval_loss": 0.0455,
+      "learning_rate": null,
+      "vram_allocated_gb": 3.069,
+      "vram_reserved_gb": 7.299,
+      "timestamp": 1794552117.873078
+    },
+    {
+      "step": 19,
+      "epoch": 1.0563,
+      "loss": 0.0066,
+      "eval_loss": null,
+      "learning_rate": 0.00018810121942857845,
+      "vram_allocated_gb": 3.069,
+      "vram_reserved_gb": 7.299,
+      "timestamp": 1794552132.5724287
+    },
+    {
+      "step": 20,
+      "epoch": 1.1127,
+      "loss": 0.0513,
+      "eval_loss": null,
+      "learning_rate": 0.00018502171357296144,
+      "vram_allocated_gb": 3.069,
+      "vram_reserved_gb": 7.299,
+      "timestamp": 1794552148.4477339
+    },
+    {
+      "step": 21,
+      "epoch": 1.169,
+      "loss": 0.0593,
+      "eval_loss": null,
+      "learning_rate": 0.0001816196912356222,
+      "vram_allocated_gb": 3.069,
+      "vram_reserved_gb": 7.299,
+      "timestamp": 1794552164.0502646
+    },
+    {
+      "step": 22,
+      "epoch": 1.2254,
+      "loss": 0.0788,
+      "eval_loss": null,
+      "learning_rate": 0.00017790805745256704,
+      "vram_allocated_gb": 3.069,
+      "vram_reserved_gb": 7.299,
+      "timestamp": 1794552179.4633336
+    },
+    {
+      "step": 23,
+      "epoch": 1.2817,
+      "loss": 0.0574,
+      "eval_loss": null,
+      "learning_rate": 0.00017390089172206592,
+      "vram_allocated_gb": 3.069,
+      "vram_reserved_gb": 7.299,
+      "timestamp": 1794552195.473019
+    },
+    {
+      "step": 24,
+      "epoch": 1.338,
+      "loss": 0.0062,
+      "eval_loss": null,
+      "learning_rate": 0.0001696133945962927,
+      "vram_allocated_gb": 3.069,
+      "vram_reserved_gb": 7.299,
+      "timestamp": 1794552210.0850387
+    },
+    {
+      "step": 25,
+      "epoch": 1.3944,
+      "loss": 0.0378,
+      "eval_loss": null,
+      "learning_rate": 0.0001650618300204242,
+      "vram_allocated_gb": 3.069,
+      "vram_reserved_gb": 7.299,
+      "timestamp": 1794552226.0322063
+    },
+    {
+      "step": 26,
+      "epoch": 1.4507,
+      "loss": 0.0436,
+      "eval_loss": null,
+      "learning_rate": 0.00016026346363792567,
+      "vram_allocated_gb": 3.069,
+      "vram_reserved_gb": 7.299,
+      "timestamp": 1794552242.0531025
+    },
+    {
+      "step": 27,
+      "epoch": 1.507,
+      "loss": 0.0091,
+      "eval_loss": null,
+      "learning_rate": 0.0001552364972960506,
+      "vram_allocated_gb": 3.069,
+      "vram_reserved_gb": 7.299,
+      "timestamp": 1794552257.0094037
+    },
+    {
+      "step": 28,
+      "epoch": 1.5634,
+      "loss": 0.0611,
+      "eval_loss": null,
+      "learning_rate": 0.00015000000000000001,
+      "vram_allocated_gb": 3.069,
+      "vram_reserved_gb": 7.299,
+      "timestamp": 1794552271.1871412
+    },
+    {
+      "step": 29,
+      "epoch": 1.6197,
+      "loss": 0.0276,
+      "eval_loss": null,
+      "learning_rate": 0.00014457383557765386,
+      "vram_allocated_gb": 3.069,
+      "vram_reserved_gb": 7.299,
+      "timestamp": 1794552287.055454
+    },
+    {
+      "step": 30,
+      "epoch": 1.6761,
+      "loss": 0.0086,
+      "eval_loss": null,
+      "learning_rate": 0.00013897858732926793,
+      "vram_allocated_gb": 3.069,
+      "vram_reserved_gb": 7.299,
+      "timestamp": 1794552302.1044178
+    },
+    {
+      "step": 31,
+      "epoch": 1.7324,
+      "loss": 0.0087,
+      "eval_loss": null,
+      "learning_rate": 0.00013323547994796597,
+      "vram_allocated_gb": 3.069,
+      "vram_reserved_gb": 7.299,
+      "timestamp": 1794552316.1155944
+    },
+    {
+      "step": 32,
+      "epoch": 1.7887,
+      "loss": 0.013,
+      "eval_loss": null,
+      "learning_rate": 0.0001273662990072083,
+      "vram_allocated_gb": 3.069,
+      "vram_reserved_gb": 7.299,
+      "timestamp": 1794552330.5250428
+    },
+    {
+      "step": 33,
+      "epoch": 1.8451,
+      "loss": 0.0077,
+      "eval_loss": null,
+      "learning_rate": 0.00012139330832064974,
+      "vram_allocated_gb": 3.069,
+      "vram_reserved_gb": 7.299,
+      "timestamp": 1794552345.1718373
+    },
+    {
+      "step": 34,
+      "epoch": 1.9014,
+      "loss": 0.0122,
+      "eval_loss": null,
+      "learning_rate": 0.00011533916548786857,
+      "vram_allocated_gb": 3.069,
+      "vram_reserved_gb": 7.299,
+      "timestamp": 1794552359.9026933
+    },
+    {
+      "step": 35,
+      "epoch": 1.9577,
+      "loss": 0.0049,
+      "eval_loss": null,
+      "learning_rate": 0.00010922683594633021,
+      "vram_allocated_gb": 3.069,
+      "vram_reserved_gb": 7.299,
+      "timestamp": 1794552374.9596248
+    },
+    {
+      "step": 36,
+      "epoch": 2.0,
+      "loss": 0.0179,
+      "eval_loss": null,
+      "learning_rate": 0.00010307950585561706,
+      "vram_allocated_gb": 3.069,
+      "vram_reserved_gb": 7.299,
+      "timestamp": 1794552386.485736
+    },
+    {
+      "step": 36,
+      "epoch": 2.0,
+      "loss": null,
+      "eval_loss": 0.0332,
+      "learning_rate": null,
+      "vram_allocated_gb": 3.069,
+      "vram_reserved_gb": 7.299,
+      "timestamp": 1794552409.8204992
+    },
+    {
+      "step": 37,
+      "epoch": 2.0563,
+      "loss": 0.0008,
+      "eval_loss": null,
+      "learning_rate": 9.692049414438299e-05,
+      "vram_allocated_gb": 3.069,
+      "vram_reserved_gb": 7.299,
+      "timestamp": 1794552424.471386
+    },
+    {
+      "step": 38,
+      "epoch": 2.1127,
+      "loss": 0.0019,
+      "eval_loss": null,
+      "learning_rate": 9.077316405366981e-05,
+      "vram_allocated_gb": 3.069,
+      "vram_reserved_gb": 7.299,
+      "timestamp": 1794552439.192625
+    },
+    {
+      "step": 39,
+      "epoch": 2.169,
+      "loss": 0.0135,
+      "eval_loss": null,
+      "learning_rate": 8.466083451213144e-05,
+      "vram_allocated_gb": 3.069,
+      "vram_reserved_gb": 7.299,
+      "timestamp": 1794552454.234082
+    },
+    {
+      "step": 40,
+      "epoch": 2.2254,
+      "loss": 0.0062,
+      "eval_loss": null,
+      "learning_rate": 7.860669167935028e-05,
+      "vram_allocated_gb": 3.069,
+      "vram_reserved_gb": 7.299,
+      "timestamp": 1794552467.9235115
+    },
+    {
+      "step": 41,
+      "epoch": 2.2817,
+      "loss": 0.0046,
+      "eval_loss": null,
+      "learning_rate": 7.263370099279172e-05,
+      "vram_allocated_gb": 3.069,
+      "vram_reserved_gb": 7.299,
+      "timestamp": 1794552482.1309586
+    },
+    {
+      "step": 42,
+      "epoch": 2.338,
+      "loss": 0.0008,
+      "eval_loss": null,
+      "learning_rate": 6.676452005203406e-05,
+      "vram_allocated_gb": 3.069,
+      "vram_reserved_gb": 7.299,
+      "timestamp": 1794552497.1986222
+    },
+    {
+      "step": 43,
+      "epoch": 2.3944,
+      "loss": 0.0247,
+      "eval_loss": null,
+      "learning_rate": 6.102141267073207e-05,
+      "vram_allocated_gb": 3.069,
+      "vram_reserved_gb": 7.299,
+      "timestamp": 1794552512.943006
+    },
+    {
+      "step": 44,
+      "epoch": 2.4507,
+      "loss": 0.0025,
+      "eval_loss": null,
+      "learning_rate": 5.542616442234618e-05,
+      "vram_allocated_gb": 3.069,
+      "vram_reserved_gb": 7.299,
+      "timestamp": 1794552527.575157
+    },
+    {
+      "step": 45,
+      "epoch": 2.507,
+      "loss": 0.0124,
+      "eval_loss": null,
+      "learning_rate": 5.000000000000002e-05,
+      "vram_allocated_gb": 3.069,
+      "vram_reserved_gb": 7.299,
+      "timestamp": 1794552541.937443
+    },
+    {
+      "step": 46,
+      "epoch": 2.5634,
+      "loss": 0.0074,
+      "eval_loss": null,
+      "learning_rate": 4.476350270394942e-05,
+      "vram_allocated_gb": 3.069,
+      "vram_reserved_gb": 7.299,
+      "timestamp": 1794552555.8395128
+    },
+    {
+      "step": 47,
+      "epoch": 2.6197,
+      "loss": 0.0011,
+      "eval_loss": null,
+      "learning_rate": 3.973653636207437e-05,
+      "vram_allocated_gb": 3.069,
+      "vram_reserved_gb": 7.299,
+      "timestamp": 1794552571.1114516
+    },
+    {
+      "step": 48,
+      "epoch": 2.6761,
+      "loss": 0.0019,
+      "eval_loss": null,
+      "learning_rate": 3.493816997957582e-05,
+      "vram_allocated_gb": 3.069,
+      "vram_reserved_gb": 7.299,
+      "timestamp": 1794552586.4475203
+    },
+    {
+      "step": 49,
+      "epoch": 2.7324,
+      "loss": 0.0003,
+      "eval_loss": null,
+      "learning_rate": 3.0386605403707346e-05,
+      "vram_allocated_gb": 3.069,
+      "vram_reserved_gb": 7.299,
+      "timestamp": 1794552601.8415804
+    },
+    {
+      "step": 50,
+      "epoch": 2.7887,
+      "loss": 0.0147,
+      "eval_loss": null,
+      "learning_rate": 2.6099108277934103e-05,
+      "vram_allocated_gb": 3.069,
+      "vram_reserved_gb": 7.299,
+      "timestamp": 1794552617.8553758
+    },
+    {
+      "step": 51,
+      "epoch": 2.8451,
+      "loss": 0.0039,
+      "eval_loss": null,
+      "learning_rate": 2.2091942547432955e-05,
+      "vram_allocated_gb": 3.069,
+      "vram_reserved_gb": 7.299,
+      "timestamp": 1794552632.3554232
+    },
+    {
+      "step": 52,
+      "epoch": 2.9014,
+      "loss": 0.0027,
+      "eval_loss": null,
+      "learning_rate": 1.8380308764377842e-05,
+      "vram_allocated_gb": 3.069,
+      "vram_reserved_gb": 7.299,
+      "timestamp": 1794552646.0894837
+    },
+    {
+      "step": 53,
+      "epoch": 2.9577,
+      "loss": 0.0033,
+      "eval_loss": null,
+      "learning_rate": 1.4978286427038601e-05,
+      "vram_allocated_gb": 3.069,
+      "vram_reserved_gb": 7.299,
+      "timestamp": 1794552661.751062
+    },
+    {
+      "step": 54,
+      "epoch": 3.0,
+      "loss": 0.0107,
+      "eval_loss": null,
+      "learning_rate": 1.1898780571421552e-05,
+      "vram_allocated_gb": 3.069,
+      "vram_reserved_gb": 7.299,
+      "timestamp": 1794552673.0229607
+    },
+    {
+      "step": 54,
+      "epoch": 3.0,
+      "loss": null,
+      "eval_loss": 0.0334,
+      "learning_rate": null,
+      "vram_allocated_gb": 3.069,
+      "vram_reserved_gb": 7.299,
+      "timestamp": 1794552696.2272322
+    },
+    {
+      "step": 54,
+      "epoch": 3.0,
+      "loss": null,
+      "eval_loss": null,
+      "learning_rate": null,
+      "vram_allocated_gb": 3.069,
+      "vram_reserved_gb": 7.299,
+      "timestamp": 1794552696.2280743
+    }
+  ]
+}

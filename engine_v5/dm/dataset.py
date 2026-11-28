@@ -17,10 +17,10 @@ from .schema import profile_table, sheet_year
 import datetime as _dt
 from .text import fold, money, nq, pdate, EXCEL_EPOCH
 
-_CANCEL_RE = re.compile(r"\b(?:huy|huy don|don huy|cancel|canceled|cancelled)\b")
+_CANCEL_RE = re.compile(r"\b(?:huy|huy don|don huy|cancel|canceled|cancelled|khong giao duoc)\b")
 _RETURN_SUBS = (
     "tra hang", "hoan hang", "hoan tra", "return", "hang tra ve",
-    "khong giao duoc", "that bai", "that_bai", "khong thanh cong", "chua thanh cong",
+    "that bai", "that_bai", "khong thanh cong", "chua thanh cong",
     "khach tra hang", "mang tra", "doi tra",
 )
 _COMPLETED_SUBS = (
@@ -725,40 +725,6 @@ def _resolve_staff(raw_staff: str, staff_names: dict) -> str:
     return s
 
 
-def _collect_explicit_cancel_slices(main_tables, cols, summary_any) -> set[tuple[str, str, str]]:
-    """Return {(file, sheet, YYYY-MM)} slices that have at least one explicit cancel row."""
-    explicit_slices = set()
-    for t in main_tables:
-        idx = {k: _col_index(t, v) for k, v in cols.items()}
-        hdr_sig = tuple(str(h).strip() for h in t.header)
-        year = sheet_year(t.sheet)
-        last_d = None
-        has_status_col = idx.get("status") is not None
-        for raw in t.rows:
-            if _is_repeated_header(raw, hdr_sig) or _summary_row(raw, summary_any):
-                continue
-            dc = idx.get("date")
-            dcell = raw[dc] if dc is not None and dc < len(raw) else ""
-            if dcell is not None and str(dcell).strip():
-                d, _, _ = parse_datetime_cell(dcell, default_year=year)
-                if d:
-                    last_d = d
-            else:
-                d = last_d
-            ym = f"{d.year:04d}-{d.month:02d}" if d else ""
-            sc = idx.get("status")
-            raw_st = str(raw[sc]).strip() if sc is not None and sc < len(raw) and raw[sc] is not None else ""
-            st = status_kind(raw_st)
-            if st == "unknown" and (not has_status_col or not raw_st):
-                nc = idx.get("note")
-                nval = str(raw[nc]).strip() if nc is not None and nc < len(raw) and raw[nc] is not None else ""
-                if _resolve_note_status(nval) == "cancel":
-                    st = "cancel"
-            if st == "cancel":
-                explicit_slices.add((t.file, t.sheet, ym))
-    return explicit_slices
-
-
 def build_dataset(store_dir: Path, store: str, contract=None, tables=None, unit_conversions=None) -> Dataset:
     if contract is None:
         raise ValueError(f"contract is required for {store}")
@@ -798,7 +764,6 @@ def build_dataset(store_dir: Path, store: str, contract=None, tables=None, unit_
 
     uc_rows = unit_conversions if unit_conversions is not None else extract_unit_conversions_rows(tables, store_dir=store_dir)
     uc_map = {(ni, nu): (float(fac), bu or "") for ni, nu, fac, bu in uc_rows if ni and nu and fac}
-    explicit_cancel_slices = _collect_explicit_cancel_slices(main_tables, c, summary_any)
 
     lines: list[Line] = []
     orders: OrderedDict[str, Order] = OrderedDict()
@@ -1056,9 +1021,6 @@ def build_dataset(store_dir: Path, store: str, contract=None, tables=None, unit_
             raw_st_val = str(cell("status")).strip()
             note_val = str(cell("note")).strip()
             st = status_kind(raw_st_val)
-            if "khong giao duoc" in fold(raw_st_val):
-                ym = f"{d.year:04d}-{d.month:02d}" if d else ""
-                st = "return" if (t.file, t.sheet, ym) in explicit_cancel_slices else "cancel"
             if st == "unknown" and (idx.get("status") is None or not raw_st_val):
                 note_st = _resolve_note_status(note_val)
                 if note_st != "unknown":

@@ -77,9 +77,11 @@ def test_synthetic_dedup_header_filter_contextual_status_and_adjustments():
         header,  # repeated page-break header
         ["ORD2", "2026-01-06", "Ốp lưng", "1", "50000", "Không giao được", "IM2"],
         ["ORD3", "2026-01-07", "Ốp lưng", "1", "50000", "Hoàn thành", "IM3"],  # distinct order -> kept
-        # Month 2026-02 HAS explicit cancel -> "Không giao được" becomes return
+        # Even in a month that HAS explicit cancel ("Đã hủy"), "Không giao được" stays cancel;
+        # genuine delivery-failure / customer-return statuses remain return.
         ["ORD4", "2026-02-01", "Ốp lưng", "1", "50000", "Đã hủy", "IM4"],
         ["ORD5", "2026-02-02", "Ốp lưng", "1", "50000", "Không giao được", "IM5"],
+        ["ORD6", "2026-02-03", "Ốp lưng", "1", "50000", "Giao thất bại", "IM6"],
     ]
     tbl = profile_table("ban_hang.xlsx", "Sheet1", [header] + rows, 0)
     contract, _ = infer_contract("synth_store", tables=[tbl])
@@ -87,8 +89,8 @@ def test_synthetic_dedup_header_filter_contextual_status_and_adjustments():
     assert contract["dedup"] is True
 
     ds = build_dataset(Path("."), "synth_store", contract=contract, tables=[tbl])
-    assert len(ds.orders) == 5
-    assert len(ds.lines) == 5  # repeated header, same-order dup, Voucher, Phí ship all excluded
+    assert len(ds.orders) == 6
+    assert len(ds.lines) == 6  # repeated header, same-order dup, Voucher, Phí ship all excluded
     assert ds.orders["ORD1"].revenue == 100000.0
     assert ds.orders["ORD1"].discount == 20000.0
     assert ds.orders["ORD1"].shipping_fee == 15000.0
@@ -97,7 +99,8 @@ def test_synthetic_dedup_header_filter_contextual_status_and_adjustments():
     assert ds.orders["ORD2"].status == "cancel"
     assert ds.orders["ORD3"].status == "completed"
     assert ds.orders["ORD4"].status == "cancel"
-    assert ds.orders["ORD5"].status == "return"
+    assert ds.orders["ORD5"].status == "cancel"
+    assert ds.orders["ORD6"].status == "return"
 
 
 def test_unit_conversion_code_and_price_traps():

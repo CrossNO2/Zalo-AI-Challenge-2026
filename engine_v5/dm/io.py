@@ -95,7 +95,7 @@ def xlsx_sheets(path: Path):
 def read_sqlite(path: Path):
     """Return list of (table_name, header, rows)."""
     out = []
-    uri = "file:" + str(path).replace("\\", "/") + "?mode=ro"
+    uri = "file:" + str(path).replace("\\", "/") + "?mode=ro&immutable=1"
     con = sqlite3.connect(uri, uri=True)
     try:
         tables = [r[0] for r in con.execute(

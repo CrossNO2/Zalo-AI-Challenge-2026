@@ -31,7 +31,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from dm.build_sql_sft import dataset_from_db  # noqa: E402
 from dm.engine import answer as engine_answer  # noqa: E402
 from dm.sqlgen import execute as run_sql  # noqa: E402
-from dm.text import fold, nq, parse_period, parse_two_periods  # noqa: E402
+from dm.text import fold, load_calendar_tet_ranges, nq, parse_period, parse_two_periods  # noqa: E402
 from dm.question_features import all_features  # noqa: E402
 from dm.rulebook_guard import check as rulebook_check  # noqa: E402
 from dm.engine import is_clean_slot_contract  # noqa: E402
@@ -105,15 +105,54 @@ def _resolve_default_adapter(explicit_adapter: str) -> str:
     if explicit_adapter and Path(explicit_adapter).exists():
         return explicit_adapter
     for cand in (
-        str(REPO / "experiments" / "overnight_autonomous_qlora" / "checkpoints" / "adapter_real_4b"),
+        "/code/models/adapter_real_4b",
         "/code/adapter_real_4b",
         "/app/adapter_real_4b",
-        "/code/adapter_m3",
-        "/app/adapter_m3",
+        str(REPO / "models" / "adapter_real_4b"),
+        str(REPO / "experiments" / "overnight_autonomous_qlora" / "checkpoints" / "adapter_real_4b"),
     ):
         if Path(cand).exists():
             return cand
     return explicit_adapter
+
+
+_THINK_BLOCK_RE = re.compile(r"<think>(.*?)</think>", re.DOTALL)
+
+
+def _json_safe(obj):
+    """Convert dates, paths, sets, and tuples into JSON-serializable values."""
+    if obj is None or isinstance(obj, (bool, int, float, str)):
+        return obj
+    if isinstance(obj, (dt.date, dt.datetime)):
+        return obj.isoformat()
+    if isinstance(obj, Path):
+        return str(obj)
+    if isinstance(obj, dict):
+        return {str(k): _json_safe(v) for k, v in obj.items()}
+    if isinstance(obj, (list, tuple, set)):
+        return [_json_safe(v) for v in obj]
+    return str(obj)
+
+
+def _extract_thinking(qres: dict | None):
+    """Return full raw reasoning strings in call order if any were generated, else None."""
+    if not qres:
+        return None
+    thoughts = []
+    for cand in qres.get("candidates") or []:
+        raw = cand.get("raw_text") or ""
+        if not isinstance(raw, str) or not raw:
+            continue
+        matches = _THINK_BLOCK_RE.findall(raw)
+        if matches:
+            for m in matches:
+                if m.strip():
+                    thoughts.append(m)
+        elif "<think>" in raw:
+            thoughts.append(raw.split("<think>", 1)[1])
+    if not thoughts:
+        return None
+    return thoughts[0] if len(thoughts) == 1 else thoughts
 
 
 def _resolve_arbiter_hook(spec: str):
@@ -1020,7 +1059,12 @@ def main():
     qs = [json.loads(l) for l in open(args.questions, encoding="utf-8") if l.strip()]
     out_path = Path(args.out)
     out_path.parent.mkdir(parents=True, exist_ok=True)
-    Path(args.log_dir).mkdir(parents=True, exist_ok=True)
+    log_dir = Path(args.log_dir)
+    log_dir.mkdir(parents=True, exist_ok=True)
+    logs_jsonl_path = log_dir / "logs.jsonl"
+    logs_jsonl_path.write_text("", encoding="utf-8")
+    debug_dir = out_path.parent / "debug"
+    debug_dir.mkdir(parents=True, exist_ok=True)
     out_path.write_text("", encoding="utf-8")
     out_max_pa_path = Path(args.out_max_pa) if args.out_max_pa else None
     if out_max_pa_path and out_max_pa_path.resolve() == out_path.resolve():
@@ -1031,6 +1075,15 @@ def main():
 
     cards = {p.name.replace(".schema.json", ""): json.loads(p.read_text(encoding="utf-8"))
              for p in Path(args.norm).glob("*.schema.json")}
+
+    for cal_cand in (
+        Path("/data/calendar.csv"),
+        Path(args.data_root).parent / "calendar.csv",
+        Path(args.data_root) / "calendar.csv",
+    ):
+        if cal_cand.exists():
+            load_calendar_tet_ranges(cal_cand)
+            break
 
     gate_cfg_path = None
     if args.gate_config and Path(args.gate_config).exists():
@@ -1129,11 +1182,14 @@ def main():
         "PHONE_TRADEIN_PCT", "PHONE_AVG_PRICE", "PHONE_TOP_MODELS",
     )
 
+    engine_ns = {}
     for q in qs:
+        t_eng_start_ns = time.perf_counter_ns()
         sid = q["business_id"]
         db = Path(args.norm) / f"{sid}.sqlite"
         if not db.exists():
             answers[q["id"]] = {"id": q["id"], "type": "abstain"}
+            engine_ns[q["id"]] = time.perf_counter_ns() - t_eng_start_ns
             continue
         if sid not in datasets:
             datasets[sid] = dataset_from_db(db, sid)
@@ -1143,6 +1199,7 @@ def main():
         val, ev = engine_answer(datasets[sid], q["question"], asof)
         raw_engine_cache[q["id"]] = (val, ev, fq)
         if val is not None and rb.get(ev.metric) is False:
+            engine_ns[q["id"]] = time.perf_counter_ns() - t_eng_start_ns
             continue
         if val is not None and ev.metric in supported_metrics:
             typ = _infer_engine_type(ev.metric, val, fq)
@@ -1201,8 +1258,10 @@ def main():
                 else:
                     extra = safe_extra
                 if ev.metric not in base and ev.metric not in extra:
+                    engine_ns[q["id"]] = time.perf_counter_ns() - t_eng_start_ns
                     continue
                 if not is_clean_slot_contract(q, fq, ev.metric, ev, datasets[sid]):
+                    engine_ns[q["id"]] = time.perf_counter_ns() - t_eng_start_ns
                     continue
                 if mode.startswith(("v8", "v9", "v10", "v11", "v12", "v13", "v14", "v15", "v16")):
                     d = "accept"
@@ -1232,6 +1291,7 @@ def main():
                         d = veto_decision(ev.metric, mr, "soft")
                     decisions[q["id"]] = (ev.metric, d, mr)
                     if d == "veto":
+                        engine_ns[q["id"]] = time.perf_counter_ns() - t_eng_start_ns
                         continue
             gate_ok, gate_reason = check_precision_gate(
                 ev.metric,
@@ -1245,15 +1305,18 @@ def main():
             )
             if not gate_ok:
                 decisions[q["id"]] = (ev.metric, "gate_reject", gate_reason)
+                engine_ns[q["id"]] = time.perf_counter_ns() - t_eng_start_ns
                 continue
             if not mode.startswith(("v6", "v7", "v8", "v9", "v10", "v11", "v12", "v13", "v14", "v15", "v16")) and veto_mode != "none" and (ev.metric, typ) in gate_base:
                 mr = classify_route(model, tok, q["question"])
                 d = veto_decision(ev.metric, mr, veto_mode)
                 decisions[q["id"]] = (ev.metric, d, mr)
                 if d == "veto":
+                    engine_ns[q["id"]] = time.perf_counter_ns() - t_eng_start_ns
                     continue
             if ev.metric in ("ITEM_QTY", "ITEM_REVENUE") and (val is None or float(val) <= 0):
                 decisions[q["id"]] = (ev.metric, "post_check_reject", "non_positive_item_metric")
+                engine_ns[q["id"]] = time.perf_counter_ns() - t_eng_start_ns
                 continue
             pc_ok, _, pc_reason = semantic_post_check(
                 question=q["question"],
@@ -1268,9 +1331,11 @@ def main():
             )
             if not pc_ok:
                 decisions[q["id"]] = (ev.metric, "post_check_reject", pc_reason)
+                engine_ns[q["id"]] = time.perf_counter_ns() - t_eng_start_ns
                 continue
             answers[q["id"]] = _format_engine_record(q["id"], typ, val)
             routes[q["id"]] = ev.metric
+        engine_ns[q["id"]] = time.perf_counter_ns() - t_eng_start_ns
 
     allow_qwen = os.environ.get("ALLOW_QWEN_ACCEPT", "1" if mode.startswith("v16") else "0") == "1"
     mock_audit_raw = os.environ.get("QWEN_MOCK_AUDIT_JSON", "").strip()
@@ -1390,17 +1455,22 @@ def main():
         return _gen, _gen_batch
 
     is_max_pa_primary = ("max_pa" in mode) or mode.endswith("_safe") or (not args.no_abstain and not mode.endswith("_full"))
+    loop_t0_mono = time.monotonic()
+    soft_deadline_s = float(os.environ.get("SOFT_DEADLINE_S", str(5.5 * 3600)))
 
     for i, q in enumerate(qs):
+        t_post_start_ns = time.perf_counter_ns()
         rec = answers.get(q["id"], {"id": q["id"], "type": "abstain"})
         source = "engine" if q["id"] in answers else "abstain"
         code = ""
         output = ""
         confidence = 1.0 if source == "engine" else 0.0
         qwen_meta = None
+        qres_for_log = None
         fq = nq(q["question"])
         expected_typ = _infer_question_type(q["question"], fq)
-        if source == "abstain" and q["id"] in qwen_ids and (model is not None or mock_audit_map is not None):
+        deadline_hit = (time.monotonic() - loop_t0_mono) >= soft_deadline_s
+        if not deadline_hit and source == "abstain" and q["id"] in qwen_ids and (model is not None or mock_audit_map is not None):
             tq0 = time.time()
             sid = q["business_id"]
             card = cards.get(sid)
@@ -1430,6 +1500,7 @@ def main():
                 arbiter_hook=arbiter_hook,
             )
             qwen_candidate_logs.append({"id": q["id"], "store": sid, "expected_typ": expected_typ, **qres})
+            qres_for_log = qres
             qwen_meta = {
                 "consensus": qres["consensus"],
                 "confidence": qres["confidence"],
@@ -1455,7 +1526,7 @@ def main():
                 f"{source}:{routes.get(q['id'], 'abstain')}",
                 flush=True,
             )
-        elif source == "engine" and q["id"] in audit_ids and (model is not None or mock_audit_map is not None):
+        elif not deadline_hit and source == "engine" and q["id"] in audit_ids and (model is not None or mock_audit_map is not None):
             tq0 = time.time()
             sid = q["business_id"]
             card = cards.get(sid)
@@ -1485,6 +1556,7 @@ def main():
                 arbiter_hook=arbiter_hook,
             )
             qwen_audited += 1
+            qres_for_log = qres
             audit_agree = bool(qres["accepted"] and _answers_agree(rec, qres.get("rec")))
             if audit_agree:
                 qwen_agreed += 1
@@ -1562,7 +1634,50 @@ def main():
             _, md, mr = decisions[q["id"]]
         else:
             mr, md = "", "n.a."
-        # BTC FAQ compliance: deterministic engine answers have code="" and output=""
+        elapsed_ms = max(0, int((engine_ns.get(q["id"], 0) + (time.perf_counter_ns() - t_post_start_ns)) // 1_000_000))
+        sid_cur = q["business_id"]
+        db_cur = str(Path(args.norm) / f"{sid_cur}.sqlite")
+        if source in ("engine", "engine_ungated"):
+            rval_e, ev_e, _ = raw_engine_cache.get(q["id"], (None, None, ""))
+            log_code = "engine_v5/dm/engine.py::answer"
+            log_inputs = {
+                "db_path": db_cur,
+                "business_id": sid_cur,
+                "question": q["question"],
+                "as_of_date": q["as_of_date"],
+                "metric": ev_e.metric if ev_e else None,
+                "filters": _json_safe(ev_e.filters) if ev_e else None,
+            }
+            log_output = _json_safe(rval_e)
+        elif source == "qwen":
+            log_code = code
+            log_inputs = {
+                "db_path": db_cur,
+                "business_id": sid_cur,
+                "question": q["question"],
+                "as_of_date": q["as_of_date"],
+            }
+            log_output = _json_safe(output)
+        else:
+            log_code = None
+            log_inputs = {
+                "db_path": db_cur,
+                "business_id": sid_cur,
+                "question": q["question"],
+                "as_of_date": q["as_of_date"],
+            }
+            log_output = None
+
+        log_rec = {
+            "id": q["id"],
+            "answer": {k: v for k, v in rec.items() if k != "id"},
+            "elapsed_ms": elapsed_ms,
+            "thinking": _extract_thinking(qres_for_log),
+            "code": log_code,
+            "inputs": log_inputs,
+            "output": log_output,
+        }
+
         logs.append({
             "id": q["id"],
             "source": source,
@@ -1575,20 +1690,26 @@ def main():
             "code": code,
             "output": output,
             "qwen_meta": qwen_meta,
+            "elapsed_ms": elapsed_ms,
             "elapsed_s": round(time.time() - t0, 2),
         })
         if q["id"] not in written:
             with open(out_path, "a", encoding="utf-8") as fh:
                 fh.write(json.dumps(rec, ensure_ascii=False) + "\n")
+                fh.flush()
+            with open(logs_jsonl_path, "a", encoding="utf-8") as lfh:
+                lfh.write(json.dumps(log_rec, ensure_ascii=False) + "\n")
+                lfh.flush()
             if out_max_pa_path:
                 with open(out_max_pa_path, "a", encoding="utf-8") as fh_pa:
                     fh_pa.write(json.dumps(max_pa_rec, ensure_ascii=False) + "\n")
+                    fh_pa.flush()
             written.add(q["id"])
-    with open(Path(args.log_dir) / "per_question.jsonl", "w", encoding="utf-8") as fh:
+    with open(debug_dir / "per_question.jsonl", "w", encoding="utf-8") as fh:
         for x in logs:
             fh.write(json.dumps(x, ensure_ascii=False) + "\n")
     if qwen_candidate_logs:
-        with open(Path(args.log_dir) / "qwen_candidates.jsonl", "w", encoding="utf-8") as fh:
+        with open(debug_dir / "qwen_candidates.jsonl", "w", encoding="utf-8") as fh:
             for x in qwen_candidate_logs:
                 fh.write(json.dumps(x, ensure_ascii=False) + "\n")
     vram_peak_mb = 0.0
@@ -1611,7 +1732,7 @@ def main():
         "vram_peak_mb": vram_peak_mb,
         "elapsed_s": round(time.time() - t0, 1),
     }
-    (Path(args.log_dir) / "summary.json").write_text(
+    (debug_dir / "summary.json").write_text(
         json.dumps(summary, ensure_ascii=False, indent=2), encoding="utf-8")
     print(json.dumps(summary, ensure_ascii=False))
 

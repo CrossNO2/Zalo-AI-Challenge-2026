@@ -452,6 +452,8 @@ def _is_delta_or_diff_query(fq: str) -> bool:
     return bool(
         re.search(
             r"\b(chenh|chenh lech|nhieu hon|it hon|cao hon|thap hon|hon kem|hieu|"
+            r"nhieu hay it|it hay nhieu|cao hay thap|thap hay cao|"
+            r"(?:nhieu|it|cao|thap|lon|nho)\s+(?:hay\s+(?:it|nhieu|cao|thap|lon|nho)\s+)?(?:\w+\s+){0,2}?hon|"
             r"nhap tru ban|nhap tru so ban|tru so ban|tang giam|tang hay giam|thay doi|so voi|tru ban|lai|lo)\b",
             fq,
         )
@@ -462,7 +464,10 @@ def _is_growth_or_change_pct(fq: str) -> bool:
     return bool(
         re.search(
             r"\b(tang|giam|tang truong|thay doi|chenh|len xuong|len hay xuong|so voi|"
-            r"nhieu hon|it hon|cao hon|thap hon|hon hay kem|hon kem|sut|doi gia|len gia|tang gia)\b",
+            r"nhieu hon|it hon|cao hon|thap hon|hon hay kem|hon kem|sut|doi gia|len gia|tang gia|"
+            r"nhieu hay it|it hay nhieu|cao hay thap|thap hay cao|lon hay nho|"
+            r"(?:nhieu|it|cao|thap|lon|nho)\s+(?:hay\s+(?:it|nhieu|cao|thap|lon|nho)\s+)?(?:\w+\s+){0,2}?hon|"
+            r"len\s+\d|xuong\s+\d)\b",
             fq,
         )
     )
@@ -595,7 +600,9 @@ def semantic_post_check(
     # 5. Percent bounds: [0, 100] unless growth / period-compare / change %
     if pred_type == "percent":
         fval = float(pred_val)
-        if not _is_growth_or_change_pct(fq_norm):
+        if not _is_growth_or_change_pct(fq_norm) and metric not in (
+            "PERIOD_COMPARE_PCT", "SHIFT_COMPARE_PCT", "PRICE_CHANGE_EFFECT",
+        ):
             if fval < 0.0 or fval > 100.0:
                 return False, 0.0, f"percent_out_of_bounds:{fval}"
         else:

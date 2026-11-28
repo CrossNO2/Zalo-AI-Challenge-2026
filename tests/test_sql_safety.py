@@ -15,6 +15,8 @@ DB_PATH = REPO_ROOT / "colab_submission_pack" / "public_test_inference.db"
 
 @pytest.fixture
 def ro_conn():
+    if not DB_PATH.exists():
+        pytest.skip("legacy colab_submission_pack/public_test_inference.db not present")
     # Enforce strict read-only mode using SQLite URI
     uri = f"file:{DB_PATH.as_posix()}?mode=ro"
     conn = sqlite3.connect(uri, uri=True)

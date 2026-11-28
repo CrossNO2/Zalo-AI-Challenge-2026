@@ -16,6 +16,12 @@ from .dataset import Dataset, status_kind
 from .item_identity import canonical_key, fold_key, has_diacritics, norm_unit_space
 from .text import fold, money, month_bounds, nq, parse_period, parse_two_periods, pdate, prev_period_bounds
 
+
+def _connect_ro(dbp) -> sqlite3.Connection:
+    """Open normalized SQLite database in read-only URI mode."""
+    uri = "file:" + str(dbp).replace("\\", "/") + "?mode=ro"
+    return sqlite3.connect(uri, uri=True)
+
 # Growth parser is implemented but not admitted: train precision is 71%, below
 # the 95% gate. Flip after a verified improvement.
 GROWTH_ANSWERS_ENABLED = True
@@ -51,7 +57,7 @@ CUST_REPEAT_RE = re.compile(
     re.I,
 )
 TOP_CUST_RE = re.compile(
-    r"\b(mua nhieu|chi tieu|top|mua nhieu nhat|chi tieu nhieu nhat|nhieu don nhat|nhieu tien nhat|ai la khach|khach nao|tong tien mua cao nhat|ai mua|nhieu lan nhat)\b",
+    r"\b(mua nhieu|chi tieu|top|mua nhieu nhat|chi tieu nhieu nhat|nhie?u\s*don\s*nhat|nhieu tien nhat|ai la khach|khach nao|tong tien mua cao nhat|ai mua|nhie?u\s*lan\s*nhat)\b",
     re.I,
 )
 
@@ -805,6 +811,9 @@ def _list_answer(ds, fq, start, end, items, staff, threshold):
     return None
 
 
+_CUST_CODE_RE = re.compile(r"^(?:\d+|KH\d+)$", re.I)
+
+
 def _get_cust_name_map(ds: Dataset) -> dict:
     """Resolve customer IDs/codes to display names from raw_*khach* tables if present."""
     cached = getattr(ds, "_cust_name_map_cache", None)
@@ -814,19 +823,19 @@ def _get_cust_name_map(ds: Dataset) -> dict:
     dbp = getattr(ds, "db_path", "")
     if dbp:
         try:
-            con = sqlite3.connect(dbp)
+            con = _connect_ro(dbp)
             tbls = [r[0] for r in con.execute("SELECT name FROM sqlite_master WHERE type='table' AND name LIKE 'raw_%'").fetchall()]
             for t in tbls:
                 if "khach" not in fold(t):
                     continue
                 cols = [c[1] for c in con.execute(f'PRAGMA table_info("{t}")').fetchall()]
-                id_c = next((c for c in cols if c in ("ma_kh", "ma_khach", "ma_khach_le", "ma_khach_hang", "makhachhang", "ma_khach_le_si", "customer_id")), None)
-                nm_c = next((c for c in cols if c in ("ten_khach_hang", "khach_hang_ten", "ten_kh", "tengoi", "kh", "khach_le_si", "ho_ten", "ten")), None)
+                id_c = next((c for c in cols if c in ("ma_kh", "ma_khach", "ma_khach_le", "ma_khach_hang", "makhachhang", "ma_kh_mua", "ma_khach_le_si", "customer_id")), None)
+                nm_c = next((c for c in cols if c in ("ten_khach_hang", "khach_hang_ten", "ten_kh", "tengoi", "kh", "khach_le_si", "khach_hang_mua", "ho_ten", "ten")), None)
                 if id_c and nm_c:
                     for cid, cnm in con.execute(f'SELECT "{id_c}", "{nm_c}" FROM "{t}"').fetchall():
                         cid_s = str(cid or "").strip()
-                        nm_s = re.sub(r"\s*(?:[-\u2013]\s*|\(\s*)?0\d[\d\s]{7,}\)?$", "", str(cnm or "").strip()).strip()
-                        if cid_s and nm_s and not re.match(r"^(?:\d+|KH\d+)$", nm_s, re.I):
+                        nm_s = _clean_cust_disp(str(cnm or "").strip())
+                        if cid_s and nm_s and not _CUST_CODE_RE.match(nm_s):
                             cmap[cid_s] = nm_s
                             cmap[fold(cid_s)] = nm_s
             con.close()
@@ -834,6 +843,62 @@ def _get_cust_name_map(ds: Dataset) -> dict:
             pass
     ds._cust_name_map_cache = cmap
     return cmap
+
+
+def _resolve_order_cust(o, cname_map: dict) -> tuple[str, str] | None:
+    """Return canonical (bucket_key, display_name) for an order's customer, or None if walk-in."""
+    raw_nm = (o.customer or "").strip()
+    cid = (getattr(o, "customer_id", "") or "").strip()
+    raw_clean = _clean_cust_disp(raw_nm) if raw_nm else ""
+    if raw_nm and (fold(raw_nm) in RETAIL_EXCLUDES or fold(raw_clean) in RETAIL_EXCLUDES):
+        return None
+
+    mapped = ""
+    for k in (raw_nm, fold(raw_nm), cid, fold(cid)):
+        if k and k in cname_map:
+            mapped = cname_map[k]
+            break
+    if mapped and (not raw_clean or _CUST_CODE_RE.match(raw_clean) or (cid and fold(raw_clean) == fold(cid))):
+        disp = _clean_cust_disp(mapped)
+    elif raw_clean:
+        disp = raw_clean
+    elif mapped:
+        disp = _clean_cust_disp(mapped)
+    else:
+        disp = ""
+
+    if not disp or fold(disp) in RETAIL_EXCLUDES:
+        return None
+    # Honor Rulebook: distinct customer_id means distinct customer even with identical names;
+    # fall back to accent/case-folded cleaned name when customer_id is absent.
+    ck = f"id:{cid}" if cid else f"name:{fold(disp)}"
+    return ck, disp
+
+
+def _has_valid_cust_catalog(ds: Dataset, cname_map: dict, *, check_code_ratio: bool = False) -> bool:
+    """Verify the store tracks named customers rather than anonymous codes/walk-ins only."""
+    resolved = []
+    for o in ds.orders.values():
+        res = _resolve_order_cust(o, cname_map)
+        if res is not None:
+            resolved.append(res)
+    if not resolved:
+        return False
+    sample = [d for _, d in resolved[:20]]
+    if sum(1 for x in sample if re.match(r"^\d+$", x)) / len(sample) > 0.5:
+        return False
+    if check_code_ratio and sum(1 for x in sample if _CUST_CODE_RE.match(x)) / len(sample) > 0.5:
+        return False
+    return len({ck for ck, _ in resolved}) > 5
+
+
+def _pick_cust_display_name(name_counts: dict[str, int]) -> str:
+    """Prefer real non-code Vietnamese display names with full diacritics."""
+    return sorted(
+        name_counts.items(),
+        key=lambda kv: (not _CUST_CODE_RE.match(kv[0]), has_diacritics(kv[0]), kv[1], len(kv[0])),
+        reverse=True,
+    )[0][0]
 
 
 def _top_customer_answer(ds: Dataset, fq: str, start: _dt.date, end: _dt.date):
@@ -850,40 +915,11 @@ def _top_customer_answer(ds: Dataset, fq: str, start: _dt.date, end: _dt.date):
         return None
 
     cname_map = _get_cust_name_map(ds)
-
-    def _resolve_order_cust(o) -> str:
-        c_raw = (o.customer or "").strip()
-        cid = (getattr(o, "customer_id", "") or "").strip()
-        if c_raw and c_raw in cname_map:
-            res = cname_map[c_raw]
-        elif c_raw and fold(c_raw) in cname_map:
-            res = cname_map[fold(c_raw)]
-        elif cid and cid in cname_map:
-            res = cname_map[cid]
-        elif cid and fold(cid) in cname_map:
-            res = cname_map[fold(cid)]
-        else:
-            res = c_raw
-        return re.sub(r"\s*(?:[-\u2013]\s*|\(\s*)?0\d[\d\s]{7,}\)?$", "", res).strip()
-
-    all_custs = []
-    for o in ds.orders.values():
-        rc = _resolve_order_cust(o)
-        if rc:
-            all_custs.append(rc)
-    if not all_custs:
-        return None
-    sample_custs = all_custs[:20]
-    num_ratio = sum(1 for x in sample_custs if re.match(r"^\d+$", x)) / len(sample_custs)
-    code_ratio = sum(1 for x in sample_custs if re.match(r"^[A-Z]+\d+$", x, re.I)) / len(sample_custs)
-    if num_ratio > 0.5 or code_ratio > 0.5:
-        return None
-    distinct_custs = len({fold(x) for x in all_custs})
-    if distinct_custs <= 5:
+    if not _has_valid_cust_catalog(ds, cname_map, check_code_ratio=True):
         return None
 
     n = extract_top_n(fq, default=1)
-    by_orders = bool(re.search(r"nhieu don|nhiu don|so don|nhieu lan|nhiu lan|tinh theo so don", fq))
+    by_orders = bool(re.search(r"nhie?u\s*don|so\s*don|nhie?u\s*lan|tinh theo so\s*don", fq))
 
     agg = defaultdict(float)
     display_names = defaultdict(lambda: defaultdict(int))
@@ -893,33 +929,21 @@ def _top_customer_answer(ds: Dataset, fq: str, start: _dt.date, end: _dt.date):
             continue
         if o.status in ("cancel", "return"):
             continue
-        c_raw = _resolve_order_cust(o)
-        if not c_raw:
+        res = _resolve_order_cust(o, cname_map)
+        if res is None:
             continue
-        c_fold = fold(c_raw)
-        if not c_fold or c_fold in RETAIL_EXCLUDES:
-            continue
-
-        ck = normalize_cust_key(c_raw)
-        if by_orders:
-            agg[ck] += 1.0
-        else:
-            agg[ck] += (o.revenue or 0.0)
-        display_names[ck][c_raw] += 1
+        ck, disp = res
+        agg[ck] += 1.0 if by_orders else (o.revenue or 0.0)
+        display_names[ck][disp] += 1
 
     if not agg:
         return None
 
-    names = {}
-    for ck, name_counts in display_names.items():
-        best_name = sorted(name_counts.items(), key=lambda kv: (has_diacritics(kv[0]), kv[1], len(kv[0])), reverse=True)[0][0]
-        names[ck] = best_name
-
+    names = {ck: _pick_cust_display_name(nc) for ck, nc in display_names.items()}
     ranked = sorted(agg.keys(), key=lambda k: (-agg[k], names[k]))
     if n == 1:
         return names[ranked[0]]
-    else:
-        return [names[k] for k in ranked[:n]]
+    return [names[k] for k in ranked[:n]]
 
 
 UNHANDLED_MODIFIER_RE = re.compile(
@@ -1454,7 +1478,14 @@ def _period_compare_answer(ds: Dataset, fq: str, asof: _dt.date):
         return None, None
 
     # Case 1: MTD Comparison
-    if re.search(r"tu dau thang\s*(?:nay)?\s*den het\s*(?:hom nay|hnay|bua nay)", fq) and re.search(r"cung ky\s*thang\s*(?:truoc|trc|roi)", fq):
+    if (
+        re.search(
+            r"(?:tu\s*dau\s*thang\s*(?:nay)?|tu\s*(?:ngay\s*)?(?:mung|mong)\s*1\b(?!\s*(?:thang|th|\bt\s*\d|/|-))|tu\s+ngay\s+1\b(?!\s*(?:thang|th|\bt\s*\d|/|-)))"
+            r".{0,20}?(?:den|toi)\s*(?:het\s*)?(?:hom nay|hnay|bua nay|\bnay\b)",
+            fq,
+        )
+        and re.search(r"cung ky\s*thang\s*(?:truoc|trc|roi)", fq)
+    ):
         s_curr = _dt.date(asof.year, asof.month, 1)
         e_curr = asof
         if asof.month == 1:
@@ -1634,7 +1665,7 @@ def _unanswerable_answer(ds: Dataset, fq: str, question: str, asof: _dt.date):
                 and re.search(r"\b(tra hang vi|tra lai vi|tra mon vi|tra vi (?:mua|goi|mon|hang|loi|giao|nham)|bi huy vi|huy vi\b|ly do (?:huy|tra)|(?:huy don|tra hang|tra mon).*?(?:vi sao|tai sao|ly do|li do))\b", fq)):
             return {"type": "unanswerable", "reason": "Cua hang khong ghi nhan ly do huy/tra hang."}, "UNANSWERABLE"
         if (not flags.get("has_expiry", True)
-                and re.search(r"\b(het han trong|co han dung tu|han su dung tu|sap het han)\b", fq)):
+                and re.search(r"\b(het han trong|co han dung tu|han su dung tu|sap het han|can date|gan date)\b", fq)):
             return {"type": "unanswerable", "reason": "Cua hang khong theo doi han su dung / lo hang."}, "UNANSWERABLE"
         if (not flags.get("has_import_price", True)
                 and re.search(r"\b(gia nhap binh quan|nhap .* binh quan bao nhieu tien|nhap vao gia binh quan|tong tien nhap hang)\b", fq)):
@@ -1651,7 +1682,7 @@ def _unanswerable_answer(ds: Dataset, fq: str, question: str, asof: _dt.date):
             return {"type": "unanswerable", "reason": "Cua hang khong theo doi cong no khach hang."}, "UNANSWERABLE"
 
     # 3. Period or Two-Period comparison outside store operating date range
-    if not re.search(r"het han|han su dung|sap het han|ton kho|dang ky|thanh vien moi|ky han|qua han", fq):
+    if not re.search(r"het han|han su dung|han dung|sap het han|can date|gan date|ton kho|dang ky|thanh vien moi|ky han|qua han", fq):
         if not hasattr(ds, "_date_bounds"):
             dates = [o.date for o in ds.orders.values() if o.date]
             ds._date_bounds = (min(dates), max(dates)) if dates else (None, None)
@@ -1747,6 +1778,25 @@ def _dow_avg_answer(ds: Dataset, fq: str, question: str, start: _dt.date, end: _
     return None, None
 
 
+def _extract_target_price(fq: str) -> float | None:
+    """Extract target new unit price mentioned after change verbs like 'len 35.000 dong'."""
+    m_qp = re.search(
+        r"(?:tang\s+len|giam\s+xuong(?:\s+con)?|ha\s+xuong(?:\s+con)?|xuong(?:\s+con)?|giam\s+con|ha\s+con|len|thanh|gia(?:\s+moi)?)\s+"
+        r"(\d[\d.,]*\s*(?:k|ngan|nghin|d|dong)?)\b(?!\s*ngay\b)",
+        fq,
+    )
+    return money(m_qp.group(1)) if m_qp else None
+
+
+def _filter_by_target_price(entries, q_price: float | None, price_fn):
+    """Narrow candidate price transitions to those matching q_price within 2% (min 100 VND)."""
+    if q_price is None or q_price <= 0:
+        return entries
+    tol = max(100.0, q_price * 0.02)
+    exact = [e for e in entries if abs(float(price_fn(e)) - q_price) <= tol]
+    return exact or entries
+
+
 def _price_change_answer(ds: Dataset, fq: str, question: str, asof: _dt.date, items):
     """Rulebook §5 Line 78: N days from price change date D [D, D+N-1] vs [D-N, D-1]."""
     if not items:
@@ -1770,6 +1820,7 @@ def _price_change_answer(ds: Dataset, fq: str, question: str, asof: _dt.date, it
 
     matched_items_norm = {_norm_item_str(i) for i in items}
     is_decrease = bool(re.search(r"giam gia|giam\b.*?\bgia|ha gia", fq))
+    q_price = _extract_target_price(fq)
     if change_d is None:
         pcs = [
             pc for pc in (getattr(ds, "price_changes", None) or [])
@@ -1781,14 +1832,13 @@ def _price_change_answer(ds: Dataset, fq: str, question: str, asof: _dt.date, it
             pcs = [p for p in pcs if p.get("old_price") is not None and p["new_price"] > p["old_price"]]
         if pcs:
             pcs.sort(key=lambda p: p["date"])
+            pcs = _filter_by_target_price(pcs, q_price, lambda p: p["new_price"])
             change_d = pcs[0]["date"]
 
     lines = [ln for ln in ds.item_lines() if ln.date and _norm_item_str(ln.item) in matched_items_norm]
 
     # Fallback: infer price transition from chronological item_lines when price_changes table is absent
     if change_d is None and lines:
-        m_qp = re.search(r"(?:len|tang\s+len|xuong|thanh|gia(?:\s+moi)?)\s+(\d[\d.,]*\s*(?:k|ngan|nghin|d|dong)?)\b", fq)
-        q_price = money(m_qp.group(1)) if m_qp else None
         by_u_day = defaultdict(lambda: defaultdict(list))
         for ln in lines:
             up = getattr(ln, "unit_price", None)
@@ -1807,10 +1857,7 @@ def _price_change_answer(ds: Dataset, fq: str, question: str, asof: _dt.date, it
                     if (is_decrease and cur_p < prev_p) or (not is_decrease and cur_p > prev_p):
                         transitions.append((d, prev_p, cur_p))
                 prev_p = cur_p
-        if q_price is not None and q_price > 0:
-            exact_t = [t for t in transitions if abs(t[2] - q_price) <= max(100, q_price * 0.02)]
-            if exact_t:
-                transitions = exact_t
+        transitions = _filter_by_target_price(transitions, q_price, lambda t: t[2])
         if transitions:
             change_d = transitions[0][0]
 
@@ -1873,84 +1920,55 @@ def _entity_ranking_answer(ds: Dataset, fq: str, start: _dt.date, end: _dt.date,
         best_s = sorted(days_by_staff.keys(), key=lambda s: (-len(days_by_staff[s]), -cnt_by_staff[s], s))[0]
         return disp_by_canon.get(best_s, best_s), "STAFF_HARDWORKING"
 
-    # Helper for valid customers (exclude retail/walk-in)
-    def _valid_custs_present():
-        all_c = [o.customer.strip() for o in ds.orders.values() if o.customer and o.customer.strip()]
-        if not all_c:
-            return False
-        if sum(1 for x in all_c[:20] if re.match(r"^\d+$", x)) / min(20, len(all_c)) > 0.5:
-            return False
-        return len({fold(x) for x in all_c}) > 5
+    cname_map = _get_cust_name_map(ds)
+
+    def _cust_ranking_setup(orders_iter):
+        cnts = Counter()
+        revs = defaultdict(float)
+        days = defaultdict(set)
+        dnames = defaultdict(Counter)
+        for o in orders_iter:
+            res = _resolve_order_cust(o, cname_map)
+            if res is None:
+                continue
+            ck, disp = res
+            cnts[ck] += 1
+            revs[ck] += o.revenue
+            days[ck].add(o.date)
+            dnames[ck][disp] += 1
+        return cnts, revs, days, dnames
 
     # 3. CUST_CANCEL ("hay doi y nhat" / "huy nhieu don nhat")
     if re.search(r"(?:khach|khach hang|ai).*(?:hay doi y nhat|huy nhieu don nhat|huy don nhieu nhat|nhieu don huy nhat|huy nhieu nhat)", fq):
-        if not _valid_custs_present():
+        if not _has_valid_cust_catalog(ds, cname_map):
             return None, None
-        cnts = Counter()
-        revs = defaultdict(float)
-        dnames = defaultdict(Counter)
-        for o in _orders(ds, start, end, include_cancel=True, include_return=True):
-            if o.status != "cancel" or not o.customer:
-                continue
-            c_raw = o.customer.strip()
-            if fold(c_raw) in RETAIL_EXCLUDES:
-                continue
-            ck = normalize_cust_key(c_raw)
-            cnts[ck] += 1
-            revs[ck] += o.revenue
-            dnames[ck][c_raw] += 1
+        cancel_ords = [o for o in _orders(ds, start, end, include_cancel=True, include_return=True) if o.status == "cancel"]
+        cnts, revs, _, dnames = _cust_ranking_setup(cancel_ords)
         if not cnts:
             return None, None
         best_ck = sorted(cnts.keys(), key=lambda k: (-cnts[k], -revs[k], k))[0]
-        best_name = sorted(dnames[best_ck].items(), key=lambda kv: (has_diacritics(kv[0]), kv[1]), reverse=True)[0][0]
-        return best_name, "CUST_CANCEL"
+        return _pick_cust_display_name(dnames[best_ck]), "CUST_CANCEL"
 
     # 4. CUST_LOYAL ("khach trung thanh nhat" = most distinct purchase days)
     if re.search(r"(?:khach|khach hang|ai).*(?:trung thanh nhat|nhieu ngay mua nhat|nhieu ngay co mua nhat)", fq):
-        if not _valid_custs_present():
+        if not _has_valid_cust_catalog(ds, cname_map):
             return None, None
-        days = defaultdict(set)
-        revs = defaultdict(float)
-        dnames = defaultdict(Counter)
-        for o in _orders(ds, start, end):
-            if not o.customer:
-                continue
-            c_raw = o.customer.strip()
-            if fold(c_raw) in RETAIL_EXCLUDES:
-                continue
-            ck = normalize_cust_key(c_raw)
-            days[ck].add(o.date)
-            revs[ck] += o.revenue
-            dnames[ck][c_raw] += 1
+        _, revs, days, dnames = _cust_ranking_setup(_orders(ds, start, end))
         if not days:
             return None, None
         best_ck = sorted(days.keys(), key=lambda k: (-len(days[k]), -revs[k], k))[0]
-        best_name = sorted(dnames[best_ck].items(), key=lambda kv: (has_diacritics(kv[0]), kv[1]), reverse=True)[0][0]
-        return best_name, "CUST_LOYAL"
+        return _pick_cust_display_name(dnames[best_ck]), "CUST_LOYAL"
 
     # 5. CUST_SOP ("khach sop nhat" = highest AOV with >= 3 orders)
     if re.search(r"(?:khach|khach hang|ai).*(?:sop nhat|chi trung binh.*cao nhat|gia tri trung binh.*cao nhat)", fq):
-        if not _valid_custs_present():
+        if not _has_valid_cust_catalog(ds, cname_map):
             return None, None
-        cnts = Counter()
-        revs = defaultdict(float)
-        dnames = defaultdict(Counter)
-        for o in _orders(ds, start, end):
-            if not o.customer:
-                continue
-            c_raw = o.customer.strip()
-            if fold(c_raw) in RETAIL_EXCLUDES:
-                continue
-            ck = normalize_cust_key(c_raw)
-            cnts[ck] += 1
-            revs[ck] += o.revenue
-            dnames[ck][c_raw] += 1
+        cnts, revs, _, dnames = _cust_ranking_setup(_orders(ds, start, end))
         elig = [k for k, c in cnts.items() if c >= 3]
         if not elig:
             return None, None
         best_ck = sorted(elig, key=lambda k: (-(revs[k] / cnts[k]), -revs[k], k))[0]
-        best_name = sorted(dnames[best_ck].items(), key=lambda kv: (has_diacritics(kv[0]), kv[1]), reverse=True)[0][0]
-        return best_name, "CUST_SOP"
+        return _pick_cust_display_name(dnames[best_ck]), "CUST_SOP"
 
     # 6. POPULAR_ITEM ("mat hang duoc ua chuong nhat" = present in most distinct orders)
     if re.search(r"(?:mat hang|san pham|mon|sp|hang|loai).*?(?:ua chuong nhat|co trong nhieu don nhat|xuat hien trong nhieu don nhat)", fq):
@@ -2123,7 +2141,7 @@ def _get_raw_pm_map(ds: Dataset):
     dbp = getattr(ds, "db_path", "")
     if dbp:
         try:
-            con = sqlite3.connect(dbp)
+            con = _connect_ro(dbp)
             tbls = [r[0] for r in con.execute("SELECT name FROM sqlite_master WHERE type='table' AND name LIKE 'raw_%'").fetchall()]
             for t in tbls:
                 cols = [c[1] for c in con.execute(f'PRAGMA table_info("{t}")').fetchall()]
@@ -2342,7 +2360,7 @@ def _delivery_answer(ds: Dataset, fq: str, start: _dt.date, end: _dt.date):
         dbp = getattr(ds, "db_path", "")
         if dbp:
             try:
-                con = sqlite3.connect(dbp)
+                con = _connect_ro(dbp)
                 tbls = [r[0] for r in con.execute("SELECT name FROM sqlite_master WHERE type='table' AND name LIKE 'raw_%'").fetchall()]
                 for t in tbls:
                     if "giao" not in fold(t):
@@ -2510,7 +2528,7 @@ def _raw_table_names(ds: Dataset) -> list[str]:
         ds._raw_table_names_cache = []
         return []
     try:
-        conn = sqlite3.connect(str(dbp))
+        conn = _connect_ro(dbp)
         tbls = [r[0] for r in conn.execute("SELECT name FROM sqlite_master WHERE type='table' AND name LIKE 'raw_%'").fetchall()]
         conn.close()
     except Exception:
@@ -2530,7 +2548,7 @@ def _raw_table_rows(ds: Dataset, tname: str):
     if not dbp or not tname:
         return [], []
     try:
-        conn = sqlite3.connect(str(dbp))
+        conn = _connect_ro(dbp)
         cols = [r[1] for r in conn.execute(f'PRAGMA table_info("{tname}")').fetchall()]
         rows = [dict(zip(cols, r)) for r in conn.execute(f'SELECT * FROM "{tname}"').fetchall()]
         conn.close()
@@ -3037,12 +3055,15 @@ def _inventory_lot_import_answer(ds: Dataset, fq: str, question: str, asof: _dt.
                     return round(imp_base / tgt_fac), "IMPORT_QTY"
 
     # 2. Lots & Expiry (Rulebook §6 Pharma)
-    if re.search(r"het han|sap het han|han dung|han su dung", fq):
+    if re.search(r"het han|sap het han|han dung|han su dung|(?:can|gan)\s*date|date\s*(?:gan nhat|som nhat)", fq):
         lots = _load_lots_rem(ds, d_q)
         if not lots:
             return None, None
         items = match_items(ds, fq, question)
-        if items and re.search(r"lo .*gan het han nhat|gan het han nhat|han su dung gan nhat", fq):
+        if items and re.search(
+            r"lo .*gan het han nhat|gan het han nhat|han su dung gan nhat|(?:can|gan)\s*date\s*(?:nhat|gan nhat)|date\s*(?:gan nhat|som nhat)",
+            fq,
+        ):
             f_it = fold(items[0])
             cand = [l for l in lots if fold(l["item"]) == f_it and l["expiry"] and l["expiry"] >= d_q]
             if cand:
@@ -3303,16 +3324,18 @@ def _load_cust_id_map(ds: Dataset) -> dict[str, str]:
                 cid = r.get(c_id)
                 nm = r.get(c_nm)
                 if cid and nm:
-                    clean = re.sub(r"\s*[-–(]\s*0\d[\d\s.\-]{7,13}\)?$", "", str(nm).strip()).strip()
-                    clean = re.sub(r"\s+0\d{8,10}$", "", clean).strip()
-                    cid_map[str(cid).strip()] = clean or str(nm).strip()
+                    cid_map[str(cid).strip()] = _clean_cust_disp(str(nm))
     ds._raw_cid_map_cache = cid_map
     return cid_map
 
 
 def _clean_cust_disp(name: str) -> str:
-    s = re.sub(r"\s*[-–(]\s*0\d[\d\s.\-]{7,13}\)?$", "", str(name or "").strip()).strip()
-    s = re.sub(r"\s+0\d{8,10}$", "", s).strip()
+    """Strip trailing phone suffixes from customer display strings."""
+    s = re.sub(
+        r"\s*(?:[-–—(\[]\s*)?0\d[\d\s.\-]{6,12}\d\s*[\)\]]?\s*$",
+        "",
+        str(name or "").strip(),
+    ).strip()
     return s or str(name or "").strip()
 
 
@@ -3813,6 +3836,11 @@ def _canonical_staff_display(s: str, staff_codes: dict, comm_map: dict) -> str:
     return s
 
 
+def _split_imeis(raw: str) -> list[str]:
+    """Split single or multi-IMEI strings (e.g. 'IMEI1 / IMEI2') into stripped tokens."""
+    return [p.strip() for p in re.split(r"\s*[/,;]\s*", str(raw or "")) if p.strip()]
+
+
 def _garage_phone_commission_answer(ds: Dataset, fq: str, question: str, start: _dt.date, end: _dt.date, asof: _dt.date, staff):
     """Rulebook §3 & §6: Mechanic Commission, Garage Paid AOV/Warranty%, Phone Warranty, Top Staff by Revenue."""
     comm_map = _load_staff_commission_map(ds)
@@ -3898,13 +3926,14 @@ def _garage_phone_commission_answer(ds: Dataset, fq: str, question: str, start: 
 
         if re.search(r"(?:ban|ban ra).*(?:mang lai|mang toi).*bao hanh", fq):
             d_q = _extract_q_date(question, asof)
-            bh_imeis = {im for d, _, im in bh_parsed if im and d <= d_q}
-            sold_imeis = set()
+            bh_imeis = {tok for d, _, im in bh_parsed if im and d <= d_q for tok in _split_imeis(im)}
+            sold_devices = set()
             for ln in ds.item_lines():
                 if ln.date and start <= ln.date <= end and getattr(ln, "imei", ""):
-                    if ln.imei.strip() in bh_imeis:
-                        sold_imeis.add(ln.imei.strip())
-            return len(sold_imeis), "PHONE_WARRANTY_SOLD_RETURNED"
+                    parts = _split_imeis(ln.imei)
+                    if any(p in bh_imeis for p in parts):
+                        sold_devices.add(" / ".join(parts))
+            return len(sold_devices), "PHONE_WARRANTY_SOLD_RETURNED"
 
     # 4. General Top Staff by Revenue / Count ("nhan vien ban gioi nhat", "tho lam ra nhieu tien nhat")
     if re.search(r"(?:nhan vien|nv|tho|nguoi ban|ban hang).*(?:ban gioi nhat|doanh thu cao nhat|dthu cao nhat|nhieu tien nhat|ban nhieu tien nhat|lam ra.*nhieu tien nhat|ban.*cao nhat)", fq) and not re.search(r"hoa hong|khach|mat hang", fq):

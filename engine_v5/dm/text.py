@@ -273,11 +273,52 @@ TRUOC_TET_RANGES = {
 }
 
 
+def load_calendar_tet_ranges(cal_path) -> int:
+    """Augment TET_RANGES and TRUOC_TET_RANGES from calendar.csv for unseen years."""
+    import csv
+    from pathlib import Path
+    p = Path(cal_path)
+    if not p.exists():
+        return 0
+    tet_starts, tet_ends = {}, {}
+    pre_starts, pre_ends = {}, {}
+    try:
+        with open(p, "r", encoding="utf-8") as fh:
+            for row in csv.DictReader(fh):
+                d_str = (row.get("date") or "").strip()
+                lm = (row.get("lunar_month") or "").strip()
+                ld = (row.get("lunar_day") or "").strip()
+                ly = (row.get("lunar_year") or "").strip()
+                if not (d_str and lm.isdigit() and ld.isdigit() and ly.isdigit()):
+                    continue
+                d_val = _dt.date.fromisoformat(d_str)
+                m_i, day_i, y_i = int(lm), int(ld), int(ly)
+                if m_i == 12 and day_i == 23:
+                    tet_starts[y_i + 1] = d_val
+                elif m_i == 1 and day_i == 10:
+                    tet_ends[y_i] = d_val
+                elif m_i == 12 and day_i == 5:
+                    pre_starts[y_i + 1] = d_val
+                elif m_i == 12 and day_i == 22:
+                    pre_ends[y_i + 1] = d_val
+    except Exception:
+        return 0
+    added = 0
+    for y in sorted(set(tet_starts) & set(tet_ends)):
+        if y not in TET_RANGES and tet_starts[y] <= tet_ends[y]:
+            TET_RANGES[y] = (tet_starts[y], tet_ends[y])
+            added += 1
+    for y in sorted(set(pre_starts) & set(pre_ends)):
+        if y not in TRUOC_TET_RANGES and pre_starts[y] <= pre_ends[y]:
+            TRUOC_TET_RANGES[y] = (pre_starts[y], pre_ends[y])
+    return added
+
+
 def _resolve_tet_year(f: str, asof: _dt.date) -> int:
-    m = re.search(r"tet\s*(?:nguyen dan|nam|am lich|lich am)?\s*(202[4-7])\b", f)
+    m = re.search(r"tet\s*(?:nguyen dan|nam|am lich|lich am)?\s*(202\d)\b", f)
     if m:
         return int(m.group(1))
-    m2 = re.search(r"\b(202[4-7])\b", f)
+    m2 = re.search(r"\b(202\d)\b", f)
     if m2:
         return int(m2.group(1))
     # Default to most recent Tet whose start is on or before asof
@@ -391,8 +432,10 @@ def _parse_period_core(f: str, asof: _dt.date):
         d = _date(m.group(3), m.group(2), m.group(1))
         return (d, d, "DAY") if d else None
 
-    # 4. Quarter: "quy 2/2025", "quy 2 nam 2025", "quy 2/25"
+    # 4. Quarter: "quy 2/2025", "quy 2 nam 2025", "quy 2/25", or shorthand "q1/2026", "q2-2025"
     m = re.search(r"quy\s*([1-4])\s*(?:/|nam)?\s*(\d{2,4})", f)
+    if not m:
+        m = re.search(r"(?<![a-z0-9])q\s*([1-4])\s*(?:/|-|nam)\s*(\d{2,4})\b", f)
     if m:
         q, y = int(m.group(1)), int(m.group(2))
         if y < 100:
@@ -460,7 +503,12 @@ def _parse_period_core(f: str, asof: _dt.date):
     # 9. Relative multi-day periods (MUST win over bare "hom nay" in "tu dau thang nay den hom nay")
     if re.search(r"tu dau nam|dau nam|\bnam nay\b|\bnam ni\b|dau nam toi chu|dau nam toi nay|tu dau nam toi chu|tu dau nam toi nay", f):
         return _dt.date(asof.year, 1, 1), asof, "YTD"
-    if re.search(r"tu dau thang|dau thang nay|thang nay|thang hien tai|thang ni|dau thang toi chu|dau thang toi nay|tu dau thang toi chu|tu dau thang toi nay", f):
+    if re.search(
+        r"tu dau thang|dau thang nay|thang nay|thang hien tai|thang ni|dau thang toi chu|dau thang toi nay|tu dau thang toi chu|tu dau thang toi nay"
+        r"|\btu\s*(?:ngay\s*)?(?:mung|mong)\s*1\b(?!\s*(?:thang|th|\bt\s*\d|/|-))"
+        r"|\btu\s+ngay\s+1\b(?!\s*(?:thang|th|\bt\s*\d|/|-))",
+        f,
+    ):
         return asof.replace(day=1), asof, "THIS_MONTH"
     if re.search(r"tu dau quy|dau quy nay|quy nay|quy hien tai", f):
         q = (asof.month - 1) // 3 + 1
@@ -515,6 +563,11 @@ def parse_period(question: str, asof: _dt.date):
     return _parse_period_core(f, asof)
 
 
+_EXPLICIT_PER_RE = re.compile(
+    r"(?:thang|th|t)\s*\d|quy\s*\d|(?<![a-z0-9])q\s*[1-4]\s*(?:/|-|nam)\s*\d{2,4}\b|nam\s*\d{4}|\d{1,2}[-/]\d{2,4}|\btet\s*\d{4}"
+)
+
+
 def parse_two_periods(question: str, asof: _dt.date):
     """Return ((s1, e1, l1), (s2, e2, l2)) for period comparison questions."""
     f = nq(question)
@@ -549,7 +602,7 @@ def parse_two_periods(question: str, asof: _dt.date):
                     r"quy truoc do|quy ngay truoc do|quy ngay truoc|quy lien truoc|quy truoc|quy roi|hom truoc|hom ngay truoc)\b",
                     old_c,
                 ))
-                has_exp = bool(re.search(r"(?:thang|th|t)\s*\d|quy\s*\d|nam\s*\d{4}|\d{1,2}[-/]\d{2,4}|\btet\s*\d{4}", old_c))
+                has_exp = bool(_EXPLICIT_PER_RE.search(old_c))
                 if has_rel and not has_exp:
                     p2 = prev_period_bounds(p1[0], p1[1], p1[2], old_c)
                     if p2:
@@ -561,7 +614,7 @@ def parse_two_periods(question: str, asof: _dt.date):
     # 2b. Split on explicit comparison connectors
     parts = re.split(
         r"\b(?:so voi|cao hay thap hon|nhieu hay it hon|hon hay kem|hon kem|tang hay giam so voi|len hay xuong so voi|len hay xuong|"
-        r"so(?=\s+(?:thang|th|t|quy|nam|hom|ngay|tet)\s*(?:truoc|lien truoc|ngoai|roi|cung ky|\d))|so(?=\s+\d{1,2}[-/]\d{2,4}))\b",
+        r"so(?=\s+(?:thang|th|t|quy|(?<![a-z0-9])q|nam|hom|ngay|tet)\s*(?:truoc|lien truoc|ngoai|roi|cung ky|\d))|so(?=\s+\d{1,2}[-/]\d{2,4}))\b",
         f, maxsplit=1,
     )
     if len(parts) == 2:
@@ -573,7 +626,7 @@ def parse_two_periods(question: str, asof: _dt.date):
             # Check explicit relative-prior phrase on right side
             if re.search(r"\b(thang truoc do|thang ngay truoc do|thang ngay truoc|thang lien truoc|cung ky thang truoc|cung ky thang roi|thang truoc|thang roi|quy truoc do|quy ngay truoc do|quy ngay truoc|quy lien truoc|quy truoc|quy roi|ngay hom truoc|hom ngay truoc|hom truoc|cung thang nam truoc|cung quy nam truoc|cung ky nam truoc|cung thang nam roi|cung quy nam roi|cung ky nam roi|nam ngoai|nam roi|nam truoc|tet nam ngoai|tet nam truoc|tet nam roi)\b", right):
                 # Prefer explicit period if right also contains a concrete date/month/year
-                has_explicit = bool(re.search(r"(?:thang|th|t)\s*\d|quy\s*\d|nam\s*\d{4}|\d{1,2}[-/]\d{2,4}|\btet\s*\d{4}", right))
+                has_explicit = bool(_EXPLICIT_PER_RE.search(right))
                 if not has_explicit:
                     p2 = prev_period_bounds(p1[0], p1[1], p1[2], f)
                     if p2:

@@ -1,17 +1,21 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-# Mandatory Gate 3 & Gate 4 safety and offline constraints
+# Mandatory Guide §6/§7 offline, deterministic, and runtime environment settings
 export ALLOW_QWEN_ACCEPT="${ALLOW_QWEN_ACCEPT:-1}"
 export TRANSFORMERS_OFFLINE="1"
 export HF_HUB_OFFLINE="1"
+export NCCL_P2P_DISABLE="1"
+export HF_HOME="/tmp/hf_cache"
+export DM_REPORT_DIR="/tmp/dm_reports"
+export PYTHONUNBUFFERED="1"
 export VETO_MODE="none"
 export ORDER_AGREE="0"
 export SKIP_QWEN_CHECK="1"
-export QWEN_MAX_QUESTIONS="${QWEN_MAX_QUESTIONS:-1000}"
+export QWEN_MAX_QUESTIONS="${QWEN_MAX_QUESTIONS:-200}"
 export QWEN_AUDIT_K="${QWEN_AUDIT_K:-5}"
 
-mkdir -p /result/logs /result/normalized /result/logs/safe
+mkdir -p /result/logs /result/normalized
 
 # Auto-detect data root directory (/data/data or /data)
 if [ -d "/data/data" ]; then
@@ -31,7 +35,7 @@ fi
 
 echo "[PREDICT] DATA_ROOT=$DATA_ROOT"
 echo "[PREDICT] QUESTIONS_FILE=$QUESTIONS_FILE"
-echo "[PREDICT] ALLOW_QWEN_ACCEPT=$ALLOW_QWEN_ACCEPT (Zero-Regression Safety Guard)"
+echo "[PREDICT] ALLOW_QWEN_ACCEPT=$ALLOW_QWEN_ACCEPT"
 echo "[PREDICT] TRANSFORMERS_OFFLINE=$TRANSFORMERS_OFFLINE, HF_HUB_OFFLINE=$HF_HUB_OFFLINE"
 
 # Auto-detect code base directory (/code or /app)
@@ -41,15 +45,24 @@ else
   CODE_BASE="/app"
 fi
 
-ADAPTER_PATH="$CODE_BASE/adapter_real_4b"
-if [ ! -d "$ADAPTER_PATH" ] && [ -d "/app/adapter_real_4b" ]; then
-  ADAPTER_PATH="/app/adapter_real_4b"
+# Auto-detect base model path (/code/models/Qwen3.5-4B, fallback /models/Qwen3.5-4B)
+if [ -d "/code/models/Qwen3.5-4B" ]; then
+  MODEL_PATH="/code/models/Qwen3.5-4B"
+elif [ -d "$CODE_BASE/models/Qwen3.5-4B" ]; then
+  MODEL_PATH="$CODE_BASE/models/Qwen3.5-4B"
+else
+  MODEL_PATH="/models/Qwen3.5-4B"
 fi
-if [ ! -d "$ADAPTER_PATH" ]; then
-  ADAPTER_PATH="$CODE_BASE/adapter_m3"
-  if [ ! -d "$ADAPTER_PATH" ] && [ -d "/app/adapter_m3" ]; then
-    ADAPTER_PATH="/app/adapter_m3"
-  fi
+
+# Auto-detect adapter_real_4b (/code/models/adapter_real_4b, fallback /code/adapter_real_4b)
+if [ -d "/code/models/adapter_real_4b" ]; then
+  ADAPTER_PATH="/code/models/adapter_real_4b"
+elif [ -d "$CODE_BASE/models/adapter_real_4b" ]; then
+  ADAPTER_PATH="$CODE_BASE/models/adapter_real_4b"
+elif [ -d "/code/adapter_real_4b" ]; then
+  ADAPTER_PATH="/code/adapter_real_4b"
+else
+  ADAPTER_PATH="$CODE_BASE/adapter_real_4b"
 fi
 
 # Auto-detect rulebook path
@@ -66,27 +79,24 @@ python "$CODE_BASE/qwen_pipeline/prepare.py" \
   --data-root "$DATA_ROOT" \
   --out /result/normalized
 
-# 2. Primary submission in max_pa mode (Engine + Verified Qwen + Shadow-Arbiter; zero fallback guessing)
+# 2. Primary submission in max_pa mode (writes & flushes /result/submission.jsonl and /result/logs/logs.jsonl incrementally)
 python "$CODE_BASE/qwen_pipeline/predict_hybrid.py" \
   --data-root "$DATA_ROOT" \
   --questions "$QUESTIONS_FILE" \
   --norm /result/normalized \
-  --out /result/SUBMIT_v17_max_pa.jsonl \
+  --out /result/submission.jsonl \
   --log-dir /result/logs \
-  --model /models/Qwen3.5-4B \
+  --model "$MODEL_PATH" \
   --adapter "$ADAPTER_PATH" \
   --rulebook "$RULEBOOK_PATH" \
   --gate-config "$CODE_BASE/qwen_pipeline/gate_config_loso.json" \
   --mode v16_max_pa \
-  --qwen-samples "${QWEN_SAMPLES:-3}" \
-  --qwen-temp "${QWEN_TEMP:-0.3}" \
+  --qwen-samples "${QWEN_SAMPLES:-1}" \
+  --qwen-temp "${QWEN_TEMP:-0.0}" \
   --qwen-seed "${QWEN_SEED:-42}" \
-  --qwen-timeout "${QWEN_TIMEOUT:-45}" \
+  --qwen-timeout "${QWEN_TIMEOUT:-25}" \
   --max-new-tokens "${QWEN_MAX_NEW_TOKENS:-180}" \
-  --max-qwen "${QWEN_MAX_QUESTIONS:-1000}" \
+  --max-qwen "${QWEN_MAX_QUESTIONS:-200}" \
   --qwen-audit-k "${QWEN_AUDIT_K:-5}"
 
-# 3. Default primary submission (strict max-PA, no _fallback_zero_abstain) + v16 alias
-cp /result/SUBMIT_v17_max_pa.jsonl /result/SUBMIT_v16_max_pa.jsonl
-cp /result/SUBMIT_v17_max_pa.jsonl /result/submission.jsonl
 echo "[PREDICT] Finished successfully. Output written to /result/submission.jsonl"

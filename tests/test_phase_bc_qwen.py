@@ -347,14 +347,15 @@ class TestPhaseBGateAndPostChecks(unittest.TestCase):
                 "--rulebook", str(REPO_ROOT / "qwen_pipeline" / "train_rulebook.md"),
             ]
             subprocess.run(cmd, capture_output=True, text=True, check=True)
-            summary = json.loads((log_dir / "summary.json").read_text(encoding="utf-8"))
+            debug_dir = out_file.parent / "debug"
+            summary = json.loads((debug_dir / "summary.json").read_text(encoding="utf-8"))
             self.assertEqual(summary["fallback"], 0)
             self.assertEqual(summary["engine_ungated"], 0)
             self.assertTrue(summary["max_pa_primary"])
             lines = [json.loads(l) for l in out_file.read_text(encoding="utf-8").splitlines() if l.strip()]
             self.assertEqual(len(lines), 1)
             self.assertEqual(lines[0]["type"], "abstain")
-            pq = [json.loads(l) for l in (log_dir / "per_question.jsonl").read_text(encoding="utf-8").splitlines() if l.strip()]
+            pq = [json.loads(l) for l in (debug_dir / "per_question.jsonl").read_text(encoding="utf-8").splitlines() if l.strip()]
             self.assertEqual(pq[0]["source"], "abstain")
 
 
@@ -835,7 +836,8 @@ class TestPhaseCRetrievalVerifierAndSelfConsistency(unittest.TestCase):
                 "--rulebook", str(REPO_ROOT / "qwen_pipeline" / "train_rulebook.md"),
             ]
             subprocess.run(cmd, capture_output=True, text=True, check=True, env=env)
-            summary = json.loads((log_dir / "summary.json").read_text(encoding="utf-8"))
+            debug_dir = out_file.parent / "debug"
+            summary = json.loads((debug_dir / "summary.json").read_text(encoding="utf-8"))
             self.assertEqual(summary["engine"], 3)
             self.assertEqual(summary["qwen"], 0)
             self.assertEqual(summary["qwen_audited"], 3)
@@ -847,7 +849,7 @@ class TestPhaseCRetrievalVerifierAndSelfConsistency(unittest.TestCase):
             self.assertEqual(sub_recs["qa_2"]["answer"], 2)
             self.assertEqual(sub_recs["qa_3"]["answer"], 1)
 
-            pq_recs = {json.loads(l)["id"]: json.loads(l) for l in (log_dir / "per_question.jsonl").read_text(encoding="utf-8").splitlines() if l.strip()}
+            pq_recs = {json.loads(l)["id"]: json.loads(l) for l in (debug_dir / "per_question.jsonl").read_text(encoding="utf-8").splitlines() if l.strip()}
             self.assertEqual(pq_recs["qa_1"]["model_decision"], "qwen_arbiter_agree")
             self.assertEqual(pq_recs["qa_2"]["model_decision"], "qwen_arbiter_diverged_keep_engine")
             self.assertEqual(pq_recs["qa_3"]["model_decision"], "qwen_arbiter_abstain_keep_engine")
@@ -857,7 +859,7 @@ class TestPhaseCRetrievalVerifierAndSelfConsistency(unittest.TestCase):
                 self.assertEqual(pq_recs[qid]["output"], "")
                 self.assertIsNotNone(pq_recs[qid]["qwen_meta"])
 
-            cand_lines = [json.loads(l) for l in (log_dir / "qwen_candidates.jsonl").read_text(encoding="utf-8").splitlines() if l.strip()]
+            cand_lines = [json.loads(l) for l in (debug_dir / "qwen_candidates.jsonl").read_text(encoding="utf-8").splitlines() if l.strip()]
             self.assertEqual(len(cand_lines), 3)
 
 

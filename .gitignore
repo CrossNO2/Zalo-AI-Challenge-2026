@@ -13,6 +13,9 @@ archive/
 data/
 train/
 public_test/
+private_test/
+private_test_v2/
+submissions/
 colab_submission_pack/
 export_for_training/
 experiments/
@@ -26,6 +29,10 @@ engine_v5/reports/
 
 # Binary / archive / database / spreadsheet / log files
 *.tar
+*.tar.gz
+*.tgz
+*.gz
+*.md5
 *.zip
 *.7z
 *.rar

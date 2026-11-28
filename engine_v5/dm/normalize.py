@@ -82,6 +82,25 @@ def _strip_cust_phone(s: str) -> str:
     return cleaned or str(s or "").strip()
 
 
+_PROD_CATALOG_TBL_TOKENS = (
+    "san pham", "sanpham", "hang hoa", "hanghoa",
+    "danh muc", "danhmuc", "product", "menu", "ghi tat",
+)
+_NON_CATALOG_TBL_TOKENS = (
+    "chi tiet nhap", "chitietnhap", "phieu nhap", "phieunhap",
+    "nhap hang", "nhaphang", "chi tiet don", "chitietdon",
+    "tra hang", "trahang", "the kho", "thekho", "lo hang", "lohang",
+    "bao hanh", "baohanh", "thanh toan", "thanhtoan",
+    "so no", "sono", "so quy", "soquy", "giao hang", "giaohang",
+)
+_TXN_HDR_TOKENS = (
+    "ngay dat", "ngay lap", "ngay ban", "ngay hoa don",
+    "ma don", "ma hoa don", "ma bill",
+    "ma phieu nhap", "maphieunhap", "ngay nhap", "ngaynhap",
+    "don gia nhap", "dongianhap", "ma lo", "malo",
+)
+
+
 def extract_catalogs_from_tables(tables):
     import re
     from .text import fold, money
@@ -116,19 +135,27 @@ def extract_catalogs_from_tables(tables):
 
     by_code_idx = {}
 
-    for t in tables:
+    # Prioritize explicit product catalog tables over auxiliary sheets so canonical
+    # catalog metadata (e.g. san_pham.DonViCoSo) is never shadowed by secondary tables.
+    ordered_tables = sorted(
+        tables,
+        key=lambda t: 0 if any(k in _split_camel(t.file + " " + (t.sheet or "")) for k in _PROD_CATALOG_TBL_TOKENS) else 1,
+    )
+
+    for t in ordered_tables:
         rows = t.rows
         if not rows or len(rows) < 2:
             continue
         hdr = [_split_camel(c) for c in t.header]
         hdr_flat = " ".join(hdr)
         tbl_name = _split_camel(t.file + " " + (t.sheet or ""))
-        has_txn_cols = any(k in h for h in hdr for k in ("ngay dat", "ngay lap", "ngay ban", "ngay hoa don", "ma don", "ma hoa don", "ma bill"))
+        has_txn_cols = any(k in h for h in hdr for k in _TXN_HDR_TOKENS)
+        is_non_catalog_tbl = any(k in tbl_name for k in _NON_CATALOG_TBL_TOKENS)
 
         # 1. Product Catalog
-        is_prod_named = any(k in tbl_name for k in ["san pham", "sanpham", "hang hoa", "hanghoa", "danh muc", "danhmuc", "product", "menu", "ghi tat"])
+        is_prod_named = any(k in tbl_name for k in _PROD_CATALOG_TBL_TOKENS)
         is_unit_conv = ("he so" in hdr_flat or "hesoquydoi" in hdr_flat or "ty le" in hdr_flat or "quy doi" in tbl_name)
-        if not has_txn_cols and (len(rows) <= 5000 or is_prod_named):
+        if not has_txn_cols and not is_non_catalog_tbl and (len(rows) <= 5000 or is_prod_named):
             cat_col = None
             item_col = None
             code_col = None
@@ -353,24 +380,25 @@ def extract_price_changes(tables):
     for t in tables:
         if not t.rows or len(t.rows) > 5000:
             continue
-        tbl_name = fold(t.file + " " + (t.sheet or ""))
+        tbl_name = _split_camel(t.file + " " + (t.sheet or ""))
         if not any(k in tbl_name for k in ("bang gia", "banggia", "lich su gia", "lichsugia", "gia ban")):
             continue
-        hdr = [re.sub(r"[\s_]+", " ", fold(str(c)).strip()) for c in t.header]
+        hdr = [_split_camel(c) for c in t.header]
         item_c = code_c = date_c = old_c = new_c = None
         for i, h in enumerate(hdr):
-            if code_c is None and any(k in h for k in ("ma san pham", "ma sp", "ma hang", "ma h hoa")):
+            if code_c is None and any(k in h for k in ("ma san pham", "masanpham", "ma sp", "masp", "ma hang", "mahang", "ma h hoa", "ma hh", "mahh")):
                 code_c = i
-            elif item_c is None and not re.search(r"\bma\b", h) and any(k in h for k in ("dien giai", "san pham", "ten hang", "ten sp", "mat hang", "item")):
+            elif item_c is None and not re.search(r"\bma\b|^ma(?:sp|hh|hang|sanpham)", h) and any(k in h for k in ("dien giai", "diengiai", "san pham", "sanpham", "ten hang", "tenhang", "ten sp", "tensp", "ten goi", "tengoi", "mat hang", "mathang", "item")):
                 item_c = i
-            elif date_c is None and any(k in h for k in ("ngay ap dung", "ngay", "tu ngay")):
+            elif date_c is None and any(k in h for k in ("ngay ap dung", "ngayapdung", "tu ngay", "tungay", "ngay")):
                 date_c = i
-            elif old_c is None and "gia cu" in h:
+            elif old_c is None and any(k in h for k in ("gia cu", "giacu", "gia truoc", "giatruoc")):
                 old_c = i
-            elif new_c is None and any(k in h for k in ("gia moi", "gia ban")):
+            elif new_c is None and not any(bad in h for bad in ("nhap", "von", "cu", "truoc")) and any(k in h for k in ("gia moi", "giamoi", "gia ban le", "giabanle", "gia ban", "giaban")):
                 new_c = i
         if (item_c is not None or code_c is not None) and date_c is not None and new_c is not None:
-            for r in t.rows:
+            raw_entries = []
+            for seq_idx, r in enumerate(t.rows):
                 it_val = str(r[item_c]).strip() if item_c is not None and item_c < len(r) and r[item_c] is not None else ""
                 cd_val = str(r[code_c]).strip() if code_c is not None and code_c < len(r) and r[code_c] is not None else ""
                 if not it_val and cd_val:
@@ -379,7 +407,22 @@ def extract_price_changes(tables):
                 np_val = money(r[new_c]) if new_c < len(r) else None
                 op_val = money(r[old_c]) if old_c is not None and old_c < len(r) else None
                 if it_val and d_val and np_val is not None:
-                    out.append((fold(it_val), d_val.isoformat(), op_val, np_val))
+                    raw_entries.append((fold(it_val), d_val.isoformat(), seq_idx, op_val, np_val))
+            if old_c is not None:
+                for ni, d_iso, _, op_val, np_val in raw_entries:
+                    out.append((ni, d_iso, op_val, np_val))
+            else:
+                # Tables without an explicit old_price column (e.g., lich_su_gia) store
+                # chronological price snapshots: row 0 is baseline (old=None), k>=1 gets prev price.
+                by_item = defaultdict(list)
+                for entry in raw_entries:
+                    by_item[entry[0]].append(entry)
+                for ni, grp in by_item.items():
+                    grp.sort(key=lambda x: (x[1], x[2]))
+                    prev_p = None
+                    for _, d_iso, _, _, np_val in grp:
+                        out.append((ni, d_iso, prev_p, np_val))
+                        prev_p = np_val
     return out
 
 

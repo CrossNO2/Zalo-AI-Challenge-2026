@@ -12,9 +12,6 @@ scratch/
 archive/
 data/
 train/
-public_test/
-private_test/
-private_test_v2/
 submissions/
 colab_submission_pack/
 export_for_training/
@@ -57,3 +54,11 @@ engine_v5/reports/
 *.png
 *.jpg
 *.jpeg
+
+# Keep official competition test datasets (public_test, private_test, private_test_v2)
+!public_test/
+!public_test/**
+!private_test/
+!private_test/**
+!private_test_v2/
+!private_test_v2/**
